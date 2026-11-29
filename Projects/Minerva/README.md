@@ -2,21 +2,21 @@
 
 ## Role
 
-Minerva is the development project organisation and technical memory system. It connects active development work with the knowledge, decisions, research, and history needed to support it.
+I use Minerva to organise and remember my development projects. I connect active development work with the knowledge, decisions, research, and history I need to support it.
 
-## Related projects
+## Related Projects
 
-- Veda — shared AI skills repository.
-- Effemeral — Spotify and Last.fm music organiser.
-- Mantarray — freelance web development.
-- Portfolio — overall portfolio work.
-- Oishin — phone and watch hourly notification app.
+- Veda — my shared AI skills repository.
+- Effemeral — my Spotify and Last.fm music organiser.
+- Mantarray — my freelance web development.
+- Portfolio — my overall portfolio work.
+- Oishin — my phone and watch hourly notification app.
 
-## Expand this project
+## How I Expand This Project
 
-- Desired outcome:
-- Current status:
-- Next action:
-- Due date:
-- Technical decisions:
-- Useful notes and links:
+- Desired Outcome:
+- Current Status:
+- Next Action:
+- Due Date:
+- Technical Decisions:
+- Useful Notes And Links:

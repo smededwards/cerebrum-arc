@@ -2,12 +2,12 @@
 
 ## Role
 
-Artemis is the project space for career development and job hunting.
+I use Artemis for career development and job hunting.
 
-## Expand this project
+## How I Expand This Project
 
-- Desired outcome:
-- Current status:
-- Next action:
-- Due date:
-- Useful notes and links:
+- Desired Outcome:
+- Current Status:
+- Next Action:
+- Due Date:
+- Useful Notes And Links:

@@ -2,12 +2,12 @@
 
 ## Role
 
-Effemeral is the project space for the Spotify and Last.fm music organiser.
+I use Effemeral for my Spotify and Last.fm music organiser.
 
-## Expand this project
+## How I Expand This Project
 
-- Desired outcome:
-- Current status:
-- Next action:
-- Due date:
-- Useful notes and links:
+- Desired Outcome:
+- Current Status:
+- Next Action:
+- Due Date:
+- Useful Notes And Links:

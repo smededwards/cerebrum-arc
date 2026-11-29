@@ -2,12 +2,12 @@
 
 ## Role
 
-Medusa is the project and archive space for ex-partner and divorce matters.
+I use Medusa for my ex-partner and divorce matters, including their archive.
 
-## Expand this project
+## How I Expand This Project
 
-- Desired outcome:
-- Current status:
-- Next action:
-- Due date:
-- Useful notes and links:
+- Desired Outcome:
+- Current Status:
+- Next Action:
+- Due Date:
+- Useful Notes And Links:

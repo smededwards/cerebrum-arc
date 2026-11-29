@@ -2,12 +2,12 @@
 
 ## Role
 
-Lucien is the project space for the AI task runner.
+I use Lucien for my AI task runner.
 
-## Expand this project
+## How I Expand This Project
 
-- Desired outcome:
-- Current status:
-- Next action:
-- Due date:
-- Useful notes and links:
+- Desired Outcome:
+- Current Status:
+- Next Action:
+- Due Date:
+- Useful Notes And Links:

@@ -2,12 +2,12 @@
 
 ## Role
 
-Quill is the project space for writing and poetry work.
+I use Quill for my writing and poetry work.
 
-## Expand this project
+## How I Expand This Project
 
-- Desired outcome:
-- Current status:
-- Next action:
-- Due date:
-- Useful notes and links:
+- Desired Outcome:
+- Current Status:
+- Next Action:
+- Due Date:
+- Useful Notes And Links:
