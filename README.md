@@ -1,2 +1,15 @@
-# cerebrum
-Personal Knowledge Management (PKM)
+# Cerebrum
+
+I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsidian, Notion, Codex, and related tools.
+
+## Structure
+
+- `Inbox/Daily Capture/` — where I place temporary capture awaiting processing.
+- `Dashboard.md` — where I start when I need to navigate the system or check its operating rules.
+- `Projects/` — where I keep finite projects and their working notes.
+- `Areas/` — where I keep ongoing responsibilities.
+- `Reviews/` — where I keep weekly, 15 day, and 90 day review guidance.
+- `Docs/` — where I keep system documentation and durable guides.
+- `Aether/` — where I archive completed, inactive, or reference material.
+- `Skills/` — where I keep reusable Cerebrum skills and workflows.
+- `Cerebrum.md` — my central catalogue of the system.

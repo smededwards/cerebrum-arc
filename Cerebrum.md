@@ -1,113 +1,110 @@
 # Cerebrum
 
-Personal Second Brain & Bullet Journal Method, adapted to my own workflow. Utilising Codex, Obsidian & Notion.
+I use Cerebrum as my personal Second Brain and Bullet Journal system with Codex, Obsidian, and Notion.
 
 ## Project Names
 
 ### Mammon
 
-Finances & Debts
+I use Mammon for my finances and debts.
 
 --
 
 ### Artemis
 
-Career & Job Hunting
+I use Artemis for my career and job hunting.
 
 --
 
 ### Quill
 
-Writing & Poetry
+I use Quill for my writing and poetry.
 
 --
 
 ### Minerva
 
-Organising and memory for development projects
+I use Minerva to organise and remember my development projects.
 
 --
 
 #### Veda
 
-Repo of shared AI skills
+I use Veda for my shared AI skills repository.
 
 --
 
 #### Effemeral
 
-Spotify & Last.fm Music Organiser
+I use Effemeral for my Spotify and Last.fm music organiser.
 
 --
 
 #### Mantarray
 
-Freelance Web Development
+I use Mantarray for my freelance web development.
 
 --
 
 #### Portfolio
 
-Overall Portfolio
+I use Portfolio for my overall portfolio.
 
 #### Aeon
 
 ##### Flux
 
-Portfolio functionality plugin customisations
+I use Aeon / Flux for my portfolio functionality and plugin customisations.
 
 #### Rune
 
 ##### Auger
 
-Portfolio block editor plugin customisations
+I use Rune / Auger for my portfolio block editor customisations.
 
 #### Obel
 
-Portfolio custom theme
+I use Obel for my portfolio custom theme.
 
 ##### Libra
 
-RSS & XML reader
+I use Libra for my RSS and XML reader.
 
 #### Oishin
 
-Phone & Watch Hourly Notification
+I use Oishin for my phone and watch hourly notification app.
 
 ### Apollo
 
-Project for Jose & Mariana as well as regarding Child Arrangements Order
+I use Apollo for work relating to Jose, Mariana, and the Child Arrangements Order.
 
 ### Medusa
 
-Project and archive about my ex, and divorce
+I use Medusa for my ex-partner and divorce matters and their archive.
 
 ### Perseus / Zeus (Perzeus) & Seneca
 
-Personal information and journals
+I use Perseus / Zeus (Perzeus) for my personal particulars, quick-reference health information, and support resources. I use Seneca for my personal journals and reflections.
 
 ### Aether
 
-Archive for completed, inactive, or reference material.
+I use Aether to archive completed, inactive, or reference material.
 
 ### Nissa
 
-- Digital Clean-up project. Helping clean and organise things such as Google Drive, Dropbox, my laptop atc.
-- As well as podcast subscriptions & Youtube
+- I use Nissa for digital clean-up across Google Drive, Dropbox, my laptop, podcast subscriptions, and YouTube.
 
-### Novias (portmanteau of 90 days in PT)
+### Novias (Portmanteau Of 90 Days In PT)
 
-I want a better name
-
-90 day cycle of improvement with 4 x 15 day sprints. Allowing me the chance to adapt, change a retro on how the previous sprint had gone, and how to improve. At 90 days, it's a retro of how the last 4 sprints have gone.
+I use Novias as the working name for my 90 day improvement cycle. It has four 15 day sprints, with a review after each sprint and a larger review at the end of the cycle. I still want a better name.
 
 ### Lucien
 
-AI Runner completing tasks for me
+I use Lucien as my AI runner for completing tasks.
 
 ### Athena
 
-AI Knowledge base, where I can get information I require from all of the projects
+I use Athena as my AI knowledge base for information from all of my projects.
 
 ### Other Areas
 
@@ -122,11 +119,11 @@ AI Knowledge base, where I can get information I require from all of the project
 
 ## Initial Working Inventory
 
-This is the first working scope for the Second Brain and Bullet Journal system. The classification is provisional and can change as the system is used.
+I use this as the first working scope for my Second Brain and Bullet Journal system. I treat the classification as provisional and can change it as I use the system.
 
 ### Projects
 
-Projects have an intended outcome or finish point. Each project will eventually need an outcome, status, next action, and due date when relevant.
+I treat projects as finite efforts with an intended outcome or finish point. I give each project an outcome, status, next action, and due date when relevant.
 
 - Mammon — current finances and debts work
 - Artemis — career and job hunting
@@ -137,9 +134,9 @@ Projects have an intended outcome or finish point. Each project will eventually 
 - Portfolio — overall portfolio work
   - Aeon / Flux — portfolio functionality and plugin customisations
   - Rune / Auger — portfolio block editor customisations
-  - Obel - portfolio theme
+  - Obel — portfolio theme
 
-- Libra —  and RSS/XML reader work
+- Libra — RSS/XML reader work
 - Oishin — phone and watch hourly notification app
 - Apollo — work relating to Jose, Mariana, and the Child Arrangements Order
 - Medusa — ex-partner and divorce archive or active case work
@@ -147,11 +144,12 @@ Projects have an intended outcome or finish point. Each project will eventually 
 - Lucien — AI task runner
 - Athena — cross-project knowledge base
 
-### Life areas
+### Life Areas
 
-Life areas are ongoing responsibilities. Each area will eventually need a standard to maintain, a current concern, and a next action when needed.
+I treat life areas as ongoing responsibilities. I give each area a standard to maintain, a current concern, and a next action when needed.
 
-- Personal information and journals — Perseus / Zeus (Perzeus) and
+- Personal particulars, health reference, and support — Perseus / Zeus (Perzeus)
+- Personal journals and reflections — Seneca
 - Chores
 - Errands
 - Cooking and food shopping
@@ -161,17 +159,17 @@ Life areas are ongoing responsibilities. Each area will eventually need a standa
 - Health
 - Friends and extended family
 
-### Operating cycle
+### Operating Cycle
 
 - Novias — working name for the 90 day improvement cycle with four 15 day sprints. The name remains open.
 
-### Archive and reference
+### Archive And Reference
 
 - Aether — confirmed archive for completed, inactive, or reference material
 
-### Deferred classification decisions
+### Deferred Classification Decisions
 
-- Decide whether Mammon, Medusa, Lucien, and Athena should remain projects or become ongoing systems or areas after the first pilot.
-- Add further life areas as they become visible through daily capture and weekly reviews.
+- I will decide whether Mammon, Medusa, Lucien, and Athena should remain projects or become ongoing systems or areas after my first pilot.
+- I will add further life areas as they become visible through daily capture and weekly reviews.
 
-Vulcan is reserved as a possible future name for a separate engineering and delivery layer if Minerva later needs one.
+I reserve Vulcan as a possible future name for a separate engineering and delivery layer if Minerva later needs one.
