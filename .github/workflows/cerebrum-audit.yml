@@ -1,0 +1,35 @@
+name: Cerebrum audit
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cerebrum-audit:
+    name: Cerebrum structure
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+
+      - name: Check Cerebrum structure
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [[ ! -d Skills || ! -f Cerebrum.md ]]; then
+            echo "Cerebrum structure is not present on this bootstrap branch; skipping the audit."
+            exit 0
+          fi
+
+          changed=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
+          if ! grep -Eq '^(AGENTS\.md|Cerebrum\.md|Areas/|Docs/|Inbox/|Projects/|Reviews/|Skills/|Aether/|Dashboard\.md|scripts/check-cerebrum\.py)' <<< "$changed"; then
+            echo "No Cerebrum structure files changed; skipping the audit."
+            exit 0
+          fi
+
+          python3 scripts/check-cerebrum.py

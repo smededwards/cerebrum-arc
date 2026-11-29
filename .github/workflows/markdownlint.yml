@@ -1,0 +1,30 @@
+name: Markdownlint
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  markdownlint:
+    name: Markdownlint
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+
+      - name: Check Markdown formatting
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          mapfile -t files < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- '*.md')
+          if [[ "${#files[@]}" -eq 0 ]]; then
+            echo "No Markdown files changed; skipping Markdownlint."
+            exit 0
+          fi
+
+          npx --yes markdownlint-cli2@0.24.0 --config .markdownlint-cli2.yaml "${files[@]}"
