@@ -2,12 +2,12 @@
 
 ## Role
 
-Oishin is the project space for the phone and watch hourly notification app.
+I use Oishin for my phone and watch hourly notification app.
 
-## Expand this project
+## How I Expand This Project
 
-- Desired outcome:
-- Current status:
-- Next action:
-- Due date:
-- Useful notes and links:
+- Desired Outcome:
+- Current Status:
+- Next Action:
+- Due Date:
+- Useful Notes And Links:

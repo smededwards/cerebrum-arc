@@ -2,12 +2,12 @@
 
 ## Role
 
-Athena is the project space for the cross-project knowledge base.
+I use Athena for my cross-project knowledge base.
 
-## Expand this project
+## How I Expand This Project
 
-- Desired outcome:
-- Current status:
-- Next action:
-- Due date:
-- Useful notes and links:
+- Desired Outcome:
+- Current Status:
+- Next Action:
+- Due Date:
+- Useful Notes And Links:

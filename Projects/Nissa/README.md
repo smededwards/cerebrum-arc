@@ -2,12 +2,12 @@
 
 ## Role
 
-Nissa is the project space for digital clean-up, subscriptions, and online media organisation.
+I use Nissa for digital clean-up, subscriptions, and online media organisation.
 
-## Expand this project
+## How I Expand This Project
 
-- Desired outcome:
-- Current status:
-- Next action:
-- Due date:
-- Useful notes and links:
+- Desired Outcome:
+- Current Status:
+- Next Action:
+- Due Date:
+- Useful Notes And Links:

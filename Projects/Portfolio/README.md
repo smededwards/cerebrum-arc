@@ -2,18 +2,18 @@
 
 ## Role
 
-Portfolio is the project space for the overall portfolio work.
+I use Portfolio for my overall portfolio work.
 
-## Related projects
+## Related projects I keep here
 
-- Aeon / Flux — portfolio functionality and plugin customisations.
-- Rune / Auger — portfolio block editor customisations.
-- Obel / Libra — portfolio theme and RSS/XML reader work.
+- Aeon / Flux — my portfolio functionality and plugin customisations.
+- Rune / Auger — my portfolio block editor customisations.
+- Obel / Libra — my portfolio theme and RSS/XML reader work.
 
-## Expand this project
+## How I Expand This Project
 
-- Desired outcome:
-- Current status:
-- Next action:
-- Due date:
-- Useful notes and links:
+- Desired Outcome:
+- Current Status:
+- Next Action:
+- Due Date:
+- Useful Notes And Links:

@@ -2,12 +2,12 @@
 
 ## Role
 
-Apollo is the project space for work relating to Jose, Mariana, and the Child Arrangements Order.
+I use Apollo for work relating to Jose, Mariana, and the Child Arrangements Order.
 
-## Expand this project
+## How I Expand This Project
 
-- Desired outcome:
-- Current status:
-- Next action:
-- Due date:
-- Useful notes and links:
+- Desired Outcome:
+- Current Status:
+- Next Action:
+- Due Date:
+- Useful Notes And Links:
