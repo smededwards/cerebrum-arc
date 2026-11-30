@@ -1,8 +1,8 @@
-# Quill
+# Sinora
 
 ## Role
 
-I use Quill for my writing and poetry work.
+I use Sinora for the application I am currently building.
 
 ## How I Expand This Project
 

@@ -4,9 +4,9 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system with Codex,
 
 ## Project Names
 
-### Mammon
+### Plutus
 
-I use Mammon for my finances and debts.
+I use Plutus for my finances and debts.
 
 --
 
@@ -16,9 +16,9 @@ I use Artemis for my career and job hunting.
 
 --
 
-### Quill
+### Stylus
 
-I use Quill for my writing and poetry.
+I use Stylus for my writing and poetry.
 
 --
 
@@ -74,6 +74,10 @@ I use Libra for my RSS and XML reader.
 
 I use Oishin for my phone and watch hourly notification app.
 
+#### Sinora
+
+I use Sinora for the application I am currently building.
+
 ### Apollo
 
 I use Apollo for work relating to Jose, Mariana, and the Child Arrangements Order.
@@ -82,9 +86,9 @@ I use Apollo for work relating to Jose, Mariana, and the Child Arrangements Orde
 
 I use Medusa for my ex-partner and divorce matters and their archive.
 
-### Perseus / Zeus (Perzeus) & Seneca
+### Perseus
 
-I use Perseus / Zeus (Perzeus) for my personal particulars, quick-reference health information, and support resources. I use Seneca for my personal journals and reflections.
+I use [Perseus](./Areas/Perseus/README.md) for my personal particulars, quick-reference health information, support resources, and personal journal. Zeus and Seneca remain alternative naming ideas, not active records.
 
 ### Aether
 
@@ -94,17 +98,21 @@ I use Aether to archive completed, inactive, or reference material.
 
 - I use Nissa for digital clean-up across Google Drive, Dropbox, my laptop, podcast subscriptions, and YouTube.
 
-### Novias (Portmanteau Of 90 Days In PT)
+### Samsara
 
-I use Novias as the working name for my 90 day improvement cycle. It has four 15 day sprints, with a review after each sprint and a larger review at the end of the cycle. I still want a better name.
+I use Samsara as the name for my 90-day improvement cycle. It has four 15-day sprints, with a review after each sprint and a larger review at the end of the cycle. I keep the canonical review records in [Reviews](./Reviews/README.md).
 
 ### Lucien
 
-I use Lucien as my AI runner for completing tasks.
+I use Lucien as the central conduit between my personal and professional hemispheres and as my personal AI runner.
 
 ### Athena
 
-I use Athena as my AI knowledge base for information from all of my projects.
+I use Athena as my main personal knowledge-management layer for information from all of my projects.
+
+### Corvus
+
+I use [Corvus](./Docs/corvus-protocol.md) as a protocol for reminding myself to contact people and follow up on missed calls or messages. I do not treat it as a project.
 
 ### Other Areas
 
@@ -125,9 +133,9 @@ I use this as the first working scope for my Second Brain and Bullet Journal sys
 
 I treat projects as finite efforts with an intended outcome or finish point. I give each project an outcome, status, next action, and due date when relevant.
 
-- Mammon — current finances and debts work
+- Plutus — current finances and debts work
 - Artemis — career and job hunting
-- Quill — writing and poetry work
+- Stylus — writing and poetry work
 - Veda — shared AI skills repository
 - Effemeral — Spotify and Last.fm music organiser
 - Mantarray — freelance web development
@@ -141,15 +149,16 @@ I treat projects as finite efforts with an intended outcome or finish point. I g
 - Apollo — work relating to Jose, Mariana, and the Child Arrangements Order
 - Medusa — ex-partner and divorce archive or active case work
 - Nissa — digital clean-up, subscriptions, and online media organisation
-- Lucien — AI task runner
-- Athena — cross-project knowledge base
+- Lucien — central conduit and personal AI runner
+- Athena — main personal knowledge-management layer
+- Sinora — application I am currently building
 
 ### Life Areas
 
 I treat life areas as ongoing responsibilities. I give each area a standard to maintain, a current concern, and a next action when needed.
 
-- Personal particulars, health reference, and support — Perseus / Zeus (Perzeus)
-- Personal journals and reflections — Seneca
+- Personal particulars, health reference, and support — [Perseus](./Areas/Perseus/README.md)
+- Personal journals and reflections — not yet assigned to a dedicated record
 - Chores
 - Errands
 - Cooking and food shopping
@@ -161,7 +170,7 @@ I treat life areas as ongoing responsibilities. I give each area a standard to m
 
 ### Operating Cycle
 
-- Novias — working name for the 90 day improvement cycle with four 15 day sprints. The name remains open.
+- Samsara — the 90 day improvement cycle with four 15 day sprints.
 
 ### Archive And Reference
 
@@ -169,7 +178,8 @@ I treat life areas as ongoing responsibilities. I give each area a standard to m
 
 ### Deferred Classification Decisions
 
-- I will decide whether Mammon, Medusa, Lucien, and Athena should remain projects or become ongoing systems or areas after my first pilot.
+- I will decide whether Plutus, Medusa, Lucien, and Athena should remain projects or become ongoing systems or areas after my first pilot.
+- I will reconcile the legacy `Projects/Perseus/` grouping with the canonical `Areas/Perseus/` record before I add more material there.
 - I will add further life areas as they become visible through daily capture and weekly reviews.
 
 I reserve Vulcan as a possible future name for a separate engineering and delivery layer if Minerva later needs one.

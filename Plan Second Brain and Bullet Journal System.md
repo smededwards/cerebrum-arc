@@ -14,7 +14,7 @@ I want a reliable view of what needs attention. I also want the system to organi
 - I will use a hybrid daily control layer: paper for immediate capture and reflection, with durable tasks and useful knowledge transferred to Notion or Obsidian.
 - I will transfer urgent paper items into the digital system daily and process the remaining items during the weekly review.
 - I will use a combined weekly review that processes the backlog, records learning, updates projects and life areas, and creates the next week's priorities.
-- I will use the 90 day cycle for longer-term review: weekly reviews support execution, 15 day sprint reviews adjust the current cycle, and the 90 day review resets direction and improves the system.
+- I will use Samsara for longer-term review: weekly reviews support execution, 15 day sprint reviews adjust the current cycle, and the 90 day review resets direction and improves the system.
 - I will treat projects and life areas differently in the attention view: projects are finite efforts with an outcome and next action; life areas are ongoing responsibilities with a standard, current concern, and next action when needed.
 - I will include due dates in the attention view for projects and time-sensitive life-area concerns or commitments.
 - I will keep active and paused projects or areas visible in working views and keep complete and reference-only items outside the main attention view.
