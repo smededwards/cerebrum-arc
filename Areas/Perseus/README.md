@@ -11,13 +11,14 @@ I use Perseus as my practical personal reference area. It gives me quick access 
 - A concise health reference, including my weight, medications, allergies, conditions, and healthcare contacts.
 - Information about the domestic abuse group I attend, including meeting details, useful resources, questions, and personal support actions.
 - My [Health And Habit Tracker](./health-and-habit-tracker.md).
+- Personal journal material that benefits from staying with my personal reference context.
 
 ## Boundaries
 
 - I do not keep passwords, authentication codes, or full medical records here.
 - I do not keep other group members' identifying details or disclosures here.
 - I keep legal evidence and case records in Apollo or Medusa when they belong there.
-- I keep detailed personal reflections and journal entries in Seneca.
+- I keep journal material here when it benefits from staying with my personal reference context, while keeping legal evidence and other project records in their canonical homes.
 - I treat Google Tasks completion as a recorded check-off, not proof that I took medication or completed a health action.
 
 ## How I Maintain This Area

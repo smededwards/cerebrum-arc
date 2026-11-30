@@ -6,17 +6,20 @@ I work from the first relevant unchecked item. I record the outcome in the decis
 
 ## Now
 
-- [ ] I will decide which templates to create first.
-- [ ] I will decide whether Areas should have one README for each life area.
+- [ ] I will confirm the canonical locations of the legacy `Projects/Perseus/` records.
+- [ ] I will define Sinora's current outcome, status, next action, and due date.
+- [ ] I will choose the task system and reminder timing for the Corvus protocol.
+- [ ] I will populate the status and next action for each project that currently needs attention.
 
 ## Next
 
+- [ ] I will create README records for the life areas that I actually use.
 - [ ] I will add maturity checks for project and area records.
 - [ ] I will add source and provenance tracking for imported material.
 
 ## Waiting
 
-- [ ] Revisit Notion after the Obsidian setup and workflow are working properly.
+- [ ] I will revisit Notion after the Obsidian setup and workflow are working properly.
 
 ## Completed
 

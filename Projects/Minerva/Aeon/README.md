@@ -1,8 +1,8 @@
-# Mammon
+# Aeon
 
 ## Role
 
-I use Mammon for my current finances and debts work.
+I use Aeon for portfolio functionality and plugin customisations.
 
 ## How I Expand This Project
 

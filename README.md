@@ -13,3 +13,5 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 - `Aether/` — where I archive completed, inactive, or reference material.
 - `Skills/` — where I keep reusable Cerebrum skills and workflows.
 - `Cerebrum.md` — my central catalogue of the system.
+
+I use the Dashboard as my starting point. I treat `Cerebrum.md` as the catalogue of canonical names and locations, and I record unresolved classification decisions there instead of creating duplicate records.

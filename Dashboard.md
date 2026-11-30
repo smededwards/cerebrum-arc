@@ -4,16 +4,25 @@ I use this page as my starting point for the system.
 
 ## Navigate
 
-- [Daily capture](./Inbox/Daily%20Capture/README.md)
-- [Project task queue](./Inbox/project-tasks.md)
-- [Projects](./Projects/README.md)
-- [Areas](./Areas/README.md)
-- [Perseus personal reference](./Areas/Perseus/README.md)
-- [Reviews](./Reviews/README.md)
-- [Docs](./Docs/README.md)
-- [Decision log](./Docs/decision-log.md)
-- [Skills](./Skills/README.md)
-- [Aether archive](./Aether/README.md)
+- [[Inbox/Daily Capture/README|Daily capture]]
+- [[Inbox/project-tasks|Project task queue]]
+- [[Projects/README|Projects]]
+- [[Areas/README|Areas]]
+- [[Areas/Perseus/README|Perseus personal reference]]
+- [[Reviews/README|Reviews]]
+- [[Docs/README|Docs]]
+- [[Docs/decision-log|Decision log]]
+- [[Skills/README|Skills]]
+- [[Aether/README|Aether archive]]
+
+## Current Attention
+
+- [[Projects/Plutus/README|Plutus]] — finances and debts.
+- [[Projects/Artemis/README|Artemis]] — career and job hunting.
+- [[Projects/Apollo/README|Apollo]] — Child Arrangements Order work.
+- [[Projects/Minerva/Sinora/README|Sinora]] — application currently being built.
+- [[Docs/corvus-protocol|Corvus]] — contact and follow-up protocol under development.
+- [[Areas/Perseus/README|Perseus]] — personal reference and health information.
 
 ## Current operating rules
 
