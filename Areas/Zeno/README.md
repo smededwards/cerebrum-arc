@@ -1,0 +1,27 @@
+# Zeno
+
+## Role
+
+I use Zeno as my ongoing education area. It helps me develop knowledge and practical ability across subjects without turning every learning goal into a separate project.
+
+## Learning Areas
+
+- Web development
+- Poetry
+- Language learning
+- Bass playing
+- Other education areas I choose to add
+
+## How I Use This Area
+
+- I keep durable notes, useful references, and learning plans here.
+- I create a separate project when a learning goal has a finite outcome and a clear completion point.
+- I review what I am learning and choose the next useful practice or study action.
+
+## Current Status
+
+I am defining the shape of Zeno and will add subject-specific structure as real learning needs appear.
+
+## Next Action
+
+I will capture what I want to learn in each subject and identify the next practical action.

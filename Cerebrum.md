@@ -28,9 +28,9 @@ I use Minerva to organise and remember my development projects.
 
 --
 
-#### Veda
+#### Vedas
 
-I use Veda for my shared AI skills repository.
+I use Vedas for my shared AI skills repository.
 
 --
 
@@ -90,6 +90,10 @@ I use Medusa for my ex-partner and divorce matters and their archive.
 
 I use [Perseus](./Areas/Perseus/README.md) for my personal particulars, quick-reference health information, support resources, and personal journal. Zeus and Seneca remain alternative naming ideas, not active records.
 
+### Zeno
+
+I use [Zeno](./Areas/Zeno/README.md) for my ongoing education, including web development, poetry, language learning, bass playing, and other subjects I choose to study.
+
 ### Aether
 
 I use Aether to archive completed, inactive, or reference material.
@@ -102,9 +106,9 @@ I use Aether to archive completed, inactive, or reference material.
 
 I use Samsara as the name for my 90-day improvement cycle. It has four 15-day sprints, with a review after each sprint and a larger review at the end of the cycle. I keep the canonical review records in [Reviews](./Reviews/README.md).
 
-### Lucien
+### Lucian
 
-I use Lucien as the central conduit between my personal and professional hemispheres and as my personal AI runner.
+I use Lucian as the central conduit between my personal and professional hemispheres and as my personal AI runner.
 
 ### Athena
 
@@ -123,6 +127,7 @@ I use [Corvus](./Docs/corvus-protocol.md) as a protocol for reminding myself to 
 - Personal Inventory
 - Travel
 - Health
+- Education — [Zeno](./Areas/Zeno/README.md)
 - Friends & Extended Family
 
 ## Initial Working Inventory
@@ -136,7 +141,7 @@ I treat projects as finite efforts with an intended outcome or finish point. I g
 - Plutus — current finances and debts work
 - Artemis — career and job hunting
 - Stylus — writing and poetry work
-- Veda — shared AI skills repository
+- Vedas — shared AI skills repository
 - Effemeral — Spotify and Last.fm music organiser
 - Mantarray — freelance web development
 - Portfolio — overall portfolio work
@@ -149,7 +154,7 @@ I treat projects as finite efforts with an intended outcome or finish point. I g
 - Apollo — work relating to Jose, Mariana, and the Child Arrangements Order
 - Medusa — ex-partner and divorce archive or active case work
 - Nissa — digital clean-up, subscriptions, and online media organisation
-- Lucien — central conduit and personal AI runner
+- Lucian — central conduit and personal AI runner
 - Athena — main personal knowledge-management layer
 - Sinora — application I am currently building
 
@@ -178,7 +183,7 @@ I treat life areas as ongoing responsibilities. I give each area a standard to m
 
 ### Deferred Classification Decisions
 
-- I will decide whether Plutus, Medusa, Lucien, and Athena should remain projects or become ongoing systems or areas after my first pilot.
+- I will decide whether Plutus, Medusa, Lucian, and Athena should remain projects or become ongoing systems or areas after my first pilot.
 - I will reconcile the legacy `Projects/Perseus/` grouping with the canonical `Areas/Perseus/` record before I add more material there.
 - I will add further life areas as they become visible through daily capture and weekly reviews.
 

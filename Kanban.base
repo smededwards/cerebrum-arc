@@ -1,0 +1,12 @@
+views:
+  - type: kanban
+    name: View
+    groupBy:
+      property: file.folder
+      direction: ASC
+  - type: kanban
+    name: View 2
+    groupBy:
+      property: tags
+      direction: ASC
+    image: file.file

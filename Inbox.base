@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("Inbox/Daily Capture")
+    - file.name != "README"
+properties:
+  file.name:
+    displayName: Capture
+  note.captured:
+    displayName: Captured
+  note.type:
+    displayName: Type
+  note.next_action:
+    displayName: Next Action
+  note.due:
+    displayName: Due Date
+  note.review:
+    displayName: Review Date
+views:
+  - type: table
+    name: Unprocessed Capture
+    order:
+      - file.name
+      - note.captured
+      - note.type
+      - note.next_action
+      - note.due
+      - note.review
+  - type: list
+    name: Capture List

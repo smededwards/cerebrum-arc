@@ -5,3 +5,23 @@ I use reviews to keep the system current and turn captured information into deci
 - Weekly — I process the backlog, record learning, update projects and areas, and set next week's priorities.
 - Every 15 days — I review and adjust the current sprint.
 - Every 90 days — I review direction, outcomes, and improvements to the system.
+
+## Weekly Review Output
+
+Each weekly review should leave me with:
+
+- a processed or deliberately retained inbox;
+- current project and area records;
+- reviewed due dates, waiting items, and paused review dates;
+- a short record of learning or decisions; and
+- a small set of priorities for the coming week.
+
+I record the review in a dated file. I leave unknown information blank and record the follow-up question instead of guessing.
+
+## 15-Day Review Output
+
+I use the 15-day review to adjust the current sprint. I check whether my active priorities still fit my available time, remove work that has lost its value, and bring forward anything that needs a decision.
+
+## 90-Day Cycle
+
+I use the [90-day cycle](./90-day-cycle.md) to review direction, outcomes, active commitments, and the maintenance cost of Cerebrum.

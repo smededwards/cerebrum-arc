@@ -1,0 +1,23 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("Reviews")
+properties:
+  file.name:
+    displayName: Review
+  note.review_type:
+    displayName: Review Type
+  note.review_date:
+    displayName: Review Date
+  file.mtime:
+    displayName: Last Updated
+views:
+  - type: table
+    name: Review Register
+    order:
+      - review_date
+      - review_type
+      - file.name
+      - file.mtime
+  - type: cards
+    name: Review Cards
