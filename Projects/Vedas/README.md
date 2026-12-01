@@ -1,8 +1,8 @@
-# Veda
+# Vedas
 
 ## Role
 
-I use Veda for my shared AI skills repository.
+I use Vedas for my shared AI skills repository.
 
 ## How I Expand This Project
 

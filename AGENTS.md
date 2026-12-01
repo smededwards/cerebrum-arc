@@ -28,6 +28,8 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 
 ## Pull requests
 
+- I name branches using the Conventional Commit type directly, such as `feat/cerebrum-vault-expansion`, `fix/links`, or `docs/agents`.
+- I do not add a `codex/` prefix to branch names.
 - I use Conventional Commits for every pull request title.
 - I use a supported type such as `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, or `ci`.
 - I use the form `type(scope): description`, with the scope optional.

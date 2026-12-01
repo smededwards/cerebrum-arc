@@ -6,6 +6,10 @@ I use these boundaries for skills used in Cerebrum.
 
 I use Obsidian and this repository as my first implementation surface. Skills may read and update Cerebrum files within the requested scope. I use `Cerebrum.md` as my catalogue, `Projects/` for finite projects, `Areas/` for ongoing responsibilities, `Reviews/` for review records, `Docs/` for system documentation, and `Aether/` for the archive.
 
+I use the Dashboard as a working attention view, not as a second database. Skills may update its links and concise attention notes when the canonical records change.
+
+I keep project and area detail in the canonical record. I do not duplicate full records in the Dashboard, task queue, or review files.
+
 ## Notion
 
 Notion is part of my planned system, but I have deferred it until my Obsidian setup is working properly. I do not create a second task database or duplicate project records in Notion during this stage.
@@ -31,3 +35,5 @@ Aether stores my completed, inactive, or reference material. A skill must not mo
 ## Codex
 
 I use Codex to route work to the appropriate skill, process information, and maintain repository files. A skill must stay within its declared scope and must not infer permission for unrelated external actions.
+
+When a skill identifies a possible archive candidate, it reports the candidate and reason. It waits for my confirmation before moving anything to Aether.

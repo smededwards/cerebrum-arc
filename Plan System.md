@@ -1,4 +1,4 @@
-# Plan Second Brain and Bullet Journal System
+# Plan System
 
 I am using this plan to turn my ideas for a personal system into a workable structure for life, projects, knowledge, and review. I am defining what belongs in the system, how Obsidian, Notion, Codex, and paper or digital journaling divide the work, and what a small first version needs to prove.
 
@@ -64,7 +64,7 @@ I want a reliable view of what needs attention. I also want the system to organi
 - I can identify what needs attention across projects and life areas from one working attention view.
 - I can capture new commitments quickly without deciding their final home immediately.
 - I can get urgent commitments into the structured task system the same day.
-- My weekly review produces a processed backlog, a learning record, updated records, and next week’s priorities.
+- My weekly review produces a processed backlog, a learning record, updated records, and next week's priorities.
 - I can bring paused work back for a deliberate decision through its review date.
 - I can keep using the system when I miss a review, without requiring detailed maintenance for it to function.
 

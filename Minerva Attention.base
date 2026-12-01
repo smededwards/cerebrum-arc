@@ -1,0 +1,44 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.name == "README"
+    - or:
+        - file.inFolder("Projects")
+        - file.inFolder("Areas")
+properties:
+  file.name:
+    displayName: Record
+  note.type:
+    displayName: Type
+  note.status:
+    displayName: Status
+  note.next_action:
+    displayName: Next Action
+  note.due:
+    displayName: Due Date
+  note.review:
+    displayName: Review Date
+  note.parent:
+    displayName: Parent
+views:
+  - type: table
+    name: Attention Table
+    order:
+      - file.name
+      - type
+      - status
+      - next_action
+      - due
+      - review
+      - parent
+  - type: kanban
+    name: Attention Board
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - now
+      - next
+      - waiting
+      - paused
+      -

@@ -7,6 +7,8 @@ description: Create or maintain Cerebrum records for finite projects and ongoing
 
 I use this skill when I need to create, clarify, or update a project or life-area record.
 
+I keep the fields that support the Minerva attention view lightweight. I add a due date when timing matters and a review date when I pause an item.
+
 ## Project Records
 
 I treat projects as finite efforts with an intended outcome or finish point. I keep each record focused on:
@@ -15,6 +17,7 @@ I treat projects as finite efforts with an intended outcome or finish point. I k
 - Current status
 - Next action
 - Due date, when relevant
+- Review date, when paused
 - Useful notes and links
 
 ## Life-Area Records
@@ -25,6 +28,7 @@ I treat areas as ongoing responsibilities. I keep each record focused on:
 - Current concern
 - Next action, when needed
 - Due date, when a concern or commitment is time-sensitive
+- Review date, when paused
 
 ## Boundaries
 

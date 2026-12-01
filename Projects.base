@@ -1,0 +1,30 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.name == "README"
+    - file.inFolder("Projects")
+properties:
+  file.name:
+    displayName: Project
+  note.status:
+    displayName: Status
+  note.next_action:
+    displayName: Next Action
+  note.due:
+    displayName: Due Date
+  note.review:
+    displayName: Review Date
+  note.parent:
+    displayName: Parent
+views:
+  - type: table
+    name: Project Register
+    order:
+      - file.name
+      - note.status
+      - note.next_action
+      - note.due
+      - note.review
+      - note.parent
+  - type: cards
+    name: Project Cards

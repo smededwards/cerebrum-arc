@@ -14,8 +14,14 @@ I use this page as my starting point for the system.
 - [[Docs/decision-log|Decision log]]
 - [[Skills/README|Skills]]
 - [[Aether/README|Aether archive]]
+- [[Reviews/90-day-cycle|90-day cycle]]
+- [[Docs/project-area-templates|Project and area templates]]
 
 ## Current Attention
+
+I use [[Docs/minerva-attention-system|Minerva's attention system]] to decide which records belong in the working view and how I distinguish now, next, waiting, and paused work.
+
+### Active Projects And Areas
 
 - [[Projects/Plutus/README|Plutus]] — finances and debts.
 - [[Projects/Artemis/README|Artemis]] — career and job hunting.
@@ -23,6 +29,13 @@ I use this page as my starting point for the system.
 - [[Projects/Minerva/Sinora/README|Sinora]] — application currently being built.
 - [[Docs/corvus-protocol|Corvus]] — contact and follow-up protocol under development.
 - [[Areas/Perseus/README|Perseus]] — personal reference and health information.
+
+### Attention Review
+
+- Now: I place work here when I need to act during the current week.
+- Due Soon: I place time-sensitive commitments and upcoming deadlines here.
+- Waiting: I place items here after I have taken my action and am waiting for a response or date.
+- Paused / Review: I place deliberately paused items here until their Review Date returns them to attention.
 
 ## Current operating rules
 
@@ -37,3 +50,8 @@ I use this page as my starting point for the system.
 - Weekly: I process the backlog, record learning, update records, and set next week's priorities.
 - Every 15 days: I review and adjust the current sprint.
 - Every 90 days: I review direction, outcomes, and the system itself.
+
+## System Records
+
+- [[Docs/decision-log|Decision log]] — I record decisions that change how I use Cerebrum.
+- [[Reviews/README|Review records]] — I keep dated weekly and longer-term reviews here.

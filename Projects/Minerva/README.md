@@ -4,9 +4,11 @@
 
 I use Minerva to organise and remember my development projects. I connect active development work with the knowledge, decisions, research, and history I need to support it.
 
+I also use [[Docs/minerva-attention-system|Minerva's attention system]] as the trusted working view for deciding what needs attention across my projects and life areas.
+
 ## Related Projects
 
-- [[Projects/Veda/README|Veda]] — my shared AI skills repository.
+- [[Projects/Vedas/README|Vedas]] — my shared AI skills repository.
 - [[Projects/Effemeral/README|Effemeral]] — my Spotify and Last.fm music organiser.
 - [[Projects/Minerva/Mantarray/README|Mantarray]] — my freelance web development.
 - [[Projects/Minerva/Portfolio/README|Portfolio]] — my overall portfolio work.
@@ -20,3 +22,7 @@ I use Minerva to organise and remember my development projects. I connect active
 - Due Date:
 - Technical Decisions:
 - Useful Notes And Links:
+
+## Attention View
+
+I keep the working attention view on the [[Dashboard|Cerebrum Dashboard]]. I keep the rules for active, waiting, paused, and review-dated work in the [Minerva attention system](../../Docs/minerva-attention-system.md).

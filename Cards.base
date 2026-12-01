@@ -1,0 +1,5 @@
+views:
+  - type: cards
+    name: View
+  - type: table
+    name: View 2

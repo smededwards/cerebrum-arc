@@ -1,0 +1,26 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.inFolder("Aether")
+properties:
+  file.name:
+    displayName: Archive Item
+  note.archive_type:
+    displayName: Archive Type
+  note.archived:
+    displayName: Archived
+  note.original_location:
+    displayName: Original Location
+  file.mtime:
+    displayName: Last Updated
+views:
+  - type: table
+    name: Archive Register
+    order:
+      - file.name
+      - note.archive_type
+      - note.archived
+      - note.original_location
+      - file.mtime
+  - type: cards
+    name: Archive Cards
