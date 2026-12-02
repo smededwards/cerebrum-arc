@@ -18,9 +18,9 @@ views:
     name: Archive Register
     order:
       - file.name
-      - note.archive_type
-      - note.archived
-      - note.original_location
+      - archive_type
+      - archived
+      - original_location
       - file.mtime
   - type: cards
     name: Archive Cards

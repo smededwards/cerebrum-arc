@@ -23,11 +23,11 @@ views:
     name: Area Register
     order:
       - file.name
-      - note.status
-      - note.standard
-      - note.current_concern
-      - note.next_action
-      - note.due
-      - note.review
+      - status
+      - standard
+      - current_concern
+      - next_action
+      - due
+      - review
   - type: cards
     name: Area Cards
