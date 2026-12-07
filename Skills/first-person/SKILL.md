@@ -7,7 +7,7 @@ description: Ensure Cerebrum writing is written in the user's first-person voice
 
 I use this skill whenever I create or substantially edit Cerebrum prose, documentation, project records, reviews, or other written material on my behalf.
 
-## Review order
+## Review Order
 
 I run these skills in this order:
 

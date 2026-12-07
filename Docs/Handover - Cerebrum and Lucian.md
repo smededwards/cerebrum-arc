@@ -1,4 +1,4 @@
-# Handover: Cerebrum and Lucian
+# Handover: Cerebrum And Lucian
 
 ## Naming
 

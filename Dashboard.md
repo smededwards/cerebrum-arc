@@ -37,7 +37,7 @@ I use [[Docs/minerva-attention-system|Minerva's attention system]] to decide whi
 - Waiting: I place items here after I have taken my action and am waiting for a response or date.
 - Paused / Review: I place deliberately paused items here until their Review Date returns them to attention.
 
-## Current operating rules
+## Current Operating Rules
 
 - I use paper for daily capture and reflection.
 - I transfer urgent commitments into the digital system each day.
@@ -45,7 +45,7 @@ I use [[Docs/minerva-attention-system|Minerva's attention system]] to decide whi
 - I keep Obsidian as my first implementation surface.
 - I keep Notion deferred until my Obsidian setup works properly.
 
-## Review rhythm
+## Review Rhythm
 
 - Weekly: I process the backlog, record learning, update records, and set next week's priorities.
 - Every 15 days: I review and adjust the current sprint.

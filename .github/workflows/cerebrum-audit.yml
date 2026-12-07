@@ -35,3 +35,13 @@ jobs:
           fi
 
           python3 scripts/check-cerebrum.py
+
+  markdown-headings:
+    name: Markdown heading case
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+
+      - name: Check Markdown headings
+        run: python3 scripts/check-markdown-headings.py

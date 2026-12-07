@@ -16,7 +16,7 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 - I use `Skills/` for reusable skills and guidance for the Cerebrum system.
 - I use `Plan Second Brain and Bullet Journal System.md` to record the agreed operating model and future development path.
 
-## Working rules
+## Working Rules
 
 - I preserve my existing names and folder structure unless I request a rename.
 - I keep project records distinct from ongoing life areas.
@@ -26,7 +26,7 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 - I keep skills within the boundaries in `Skills/TOOL-BOUNDARIES.md` and their declared scope.
 - Whenever I create or edit written content, I run the `First Person` skill in `Skills/first-person/SKILL.md`. It runs `write-like-me:write-like-me`, `humanizer`, and `grammar-check` in that order.
 
-## Pull requests
+## Pull Requests
 
 - I name branches using the Conventional Commit type directly, such as `feat/cerebrum-vault-expansion`, `fix/links`, or `docs/agents`.
 - I do not add a `codex/` prefix to branch names.
@@ -35,5 +35,7 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 - I use the form `type(scope): description`, with the scope optional.
 - My examples are `docs(agents): define repository workflow` and `feat(inbox): add daily capture index`.
 - I use GitHub Actions to check pull request titles, commit messages, and Markdown formatting.
+- I write all visible Markdown headings in Title Case and rely on the Markdown heading case check to block inconsistent headings.
 - I use `scripts/check-cerebrum.py` to audit the Cerebrum structure.
-- I require the `Conventional Commit title`, `Conventional Commit messages`, `Markdownlint`, and `Cerebrum structure` checks before I merge a pull request when GitHub branch protection allows it.
+- I use `scripts/check-markdown-headings.py` to audit Markdown heading case.
+- I require the `Conventional Commit title`, `Conventional Commit messages`, `Markdownlint`, `Markdown heading case`, and `Cerebrum structure` checks before I merge a pull request when GitHub branch protection allows it.

@@ -4,7 +4,7 @@
 
 I use Portfolio for my overall portfolio work.
 
-## Related projects I keep here
+## Related Projects I Keep Here
 
 - [[Projects/Minerva/Aeon/README|Aeon]] / [[Projects/Minerva/Aeon/Flux/README|Flux]] — my portfolio functionality and plugin customisations.
 - [[Projects/Minerva/Rune/README|Rune]] / [[Projects/Minerva/Rune/Auger/README|Auger]] — my portfolio block editor customisations.
