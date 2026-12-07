@@ -6,13 +6,17 @@ I use Minerva to organise and remember my development projects. I connect active
 
 I also use [[Docs/minerva-attention-system|Minerva's attention system]] as the trusted working view for deciding what needs attention across my projects and life areas.
 
+## Name
+
+Minerva is the Roman goddess associated with wisdom, strategy, and crafts, and is commonly identified with the Greek Athena. I use the name for the part of Cerebrum that helps me organise development work and decide what deserves attention.
+
 ## Related Projects
 
-- [[Projects/Vedas/README|Vedas]] — my shared AI skills repository.
-- [[Projects/Minerva/Effemeral/README|Effemeral]] — my Spotify and Last.fm music organiser.
-- [[Projects/Minerva/Mantarray/README|Mantarray]] — my freelance web development.
-- [[Projects/Minerva/Portfolio/README|Portfolio]] — my overall portfolio work.
-- [[Projects/Minerva/Oishin/README|Oishin]] — my phone and watch hourly notification app.
+- [[Projects/Vedas/README|Vedas]] - my shared AI skills repository.
+- [[Projects/Minerva/Effemeral/README|Effemeral]] - my Spotify and Last.fm music organiser.
+- [[Projects/Minerva/Mantarray/README|Mantarray]] - my freelance web development.
+- [[Projects/Minerva/Portfolio/README|Portfolio]] - my overall portfolio work.
+- [[Projects/Minerva/Oishin/README|Oishin]] - my phone and watch hourly notification app.
 
 ## How I Expand This Project
 

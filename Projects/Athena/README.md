@@ -4,6 +4,10 @@
 
 I use Athena for my cross-project knowledge base.
 
+## Name
+
+Athena is the Greek goddess associated with wisdom, strategy, and crafts. I use the name for the knowledge layer that helps me turn information into useful understanding.
+
 ## How I Expand This Project
 
 - Desired Outcome:

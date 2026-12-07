@@ -4,6 +4,10 @@
 
 I use Oishin for my phone and watch hourly notification app.
 
+## Name
+
+I chose Oishin as the name for this phone and watch application. I have not assigned it a reliable standard etymology, so I keep its meaning tied to the app's role as a time and attention signal.
+
 ## How I Expand This Project
 
 - Desired Outcome:
