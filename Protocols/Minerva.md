@@ -14,6 +14,10 @@ I keep the view deliberately split. Projects and areas appear together when I de
 
 I use the minimal YAML frontmatter defined in [Cerebrum Metadata Schema](../Docs/metadata-schema.md). I use explicit fields only; I do not infer attention from note prose.
 
+## Google Drive
+
+I keep the corresponding [Minerva Protocol folder](https://drive.google.com/drive/folders/1doIGrSHgoHeSo3tTXaryxaQvTkONw7Me) in Google Drive.
+
 ## What I Put In The View
 
 I include an item when it is active, paused but due for review, time-sensitive, or waiting for a decision or response.
