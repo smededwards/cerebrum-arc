@@ -4,7 +4,7 @@ I use this folder for reusable skills, workflows, and guidance for operating the
 
 I add a skill here when it represents a repeatable way of working across projects or life areas. I keep project-specific instructions in the relevant project folder.
 
-## Tool boundaries
+## Tool Boundaries
 
 - I use Obsidian files as my first implementation surface. I use the Cerebrum repository for structure, durable notes, journals, documentation, and project context.
 - I defer Notion until my Obsidian setup works properly. My skills must not create or maintain a parallel Notion task system yet.
@@ -13,7 +13,7 @@ I add a skill here when it represents a repeatable way of working across project
 - I treat GitHub and pull requests as external project workflows. My skills may inspect or prepare changes when requested, but do not commit, push, or create a pull request without my explicit instruction.
 - I require every pull request title to follow Conventional Commits. My repository workflow checks this requirement.
 
-## Required skills
+## Required Skills
 
 - [humanizer](./humanizer/SKILL.md) — I use this to edit prose, remove AI writing patterns, and preserve meaning.
 - [first-person](./first-person/SKILL.md) — I use this to ensure my writing stays in first person, using writing style, humanizer, and grammar reviews in order.

@@ -2,7 +2,7 @@
 
 I use this file to hold useful ideas for developing Cerebrum. These are proposals, not active requirements. I promote an item into the working system only after deciding that it solves a real problem.
 
-## Implemented additions
+## Implemented Additions
 
 ### Decision Log
 
@@ -34,7 +34,7 @@ I am considering templates for:
 - 90 day review
 - Decision record
 
-### Maturity checks
+### Maturity Checks
 
 I may add checks that report whether active records have the information I need to work with them. A project may need an outcome, status, next action, and due date where relevant. An area may need a standard, current concern, and next action when needed.
 
