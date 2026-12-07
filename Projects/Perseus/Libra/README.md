@@ -8,6 +8,10 @@ I use Libra for my reading and book-collection work.
 
 Libra is Latin for "scales" and is the name of the Scales constellation. I use the name for a reading system that helps me keep a balanced view of books I own, want to read, and have read.
 
+## Google Drive
+
+I keep the corresponding [Libra folder](https://drive.google.com/drive/folders/15AOP0MKEc1MdlVgnV_OP00vFNS52YYnJ) in Google Drive.
+
 - I record the books I own across physical, ebook, and audiobook formats.
 - I keep a reading list and record what I have read.
 

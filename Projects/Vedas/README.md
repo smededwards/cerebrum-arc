@@ -8,6 +8,10 @@ I use Vedas for my shared AI skills repository.
 
 Veda is a Sanskrit word associated with knowledge, and the Vedas are a body of ancient Indian sacred texts. I use the name for shared knowledge and reusable skills.
 
+## Google Drive
+
+I keep the corresponding [Vedas folder](https://drive.google.com/drive/folders/13z9a3h4-lhE1BRGE81PXDbhntj9B9jAJ) in Google Drive.
+
 ## How I Expand This Project
 
 - Desired Outcome:

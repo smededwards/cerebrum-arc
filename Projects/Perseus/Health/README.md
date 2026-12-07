@@ -8,6 +8,10 @@ I use Health for health-related work that needs a finite outcome. My ongoing per
 
 Health is the plain-language name for work concerned with my physical and mental wellbeing. I use it here for finite health projects while keeping ongoing reference information in Perseus.
 
+## Google Drive
+
+I keep the corresponding [Health folder](https://drive.google.com/drive/folders/1hiZ4eE0xrkW9brpAFuy_UuxrlDwz-9BC) in Google Drive.
+
 ## How I Expand This Project
 
 - Desired Outcome:

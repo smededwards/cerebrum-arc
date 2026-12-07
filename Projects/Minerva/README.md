@@ -10,6 +10,10 @@ I also use [[Docs/minerva-attention-system|Minerva's attention system]] as the t
 
 Minerva is the Roman goddess associated with wisdom, strategy, and crafts, and is commonly identified with the Greek Athena. I use the name for the part of Cerebrum that helps me organise development work and decide what deserves attention.
 
+## Google Drive
+
+I keep the corresponding [Minerva folder](https://drive.google.com/drive/folders/1iLymTZMHDubpdvjuFzdDrUeoVnAtR-To) in Google Drive.
+
 ## Related Projects
 
 - [[Projects/Vedas/README|Vedas]] - my shared AI skills repository.

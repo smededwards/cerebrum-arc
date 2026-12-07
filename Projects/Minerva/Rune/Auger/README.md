@@ -8,6 +8,10 @@ I use Auger for the block-editor customisations that sit within Rune.
 
 An auger is a tool used for boring or drilling holes. I use the name for the deeper, more targeted customisations within Rune.
 
+## Google Drive
+
+I keep the corresponding [Auger folder](https://drive.google.com/drive/folders/1KSBluYCuhJF-PyEE1XvhNuyDV2EyLNG2) in Google Drive.
+
 ## How I Expand This Project
 
 - Desired Outcome:
