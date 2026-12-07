@@ -8,7 +8,7 @@ role: Senior Web Developer
 location: Liverpool, UK
 work_pattern: hybrid; up to 3 days per week in Liverpool city centre
 source: Marzipan careers page; Indeed
-url: https://wearemarzipan.com/careers/web-developer
+url: <https://wearemarzipan.com/careers/web-developer>
 salary: £34,000-£40,000
 currency: GBP
 payment_basis: annual salary
@@ -45,7 +45,7 @@ tags: [job-search/opportunity, wordpress, react, headless, full-stack]
 - **Role:** Senior Web Developer
 - **Location / pattern:** Liverpool, UK. Hybrid, with the ability to commute to Liverpool city centre up to three days per week.
 - **Source:** [Marzipan careers page](https://wearemarzipan.com/careers/web-developer); [Indeed listing](https://uk.indeed.com/viewjob?jk=8c404dc27a49c041).
-- **Link:** https://wearemarzipan.com/careers/web-developer
+- **Link:** <https://wearemarzipan.com/careers/web-developer>
 - **Salary:** £34,000-£40,000 annually.
 - **Opportunity type:** Permanent employment, full time.
 - **Opportunity ID:** Unknown.

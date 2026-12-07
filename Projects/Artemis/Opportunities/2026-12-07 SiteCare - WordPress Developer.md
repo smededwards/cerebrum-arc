@@ -8,7 +8,7 @@ role: WordPress Developer
 location: Worldwide
 work_pattern: remote
 source: SiteCare employer application; WP Remote Work
-url: https://sitecare.applytojob.com/apply/SXYlejR18d/WordPress-Developer
+url: <https://sitecare.applytojob.com/apply/SXYlejR18d/WordPress-Developer>
 salary: unknown
 currency: unknown
 payment_basis: unknown

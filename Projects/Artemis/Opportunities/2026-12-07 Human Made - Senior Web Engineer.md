@@ -8,7 +8,7 @@ role: Senior Web Engineer
 location: United Kingdom / EMEA and other regions within 4 hours of UTC+1
 work_pattern: fully remote
 source: Human Made freelancer page / Workable
-url: https://apply.workable.com/humanmade/j/B613C43D6D/apply/
+url: <https://apply.workable.com/humanmade/j/B613C43D6D/apply/>
 salary: unknown
 currency: unknown
 payment_basis: freelance project

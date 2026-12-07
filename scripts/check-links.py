@@ -59,7 +59,7 @@ def check_file(path: Path) -> list[str]:
             continue
 
         for match in WIKILINK.finditer(line):
-            target = match.group(1).strip()
+            target = match.group(1).strip().rstrip("\\")
             if is_template_placeholder(target):
                 continue
             if not any(candidate.exists() for candidate in candidates(path, target)):

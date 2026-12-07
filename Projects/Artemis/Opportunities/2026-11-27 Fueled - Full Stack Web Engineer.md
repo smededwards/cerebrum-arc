@@ -8,7 +8,7 @@ role: Full Stack Web Engineer
 location: Remote - Latin America
 work_pattern: remote
 source: Fueled careers / Greenhouse
-url: https://fueled.com/careers/full-stack-web-engineer-latam/
+url: <https://fueled.com/careers/full-stack-web-engineer-latam/>
 salary: contractor fees paid in USD; amount not listed
 currency: USD
 payment_basis: contractor fees; amount unknown
@@ -31,8 +31,8 @@ tags: [job-search/opportunity, full-stack, wordpress, php, react, remote]
 - **Role:** Full Stack Web Engineer
 - **Location / pattern:** Remote; applicants must be located in Latin America
 - **Source:** Fueled careers / Greenhouse
-- **Link:** https://fueled.com/careers/full-stack-web-engineer-latam/
-- **Application:** https://job-boards.greenhouse.io/fueledcareers/jobs/5428960008
+- **Link:** <https://fueled.com/careers/full-stack-web-engineer-latam/>
+- **Application:** <https://job-boards.greenhouse.io/fueledcareers/jobs/5428960008>
 - **Salary:** Contractor fees are paid in USD; no amount or range is listed
 - **Employment type:** Contract; contractor pool, with possible future full-time transition when fit and business needs align
 - **Posted:** Unknown
@@ -140,8 +140,8 @@ Fueled links to a talent-process page and says all applicants will receive a res
 
 ## Source Record
 
-- **Canonical URL:** https://fueled.com/careers/full-stack-web-engineer-latam/
-- **Application URL:** https://job-boards.greenhouse.io/fueledcareers/jobs/5428960008
+- **Canonical URL:** <https://fueled.com/careers/full-stack-web-engineer-latam/>
+- **Application URL:** <https://job-boards.greenhouse.io/fueledcareers/jobs/5428960008>
 - **Source platform:** Fueled careers and Greenhouse
 - **Job ID:** 5428960008
 - **Posted:** Unknown

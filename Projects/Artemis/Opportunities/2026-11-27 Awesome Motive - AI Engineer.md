@@ -8,17 +8,17 @@ role: AI Engineer
 location: "Remote; Miami Beach, Florida, United States; India; Brazil"
 work_pattern: remote
 source: Workable
-url: https://apply.workable.com/awesomemotive/j/EAE33061D1/
+url: <https://apply.workable.com/awesomemotive/j/EAE33061D1/>
 salary: not listed
 currency: USD
 payment_basis: annual; amount unknown
 date_discovered: 2026-11-27
-last_verified: 2026-11-27
+last_verified: 2026-12-07
 ir35_status: not applicable unless engagement changes
 closing_date: unknown
 priority: medium
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-07
 tags: [job-search/opportunity, ai, engineering, remote]
 ---
 
@@ -31,7 +31,7 @@ tags: [job-search/opportunity, ai, engineering, remote]
 - **Department:** Product
 - **Location / pattern:** Remote. The listing shows Miami Beach, Florida, United States; India; and Brazil.
 - **Source:** Workable
-- **Link:** https://apply.workable.com/awesomemotive/j/EAE33061D1/
+- **Link:** <https://apply.workable.com/awesomemotive/j/EAE33061D1/>
 - **Salary:** Not listed
 - **Employment type:** Full time
 - **Posted:** Unknown; not confirmed on the official advert
@@ -173,8 +173,8 @@ The advert says the company may not respond individually to every applicant and 
 
 ## Source Record
 
-- **Canonical URL:** https://apply.workable.com/awesomemotive/j/EAE33061D1/
-- **Application URL:** https://apply.workable.com/awesomemotive/j/EAE33061D1/apply
+- **Canonical URL:** <https://apply.workable.com/awesomemotive/j/EAE33061D1/>
+- **Application URL:** <https://apply.workable.com/awesomemotive/j/EAE33061D1/apply>
 - **Source platform:** Workable, employer hiring system
 - **Job ID:** wk-awesomemotive-EAE33061D1
 - **Posted:** Unknown; the official page did not expose a posting date during retrieval

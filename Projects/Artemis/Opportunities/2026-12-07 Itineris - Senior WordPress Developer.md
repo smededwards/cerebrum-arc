@@ -70,7 +70,7 @@ My enterprise WordPress and React work at Bauer fits the publishing and platform
 
 ## Source Record
 
-- **Canonical URL** - https://www.itineris.co.uk/job/senior-wordpress-developer/
+- **Canonical URL** - <https://www.itineris.co.uk/job/senior-wordpress-developer/>
 - **Source Platform** - Itineris
 - **Job ID** - unknown
 - **Posted** - unknown

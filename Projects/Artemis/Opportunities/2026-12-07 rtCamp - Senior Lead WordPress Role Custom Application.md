@@ -8,7 +8,7 @@ role: Senior / Lead WordPress Role - Custom Application
 location: Worldwide contractual route; employment limited to US or India work permits
 work_pattern: fully remote
 source: rtCamp careers / Craft your own Job
-url: https://erp.rtcamp.com/careers/job/diy-job
+url: <https://erp.rtcamp.com/careers/job/diy-job>
 salary: unknown
 currency: unknown
 payment_basis: full-time contractual engagement; terms unknown

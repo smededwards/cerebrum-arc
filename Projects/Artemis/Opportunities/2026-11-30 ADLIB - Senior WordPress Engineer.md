@@ -73,7 +73,7 @@ Watching. Decide whether fortnightly London visits are feasible and verify eligi
 
 ## Source Record
 
-- **Canonical URL** - https://www.adlib-recruitment.co.uk/job/senior-wordpress-engineer
+- **Canonical URL** - <https://www.adlib-recruitment.co.uk/job/senior-wordpress-engineer>
 - **Related Source** - [Reed 57586300](https://www.reed.co.uk/jobs/senior-wordpress-engineer/57586300)
 - **Source** - ADLIB advert on Reed
 - **Job ID** - 57586300

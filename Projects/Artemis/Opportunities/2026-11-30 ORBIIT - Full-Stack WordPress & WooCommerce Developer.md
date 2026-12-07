@@ -21,7 +21,7 @@ start_date: "mid-November 2026 as advertised"
 closing_date: "unknown"
 recruiter_or_contact: "unknown"
 date_discovered: 2026-11-30
-last_verified: 2026-11-30
+last_verified: 2026-12-07
 last_interaction: ""
 follow_up_date: "2026-11-30"
 quoted_value: ""
@@ -33,7 +33,7 @@ outstanding_balance: ""
 outcome: ""
 priority: "medium"
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-07
 tags: [job-search/opportunity]
 ---
 
@@ -41,7 +41,7 @@ tags: [job-search/opportunity]
 
 ## Snapshot
 
-- **Location / pattern** - Remote; UK morning and occasional late evening check-ins. remote.
+- **Location / pattern** - Remote; UK morning and occasional late evening check-ins.
 - **Opportunity type** - fixed-term-contract.
 - **Pay** - unknown. Rate unknown. Payment basis unknown.
 - **Duration / workload** - Mid-November 2026 to end of January 2027. full-time workload; flexible hours.
@@ -49,8 +49,8 @@ tags: [job-search/opportunity]
 
 ## Classification And Verification
 
-- **Source status** - Unverified availability; advertised start has passed.
-- **Checked** - 2026-11-30.
+- **Source status** - The public advert and application form remain accessible, but the listing says it was posted over one month ago and asks applicants to verify current availability.
+- **Checked** - 2026-12-07.
 - **Closing date** - unknown.
 
 ## Commercial Record
@@ -73,7 +73,7 @@ Watching. Check whether the project is still recruiting after its planned start,
 
 ## Source Record
 
-- **Canonical URL** - https://itpro.lk/job/15645/full-stack-wordpress-woocommerce-developer-at-orbiit/
+- **Canonical URL** - <https://itpro.lk/job/15645/full-stack-wordpress-woocommerce-developer-at-orbiit/>
 - **Source** - ORBIIT advert on ITPro.lk
 - **Job ID** - 15645
 - **Retrieved** - 2026-11-30

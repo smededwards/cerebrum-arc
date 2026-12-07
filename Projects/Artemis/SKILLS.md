@@ -49,11 +49,11 @@ For a file, change prose only. Keep YAML, template fields, Obsidian links, URLs,
 
 | Task | Skill or reference |
 | --- | --- |
-| Search configured job sources | [[Skills/job-hunter/SKILL|Job Hunter]] |
-| Maintain the vault and weekly reminders | [[Skills/vault-learner-cleaner-reminder/SKILL|Vault Learner/Cleaner/Reminder]] |
-| Format and validate Markdown files | [[Skills/markdown-formatter/SKILL|Markdown Formatter]] |
-| Organise a job advert from a URL | [[Skills/job-organiser/SKILL|Job Organiser]] |
-| Rewrite job-search prose | [[Skills/humanizer/SKILL|Humanizer]] |
+| Search configured job sources | [[Skills/job-hunter/SKILL\|Job Hunter]] |
+| Maintain the vault and weekly reminders | [[Skills/vault-learner-cleaner-reminder/SKILL\|Vault Learner/Cleaner/Reminder]] |
+| Format and validate Markdown files | [[Skills/markdown-formatter/SKILL\|Markdown Formatter]] |
+| Organise a job advert from a URL | [[Skills/job-organiser/SKILL\|Job Organiser]] |
+| Rewrite job-search prose | [[Skills/humanizer/SKILL\|Humanizer]] |
 | Create an opportunity | [[Templates/Opportunity]] |
 | Record an application | [[Templates/Application]] |
 | Prepare for an interview | [[Templates/Interview]] |

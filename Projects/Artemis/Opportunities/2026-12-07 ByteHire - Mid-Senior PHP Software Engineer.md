@@ -69,7 +69,7 @@ I have PHP, automated testing and AI-assisted development evidence. I need to ch
 
 ## Source Record
 
-- **Canonical URL** - https://www.bytehire.io/pages/job-list/mid-senior-php-software-engineer--bh-443c.html
+- **Canonical URL** - <https://www.bytehire.io/pages/job-list/mid-senior-php-software-engineer--bh-443c.html>
 - **Source Platform** - ByteHire
 - **Job ID** - BH-443c
 - **Posted** - 2026-12-01 (recruiter index)

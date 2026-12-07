@@ -8,7 +8,7 @@ role: Experienced Software Engineer
 location: Worldwide
 work_pattern: fully remote
 source: Automattic employer application
-url: https://automattic.com/work-with-us/job/experienced-software-engineer/
+url: <https://automattic.com/work-with-us/job/experienced-software-engineer/>
 salary: 70000-170000
 currency: USD
 payment_basis: annual salary
