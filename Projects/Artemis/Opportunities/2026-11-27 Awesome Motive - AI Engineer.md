@@ -150,7 +150,7 @@ The advert says the company may not respond individually to every applicant and 
 
 ### Fit Signals
 
-- Strong match for production AI engineering, LLM systems, full-stack product work, evaluation, and data-backed features if supported by the user's evidence bank.
+- Strong match for production AI engineering, LLM systems, full-stack product work, evaluation, and data-backed features if supported by my evidence bank.
 - The role explicitly values AI coding-tool fluency, production quality, and the ability to explain technical decisions.
 - The marketing-product context may suit experience with WordPress, SaaS, conversion, content, analytics, or small-business users.
 

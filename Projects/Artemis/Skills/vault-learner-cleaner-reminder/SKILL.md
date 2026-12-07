@@ -8,7 +8,7 @@ metadata:
 
 # Vault Learner/Cleaner/Reminder
 
-Keep Artemis accurate, organised, and useful without deleting the user's history or silently changing the workflow.
+Keep Artemis accurate, organised, and useful without deleting my history or silently changing the workflow.
 
 ## Before Changing Anything
 
@@ -24,7 +24,7 @@ Read `AGENTS.md`, `SKILLS.md`, `Dashboard/Home.md`, `Dashboard/Weekly Review.md`
 
 ## Learner
 
-- Look for stable, repeated patterns in how the user names roles, records evidence, handles follow-ups, or uses skills.
+- Look for stable, repeated patterns in how I name roles, record evidence, handle follow-ups, or use skills.
 - Update `AGENTS.md`, `SKILLS.md`, or a skill file only when the change is clearly supported by repeated workflow evidence or an explicit user instruction.
 - Prefer a small rule or connector update over a broad rewrite.
 - Record each workflow change in `Research/Vault Maintenance Log.md`.
@@ -53,7 +53,7 @@ Refresh `Dashboard/Weekly Review.md` with:
 - new roles from the latest Job Hunter run
 - contract, project, retainer, proposal, invoice, and payment follow-ups
 
-Remove or archive a reminder only when the linked task is visibly complete, the opportunity is closed, or the user has recorded a different next action. Keep the reminder concise and link back to the source note.
+Remove or archive a reminder only when the linked task is visibly complete, the opportunity is closed, or I have recorded a different next action. Keep the reminder concise and link back to the source note.
 
 ## Run Output
 

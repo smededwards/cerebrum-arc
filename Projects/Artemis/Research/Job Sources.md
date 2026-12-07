@@ -59,6 +59,27 @@ Check the watchlist alongside these direct career routes.
 
 ## Contract, Agency, And Project Sources
 
+## Agency Directories And Partner Lists
+
+- **WordPress VIP service partners:** https://wpvip.com/partners/service-partners/directory/
+  - Enterprise WordPress agencies with Europe and capability filters; partnership does not prove hiring.
+- **WP Engine Agency Partner Directory:** https://wpengine.com/agency-directory/
+  - WordPress agency partners to inspect for platform, performance and enterprise delivery work.
+- **Pantheon Partner Directory:** https://directory.pantheon.io/agencies
+  - Vetted WordPress, Drupal and Next.js agencies; check each company's regional hiring route.
+- **Woo Agency Partners:** https://woocommerce.com/products/woo-agency-partners/
+  - WooCommerce agencies useful for PHP, WordPress and ecommerce subcontracting leads.
+- **Codeable UK developers:** https://www.codeable.io/wordpress-developers/country/united-kingdom/
+  - Vetted UK-based WordPress experts; treat as a freelance network, not an employer list.
+- **Clutch WordPress agencies:** https://clutch.co/web-developers/wordpress
+  - Broad agency discovery by country and service; verify every company independently.
+- **Sortlist WordPress agencies:** https://www.sortlist.com/wordpress-design
+  - European agency discovery; not evidence of current hiring.
+- **GoodFirms London WordPress companies:** https://www.goodfirms.co/companies/web-development-agency/wordpress/london
+  - London candidate discovery; verify careers and technical fit.
+- **iT Rate UK WordPress agencies:** https://itrate.co/web-developers/wordpress/gb
+  - Broad UK agency list; use only as a lead source.
+
 - Specialist WordPress and PHP recruiters:
 - Digital agencies and consultancies that use subcontractors:
 - Freelance marketplaces or project networks:

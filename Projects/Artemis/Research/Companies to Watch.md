@@ -37,6 +37,14 @@ These companies are worth checking because they operate large newspapers, magazi
 | [Condé Nast](https://www.condenastcareers.com/) | Platform needs verification by role; global magazine and digital publisher with UK brands. | [Condé Nast careers](https://www.condenastcareers.com/) | Vogue, GQ, Wired, Vanity Fair and The New Yorker create potential digital publishing and platform routes. |
 | [The Telegraph](https://careers.telegraph.co.uk/) | Platform needs verification by role; major UK newspaper and digital subscription publisher. | [Telegraph careers](https://careers.telegraph.co.uk/) | Strong fit for publishing platforms, subscriptions, performance, analytics and editorial tooling. |
 
+## WordPress VIP Europe And UK Shortlist
+
+I keep the detailed evidence in [[Research/WordPress VIP Partners - Europe and UK|WordPress VIP Partners — Europe and UK]]. The strongest regional hiring routes are Human Made, Multidots and Itineris. Angry Creative accepts speculative senior WordPress applications from its Sweden/UK operation. Elementary Digital and Moove Agency are useful UK partner targets, but I did not verify a current named vacancy for either in this check.
+
+## Additional Agency Discovery Sources
+
+I keep the directory sources and their limitations in [[Research/Agency Directories - Europe and UK|Agency Directories — Europe and UK]]. The highest-value additions are WP Engine's Agency Partner Directory, Pantheon's Partner Directory, Woo Agency Partners and Codeable's UK developer directory. I use Clutch, Sortlist, GoodFirms and iT Rate only to discover candidates for independent verification.
+
 ## How I Use The List
 
 - Check official careers pages during the Job Hunter run.

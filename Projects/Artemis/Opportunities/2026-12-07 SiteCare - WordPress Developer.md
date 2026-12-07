@@ -45,7 +45,7 @@ tags: [job-search/opportunity, wordpress, php, react, remote]
 - **Role:** WordPress Developer
 - **Location / pattern:** Worldwide, remote.
 - **Source:** SiteCare employer application; WP Remote Work.
-- **Link:** https://sitecare.applytojob.com/apply/SXYlejR18d/WordPress-Developer
+- **Link:** <https://sitecare.applytojob.com/apply/SXYlejR18d/WordPress-Developer>
 - **Salary:** Unknown.
 - **Opportunity type:** Employer page says full-time; WP Remote Work labels the listing contract/freelance. Needs verification.
 - **Opportunity ID:** SXYlejR18d
@@ -121,9 +121,10 @@ The employer application page describes the role as full-time, remote and mid-le
 - Remote worldwide.
 - Employer application page: full-time, mid-level.
 - WP Remote Work listing: contract/freelance.
-- Competitive hourly or project-based compensation is stated on WP Remote Work, but no amount is given.
-- A $2,000 equipment stipend and paid time off are mentioned on the WP Remote Work listing.
-- Expected collaboration overlap is mentioned, but the hours are not stated.
+- SiteCare's employer page requires availability from 9 am to 5 pm Eastern Time, Monday to Friday.
+- Pay depends on experience and location; no amount is given. The application asks for desired annual salary in USD.
+- SiteCare advertises a $2,000 equipment stipend, 20 days of paid time off and eight paid holidays.
+- The employer page says SiteCare is always hiring for this role.
 
 ### Application Process
 
@@ -150,8 +151,9 @@ The application is made through SiteCare's employer application page. No closing
 
 ### Gaps To Address
 
-- The application page does not state salary or rate.
+- The application page does not state salary or rate, although it asks for desired annual salary in USD.
 - The employer page and WP Remote Work disagree about full-time versus contract/freelance engagement.
+- The 9 am–5 pm Eastern schedule is a material time-zone consideration for UK-based work.
 - The advert does not mention WP-CLI, REST APIs, headless architecture, automated testing or technical leadership as explicit requirements.
 
 ### Questions To Verify
@@ -172,7 +174,7 @@ The application is made through SiteCare's employer application page. No closing
 - **Commercial suitability:** Promising remote route, but compensation and engagement type are unresolved.
 - **Income urgency:** Unknown until payment terms and start timing are confirmed.
 - **Decision:** Watching.
-- **Reason:** Keep under review because the employer application is live and the technical fit is strong. Resolve the employment-type and compensation conflict before applying.
+- **Reason:** Keep under review because the employer application is live and the technical fit is strong. Resolve the employment-type, compensation and Eastern Time schedule before applying.
 
 ## Linked Notes
 
