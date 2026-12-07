@@ -4,6 +4,17 @@
 
 Corvus is a protocol rather than a project. I keep the canonical protocol in [Docs](../../Docs/corvus-protocol.md) and retain this record as a migration redirect.
 
+## Current Status
+
+I have built the first read-only review foundation: a follow-up schema, a review queue, and a reusable Corvus skill. I have not connected live call, message, calendar, or task sources yet.
+
+## Next Action
+
+I will connect approved sources and test whether Corvus can identify useful follow-up candidates without treating every missed contact as an obligation.
+
 ## How I Expand This Project
 
 - Canonical Record: [Corvus Protocol](../../Docs/corvus-protocol.md)
+- Review Queue: [Corvus Review Queue](../../Docs/corvus-review-queue.md)
+- Follow-up Schema: [Corvus Follow-up Schema](../../Docs/corvus-follow-up-schema.yml)
+- Skill: [Corvus Skill](../../Skills/corvus/SKILL.md)

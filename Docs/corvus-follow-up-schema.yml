@@ -1,0 +1,67 @@
+name: corvus-follow-up
+description: A candidate or approved follow-up reviewed through the Corvus protocol.
+required:
+  - type
+  - status
+  - priority
+  - person
+  - channel
+  - trigger
+  - next_action
+  - review_date
+properties:
+  type:
+    const: corvus-follow-up
+  status:
+    enum:
+      - candidate
+      - open
+      - waiting
+      - snoozed
+      - resolved
+      - dismissed
+  priority:
+    enum:
+      - critical
+      - high
+      - medium
+      - low
+  person:
+    type: string
+  channel:
+    enum:
+      - call
+      - sms
+      - email
+      - letter
+      - in-person
+      - other
+  trigger:
+    enum:
+      - missed-call
+      - unanswered-message
+      - promised-follow-up
+      - calendar-event
+      - task
+      - manual-capture
+  next_action:
+    type: string
+  review_date:
+    type: date
+  due_date:
+    type: date
+    nullable: true
+  last_contact_at:
+    type: datetime
+    nullable: true
+  source:
+    type: string
+  sensitivity:
+    enum:
+      - normal
+      - sensitive
+      - restricted
+    default: normal
+  notes:
+    type: string
+    description: Keep this brief and record only what I need to decide the next action.
