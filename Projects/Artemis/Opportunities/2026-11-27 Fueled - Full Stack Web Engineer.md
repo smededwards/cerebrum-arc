@@ -15,11 +15,11 @@ payment_basis: contractor fees; amount unknown
 contract_duration: contractor pool; duration unknown
 ir35_status: not applicable unless UK engagement changes
 date_discovered: 2026-11-27
-last_verified: 2026-11-27
+last_verified: 2026-12-07
 closing_date: unknown
 priority: medium
 created: 2026-11-27
-updated: 2026-11-27
+updated: 2026-12-07
 tags: [job-search/opportunity, full-stack, wordpress, php, react, remote]
 ---
 
@@ -116,7 +116,7 @@ Fueled links to a talent-process page and says all applicants will receive a res
 
 ### Fit Signals
 
-- Strong match for enterprise WordPress, PHP, React/Gutenberg, full-stack delivery, and AI-assisted development if supported by the user's experience.
+- Strong match for enterprise WordPress, PHP, React/Gutenberg, full-stack delivery, and AI-assisted development if supported by my experience.
 - The role is closely aligned with production code, pull requests, code review, client work, and portfolio evidence.
 - Remote LATAM location and normal-working-day collaboration with US teams are explicit requirements.
 
@@ -126,11 +126,11 @@ Fueled links to a talent-process page and says all applicants will receive a res
 - Gather evidence of enterprise or high-traffic WordPress work, custom Gutenberg blocks, React, PHP, and plugin/theme development.
 - Prepare examples of handling incomplete requirements, writing tests, explaining assumptions, and responding to code review.
 - Prepare a concrete example of using AI tools while checking and correcting their output.
-- Confirm whether the user's location is within the LATAM region.
+- Confirm whether my location is within the LATAM region.
 
 ### Questions To Verify
 
-- What contractor fee or rate would apply to the user's location and experience?
+- What contractor fee or rate would apply to my location and experience?
 - Is the contractor engagement paid through a local entity, an independent-contractor agreement, or another arrangement?
 - What is the expected contract length and likely weekly availability?
 - How often must the engineer overlap with US-based teams, and which time zone is used in practice?
@@ -147,6 +147,7 @@ Fueled links to a talent-process page and says all applicants will receive a res
 - **Posted:** Unknown
 - **Retrieved:** 2026-11-27
 - **Advert status:** The page was readable during retrieval; no closing date was shown.
+- **Fresh verification:** 2026-12-07. The official careers index still lists this as a remote contract role, and the official application route remains available.
 
 ## Skill Connectors
 

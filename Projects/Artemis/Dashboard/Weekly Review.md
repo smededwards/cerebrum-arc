@@ -33,7 +33,7 @@ The Sunday maintenance run keeps this page short and current. Work through the u
 
 ## Stale Notes To Review
 
-- No watchlist role has a recorded closing date. The two roles were last verified on 2026-11-27.
+- Most current roles have no recorded closing date. The latest company-watchlist refresh was verified on 2026-12-07.
 - [[Opportunities/2026-11-27 Vatu - Senior PHP Engineer|Vatu]] is closed and unsuccessful. Its archive move needs the eight evidence links updated together.
 
 ## Latest Job Hunter Matches
@@ -43,6 +43,10 @@ The Sunday maintenance run keeps this page short and current. Work through the u
 - [ ] [[Opportunities/2026-11-30 Inspired Thinking Group - Lead Frontend Developer (3-6 month Contract)|Inspired Thinking Group]] — review UK remote terms, rate, IR35 and formal line-management evidence.
 - [ ] [[Opportunities/2026-11-30 ADLIB - Senior WordPress Engineer|ADLIB]] — decide whether fortnightly London visits are workable.
 - [ ] [[Opportunities/2026-11-30 ORBIIT - Full-Stack WordPress & WooCommerce Developer|ORBIIT]] — confirm whether recruitment is still open after the advertised start, then check UK eligibility, rate, IR35 and payment timing.
+- [ ] [[Opportunities/2026-12-07 Multidots - Senior Engineering Manager|Multidots Senior Engineering Manager]] — verify UK employment, salary and expected people-management scope.
+- [ ] [[Opportunities/2026-12-07 Human Made - Senior Web Engineer|Human Made]] — prepare the enterprise WordPress portfolio and confirm freelance rate and project timing.
+- [ ] [[Opportunities/2026-12-07 Automattic - Experienced Software Engineer|Automattic]] — tailor evidence for large-scale PHP/WordPress product engineering and verify UK salary and travel details.
+- [ ] [[Opportunities/2026-12-07 Immediate - Head of Engineering Technical Excellence|Immediate]] — confirm the required number of London office days before deciding whether to apply.
 - See [[Research/Job Hunter Log|Job Hunter Log]] for source coverage.
 - Existing watchlist captures from 2026-11-27 are [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer|Fueled]] and [[Opportunities/2026-11-27 Awesome Motive - AI Engineer|Awesome Motive]].
 

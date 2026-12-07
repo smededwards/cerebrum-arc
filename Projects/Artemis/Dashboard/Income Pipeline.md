@@ -16,6 +16,11 @@ Potential work is not received income. Keep these states distinct.
 - [[Opportunities/2026-11-30 ORBIIT - Full-Stack WordPress & WooCommerce Developer|ORBIIT]] — fixed-term WooCommerce project with availability and commercial terms unverified.
 - [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer|Fueled]] — LATAM contractor pool on the watchlist. USD contractor fees are mentioned. Rate, duration, workload, and payment timing are unknown. The note records IR35 as inapplicable unless the UK engagement changes.
 - [[Opportunities/2026-11-27 Awesome Motive - AI Engineer|Awesome Motive]] — full-time employment on the watchlist. Salary and country eligibility are unconfirmed.
+- [[Opportunities/2026-12-07 Automattic - Experienced Software Engineer|Automattic]] — worldwide remote engineering role with a published $70,000–$170,000 USD salary range. Team, UK employment entity and travel requirements need confirmation.
+- [[Opportunities/2026-12-07 Human Made - Senior Web Engineer|Human Made]] — UK/EMEA freelance WordPress route. Rate, project timing and payment terms are unknown.
+- [[Opportunities/2026-12-07 Multidots - Senior Engineering Manager|Multidots]] — Europe-eligible remote WordPress leadership role. Salary and UK engagement terms are unknown.
+- [[Opportunities/2026-12-07 Multidots - Principal Engineering Manager|Multidots]] — Europe-eligible remote principal WordPress architecture role. Salary and UK engagement terms are unknown.
+- [[Opportunities/2026-12-07 Immediate - Head of Engineering Technical Excellence|Immediate]] — London hybrid publishing-technology leadership role from £100,000. Office attendance and WordPress relevance need confirmation.
 
 ## Due Commercial Checks
 

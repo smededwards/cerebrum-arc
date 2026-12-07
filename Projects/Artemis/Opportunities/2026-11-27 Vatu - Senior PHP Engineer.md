@@ -45,7 +45,7 @@ tags: [job-search/opportunity, closed, unsuccessful, php, wordpress, remote]
 ## Outcome
 
 - **Process status:** Interview completed
-- **Outcome:** Unsuccessful; the user reported that they did not get the role
+- **Outcome:** Unsuccessful; I reported that I did not get the role
 - **Interview date:** Unknown
 - **Feedback:** Not recorded
 - **Outcome source:** User report
@@ -84,7 +84,7 @@ The company said it did not ask applicants to complete homework or coding challe
 
 ## Process History
 
-The user applied, progressed through the interview process, and was not offered the role. The page described an initial interview with the Managing Director followed by a second interview with the Managing Director and Technical Lead. The exact stage reached, interview dates, and feedback are not recorded here.
+I applied, progressed through the interview process, and was not offered the role. The page described an initial interview with the Managing Director followed by a second interview with the Managing Director and Technical Lead. The exact stage reached, interview dates, and feedback are not recorded here.
 
 ## Review And Learning
 

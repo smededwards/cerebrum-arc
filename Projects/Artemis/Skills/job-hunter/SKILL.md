@@ -50,4 +50,4 @@ If no useful roles are found, record that plainly and list the sources that were
 
 ## Recommended Source Growth
 
-Add direct careers pages for employers that repeatedly appear in the user's target market, specialist WordPress boards, and relevant agency or consultancy pages. Track source quality over time so low-signal boards can be deprioritised.
+Add direct careers pages for employers that repeatedly appear in my target market, specialist WordPress boards, and relevant agency or consultancy pages. Track source quality over time so low-signal boards can be deprioritised.
