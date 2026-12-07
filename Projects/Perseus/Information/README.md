@@ -10,7 +10,7 @@ Information is the plain-language name for organised facts and records. I use it
 
 ## Google Drive
 
-I keep the corresponding [Information folder](https://drive.google.com/drive/folders/1khKrlJLThnnl1nhOrpo40bQ9wTRPZ5Yq) in Google Drive.
+I keep the corresponding [Information folder](https://drive.google.com/drive/folders/1OseoZBdogEE-OoffAs_yiRay4kpuMF-N) in Google Drive.
 
 ## How I Expand This Project
 
