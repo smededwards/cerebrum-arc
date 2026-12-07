@@ -11,26 +11,26 @@ tags: [job-search/company]
 
 # {{title}}
 
-## At a glance
+## At A Glance
 
 - **Website:**
 - **Sector:**
 - **Location:**
 - **What they do:**
 
-## Why it may fit
+## Why It May Fit
 
-## Culture and working style
+## Culture And Working Style
 
-## Useful language
+## Useful Language
 
 Words and phrases the company uses for its work, customers, and values:
 
-## Concerns to verify
+## Concerns To Verify
 
 -
 
-## Linked opportunities
+## Linked Opportunities
 
 -
 

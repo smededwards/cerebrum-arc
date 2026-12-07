@@ -10,20 +10,20 @@ metadata:
 
 Keep Artemis Markdown files consistent, readable, and structurally valid without changing their meaning.
 
-## When to run
+## When To Run
 
 - Run when Michael explicitly asks to format, tidy, validate, or check Markdown files.
 - Run as part of `Skills/vault-learner-cleaner-reminder/SKILL.md` during the Sunday maintenance workflow.
 - Limit the run to the requested files or vault areas. If no scope is given, check the vault's Markdown files and report the scope before making broad changes.
 
-## Before editing
+## Before Editing
 
 1. Read `AGENTS.md` and the relevant note or template.
 2. Preserve YAML frontmatter, Obsidian link targets, URLs, template tokens, code blocks, tables, callouts, and quoted source material.
 3. Treat malformed or ambiguous content as a reportable issue, not permission to guess.
 4. Do not run the Humanizer or rewrite prose as part of formatting.
 
-## Safe formatting
+## Safe Formatting
 
 Correct only mechanical issues that are unambiguous:
 
@@ -37,7 +37,7 @@ Correct only mechanical issues that are unambiguous:
 
 Keep filenames and folder locations unchanged. Do not alter frontmatter values, dates, statuses, facts, wording, links, or task state merely to make them look cleaner.
 
-## Accuracy checks
+## Accuracy Checks
 
 After formatting, check:
 
@@ -51,6 +51,6 @@ After formatting, check:
 
 If a check cannot be resolved safely, leave the content unchanged and record the file and issue for review.
 
-## Run output
+## Run Output
 
 Report files checked, files changed, mechanical fixes made, and unresolved issues. Append a short entry to `Research/Vault Maintenance Log.md` when the formatter runs as part of weekly maintenance. Never claim that a file is valid if an unresolved structural issue remains.

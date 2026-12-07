@@ -10,7 +10,7 @@ metadata:
 
 Turn a job-advert URL into a usable Artemis opportunity note.
 
-## When this applies
+## When This Applies
 
 Use this skill when the user provides a URL to a job advert and wants to consider or apply for the role. Read the page itself. Do not rely on the URL slug, search snippets, or an inferred company name when the page contains better evidence.
 
@@ -26,7 +26,7 @@ Use this skill when the user provides a URL to a job advert and wants to conside
 8. Add the source URL and retrieval date. If the page cannot be read, explain why and ask for a pasted advert or accessible URL instead of fabricating a note.
 9. Return a short summary with the created note, the main role details, the strongest skill matches, and any points the user should verify before applying.
 
-## Required extraction
+## Required Extraction
 
 Capture these details when available:
 
@@ -47,7 +47,7 @@ Capture these details when available:
 - visa sponsorship, right-to-work, security-clearance, or other eligibility requirements
 - source platform, canonical URL, requisition ID, and retrieval date
 
-## Useful interpretation
+## Useful Interpretation
 
 Keep interpretation separate from the source text:
 
@@ -59,7 +59,7 @@ Keep interpretation separate from the source text:
 
 Do not score fit unless the user's criteria or evidence are available. If a score would help, label it as a provisional assessment and show the evidence behind it.
 
-## Note structure
+## Note Structure
 
 Use the existing opportunity template, then add:
 
@@ -99,7 +99,7 @@ Use the existing opportunity template, then add:
 
 Do not copy a page's navigation, cookie notice, privacy policy, unrelated recommendations, or duplicate advert text into the note.
 
-## Data and privacy rules
+## Data And Privacy Rules
 
 - Preserve exact numbers, currencies, dates, URLs, names, and quoted requirements.
 - Keep the full description, but remove tracking parameters from the stored canonical URL when doing so does not change the destination.

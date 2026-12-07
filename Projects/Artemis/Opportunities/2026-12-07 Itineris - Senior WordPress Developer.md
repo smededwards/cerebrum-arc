@@ -47,7 +47,7 @@ tags: [job-search/opportunity]
 - **IR35** — unknown
 - **Closing Date** — 2026-12-31
 
-## Classification and Verification
+## Classification And Verification
 
 - **Source Status** — Active on the employer site on 2026-12-07.
 - **Duration** — unknown
@@ -57,7 +57,7 @@ tags: [job-search/opportunity]
 
 Itineris is hiring in-house to build and extend enterprise WordPress sites. The developer tests and ships new features, maintains site structure and works with the creative team. The advert asks for WordPress, PHP, React, Trellis, Bedrock and Sage, plus enterprise security, performance and accessibility. Benefits include a pension and 25 days of holiday plus bank holidays. The advert asks for a CV and a brief introduction through its contact route. The [careers index](https://www.itineris.co.uk/careers/) confirms full-time hours and the closing date.
 
-## Fit and Questions
+## Fit And Questions
 
 My enterprise WordPress and React work at Bauer fits the publishing and platform requirements. I need to check my evidence for Trellis, Bedrock and Sage, and confirm pay, employment tenure, working hours and the frequency of London visits.
 

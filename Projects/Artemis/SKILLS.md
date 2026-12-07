@@ -1,8 +1,8 @@
-# Artemis skills
+# Artemis Skills
 
 Skills are local instructions for recurring work in this vault. Read the relevant skill before changing a note.
 
-## Installed skills
+## Installed Skills
 
 ### Job Hunter
 
@@ -45,7 +45,7 @@ The humanizer is an editing pass, not a content generator. It must keep the sour
 
 For a file, change prose only. Keep YAML, template fields, Obsidian links, URLs, code, commands, and paths unchanged.
 
-## Skill selection
+## Skill Selection
 
 | Task | Skill or reference |
 | --- | --- |
@@ -62,7 +62,7 @@ For a file, change prose only. Keep YAML, template fields, Obsidian links, URLs,
 | Record a contact | [[Templates/Contact]] |
 | Record a skill and evidence | [[Templates/Skill]] |
 
-## Default sequence
+## Default Sequence
 
 1. Choose the relevant template or existing note.
 2. Gather the facts and links before drafting.

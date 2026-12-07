@@ -35,7 +35,7 @@ Rank roles by:
 
 Do not invent a salary, location, closing date, eligibility, rate, IR35 status, payment terms, or remote status. Mark unknowns clearly. Do not apply, contact employers, create accounts, or submit personal information.
 
-## Run output
+## Run Output
 
 Report:
 
@@ -48,6 +48,6 @@ Report:
 
 If no useful roles are found, record that plainly and list the sources that were successfully checked.
 
-## Recommended source growth
+## Recommended Source Growth
 
 Add direct careers pages for employers that repeatedly appear in the user's target market, specialist WordPress boards, and relevant agency or consultancy pages. Track source quality over time so low-signal boards can be deprioritised.

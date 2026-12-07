@@ -6,7 +6,7 @@ source: "[[Skills & Evidence/Michael Edwards - Evidence Profile]]"
 tags: [job-search/skill, devops, cicd]
 ---
 
-# CI/CD and DevOps
+# CI/CD And DevOps
 
 ## Evidence
 
@@ -14,7 +14,7 @@ tags: [job-search/skill, devops, cicd]
 - Mantarray: automated deployment pipelines and code-quality standards.
 - Bauer Media Group: deployment-workflow improvements across distributed teams.
 
-## Related roles
+## Related Roles
 
 - [[Opportunities/2026-11-27 Vatu - Senior PHP Engineer]]
 - [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer]]

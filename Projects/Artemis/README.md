@@ -10,7 +10,7 @@ I have a working structure and five opportunities awaiting decisions. I have no 
 
 I will review the open opportunities in [[Dashboard/Weekly Review]], starting with location eligibility and working arrangements.
 
-## Start here
+## Start Here
 
 Open [[Dashboard/Home]] first.
 

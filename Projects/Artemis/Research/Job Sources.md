@@ -1,6 +1,6 @@
 ---
 type: job-source-list
-updated: 2026-11-27
+updated: 2026-12-07
 tags: [job-search/sources]
 ---
 
@@ -8,23 +8,56 @@ tags: [job-search/sources]
 
 The Job Hunter checks these sources on its Monday run. Add or remove sources here over time.
 
-## Job boards
+## Job Boards
 
-- **WP Remote:** URL to add
+- **WP Remote:** [https://wpremotework.com/](https://wpremotework.com/)
+- **WordPress Jobs:** [https://jobs.wordpress.net/](<https://jobs.wordpress.net/>)
+- **ITG Workable:** [https://itg.workable.com/](<https://itg>
 - **LinkedIn:** URL or search route to add; may require manual login
 - **Reed:** URL or search route to add
 - **Indeed:** URL or search route to add
 - **Glassdoor:** URL or search route to add; may require manual login
 
-## Company career pages
+## Company Career Pages
 
-Add companies that regularly advertise roles matching the profile.
+Check the watchlist alongside these direct career routes.
 
-- Company:
-  - Careers URL:
-  - Role focus:
+- **Automattic:** https://automattic.com/work-with-us/
+  - Role focus: WordPress.com, WordPress VIP, WooCommerce and distributed engineering.
+- **WP Engine:** https://wpengine.com/careers/
+  - Role focus: managed WordPress, platform, performance, security and developer tooling.
+- **Fueled / 10up:** https://fueled.com/careers/
+  - Role focus: enterprise WordPress, PHP, React, Gutenberg and digital products.
+- **Human Made:** https://humanmade.com/freelancer/
+  - Role focus: enterprise WordPress, Altis, architecture and freelance engineering.
+- **rtCamp:** https://erp.rtcamp.com/careers?team=all
+  - Role focus: enterprise WordPress, migrations, platform engineering and open source.
+- **XWP:** https://xwp.co/about/careers/
+  - Role focus: WordPress product teams, performance and publishing platforms.
+- **Multidots:** https://careers.multidots.com/
+  - Role focus: WordPress VIP, PHP, React, Gutenberg and enterprise platforms.
+- **WebDevStudios:** https://webdevstudios.com/careers/
+  - Role focus: custom WordPress, enterprise builds, accessibility and frontend engineering.
+- **Alley:** https://alley.com/careers/
+  - Role focus: WordPress publishing, frontend engineering and performance.
+- **SiteCare:** https://sitecare.com/
+  - Role focus: WordPress maintenance, WooCommerce, Gutenberg and performance.
+- **Codeable:** https://www.codeable.io/freelance-wordpress-developer-jobs/
+  - Role focus: vetted freelance WordPress, PHP and WooCommerce work.
+- **Future plc:** https://www.futureplc.com/careers/
+  - Role focus: specialist media, magazine and digital publishing platforms.
+- **Reach plc:** https://careers.smartrecruiters.com/ReachPlc
+  - Role focus: national, regional and magazine publishing technology and product roles.
+- **Hearst UK:** https://www.hearst.co.uk/careers
+  - Role focus: magazine brands, digital products, data and audience technology.
+- **Immediate:** https://www.immediate.co.uk/jobs/
+  - Role focus: Product & Tech roles across Radio Times, Good Food and other publishing brands; platform needs checking.
+- **Condé Nast:** https://www.condenastcareers.com/
+  - Role focus: global magazine and digital publishing technology.
+- **The Telegraph:** https://careers.telegraph.co.uk/
+  - Role focus: newspaper, subscription, analytics and editorial-platform technology.
 
-## Contract, agency, and project sources
+## Contract, Agency, And Project Sources
 
 - Specialist WordPress and PHP recruiters:
 - Digital agencies and consultancies that use subcontractors:
@@ -34,7 +67,7 @@ Add companies that regularly advertise roles matching the profile.
 
 Track the exact search or careers URL and the source's signal quality. A useful agency relationship may be recorded in `Contacts` even when there is no current opportunity.
 
-## Search terms
+## Search Terms
 
 - WordPress Engineer
 - PHP Engineer
@@ -48,7 +81,7 @@ Track the exact search or careers URL and the source's signal quality. A useful 
 - PHP Maintenance or Support
 - Freelance WordPress Project
 
-## Source rules
+## Source Rules
 
 - Prefer direct employer career pages over aggregators when both exist.
 - Add the exact search or careers URL, not only the site homepage.

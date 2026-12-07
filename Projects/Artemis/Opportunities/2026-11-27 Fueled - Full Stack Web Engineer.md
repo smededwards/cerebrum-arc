@@ -40,9 +40,9 @@ tags: [job-search/opportunity, full-stack, wordpress, php, react, remote]
 - **Job ID:** 5428960008
 - **Retrieved:** 2026-11-27
 
-## Advert summary
+## Advert Summary
 
-### Full description
+### Full Description
 
 Fueled is a digital strategy, design, and engineering agency with a 300+ person team. It has designed and built digital products and experiences for brands including Google, Apple, The New York Times, ESPN, Victoria's Secret, MGM Resorts, Albertsons, and CLEAR.
 
@@ -61,7 +61,7 @@ Work will ship to platforms serving millions of visitors. The team is remote and
 - Work through code-review feedback from senior and lead engineers.
 - Collaborate proactively and asynchronously in English with distributed engineering, design, and delivery teams.
 
-### Expected outcomes
+### Expected Outcomes
 
 - Within the first month, ship merged, production-ready pull requests on a live client project.
 - By three months, independently own tickets from requirement through release, with shorter review cycles as familiarity with the conventions grows.
@@ -69,7 +69,7 @@ Work will ship to platforms serving millions of visitors. The team is remote and
 - Earn the trust of engineering leads through dependable, reviewable pull requests.
 - Finish the contract with enterprise-grade work, sharpened skills, and a possible invitation to collaborate again.
 
-### Required profile
+### Required Profile
 
 - Solid agency or consultancy experience building WordPress solutions for large-scale or enterprise projects with high-traffic sites, demanding clients, and real deadlines.
 - Comfortable across HTML, CSS, modern PHP, JavaScript, and the Gutenberg ecosystem, including custom React.js blocks.
@@ -82,7 +82,7 @@ Work will ship to platforms serving millions of visitors. The team is remote and
 
 - Experience with Fueled open-source tools such as ElasticPress or ClassifAI.
 
-### Package and working arrangement
+### Package And Working Arrangement
 
 - Remote position for applicants anywhere in the LATAM region.
 - Contract position in the Fueled contractor pool.
@@ -90,7 +90,7 @@ Work will ship to platforms serving millions of visitors. The team is remote and
 - Some contractors may be invited to explore a full-time transition when the fit and business needs align.
 - Project invitations are provided through the contractor network when opportunities match expertise and availability.
 
-### Application process
+### Application Process
 
 The Greenhouse application asks for:
 
@@ -112,15 +112,15 @@ The Greenhouse application asks for:
 
 Fueled links to a talent-process page and says all applicants will receive a response.
 
-## Fit and questions
+## Fit And Questions
 
-### Fit signals
+### Fit Signals
 
 - Strong match for enterprise WordPress, PHP, React/Gutenberg, full-stack delivery, and AI-assisted development if supported by the user's experience.
 - The role is closely aligned with production code, pull requests, code review, client work, and portfolio evidence.
 - Remote LATAM location and normal-working-day collaboration with US teams are explicit requirements.
 
-### Gaps to address
+### Gaps To Address
 
 - Prepare a public pull request, open-source contribution, or GitHub commit that demonstrates current engineering quality.
 - Gather evidence of enterprise or high-traffic WordPress work, custom Gutenberg blocks, React, PHP, and plugin/theme development.
@@ -128,7 +128,7 @@ Fueled links to a talent-process page and says all applicants will receive a res
 - Prepare a concrete example of using AI tools while checking and correcting their output.
 - Confirm whether the user's location is within the LATAM region.
 
-### Questions to verify
+### Questions To Verify
 
 - What contractor fee or rate would apply to the user's location and experience?
 - Is the contractor engagement paid through a local entity, an independent-contractor agreement, or another arrangement?
@@ -138,7 +138,7 @@ Fueled links to a talent-process page and says all applicants will receive a res
 - What is the assessment and interview sequence after the application?
 - What conditions determine an invitation to a full-time role?
 
-## Source record
+## Source Record
 
 - **Canonical URL:** https://fueled.com/careers/full-stack-web-engineer-latam/
 - **Application URL:** https://job-boards.greenhouse.io/fueledcareers/jobs/5428960008
@@ -148,7 +148,7 @@ Fueled links to a talent-process page and says all applicants will receive a res
 - **Retrieved:** 2026-11-27
 - **Advert status:** The page was readable during retrieval; no closing date was shown.
 
-## Skill connectors
+## Skill Connectors
 
 - [[Skills & Evidence/WordPress|WordPress]] — direct match for enterprise WordPress, themes, plugins, and Gutenberg.
 - [[Skills & Evidence/PHP|PHP]] — direct match for modern PHP and plugin development.
@@ -158,7 +158,7 @@ Fueled links to a talent-process page and says all applicants will receive a res
 - [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — relevant to deployment and production workflows.
 - [[Skills & Evidence/Testing & Code Quality|Testing and code quality]] — relevant to reviewable, production-ready pull requests.
 
-## Next action
+## Next Action
 
 - [ ] Confirm LATAM location eligibility
 - [ ] Select a public PR, open-source contribution, or GitHub commit

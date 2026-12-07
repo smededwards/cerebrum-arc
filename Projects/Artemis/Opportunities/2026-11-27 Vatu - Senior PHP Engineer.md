@@ -50,7 +50,7 @@ tags: [job-search/opportunity, closed, unsuccessful, php, wordpress, remote]
 - **Feedback:** Not recorded
 - **Outcome source:** User report
 
-## Advert summary
+## Advert Summary
 
 Vatu was looking for a senior PHP engineer to join its UK-based remote team. The role focused on PHP and WordPress, with a strong emphasis on production quality, architecture, accessibility, security, delivery, mentorship, and communication.
 
@@ -65,7 +65,7 @@ The advert said the process was short:
 
 The company said it did not ask applicants to complete homework or coding challenges.
 
-### Key requirements
+### Key Requirements
 
 - Senior-level PHP experience with strong WordPress experience.
 - PHP, including object-oriented PHP, unit testing, static analysis, and REST APIs.
@@ -76,32 +76,32 @@ The company said it did not ask applicants to complete homework or coding challe
 - DevOps, CI/CD pipelines, and build workflows.
 - UK location and the right to work in the UK.
 
-### Vatu codebases referenced
+### Vatu Codebases Referenced
 
 - [Project WordPress](https://github.com/vatu-team/project-wordpress): Composer-based setup based on Roots' Bedrock, GitHub Actions, and code-testing tools.
 - [Base plugin](https://github.com/vatu-team/base-plugin): Starter plugin, object-oriented PHP, testing tools, build scripts, and services.
 - [Base theme](https://github.com/vatu-team/base-theme): Starter theme, testing tools, build scripts, Full Site Editing templates and parts, vanilla CSS, and vanilla JavaScript.
 
-## Process history
+## Process History
 
 The user applied, progressed through the interview process, and was not offered the role. The page described an initial interview with the Managing Director followed by a second interview with the Managing Director and Technical Lead. The exact stage reached, interview dates, and feedback are not recorded here.
 
-## Review and learning
+## Review And Learning
 
-### What to retain
+### What To Retain
 
 - Evidence of senior PHP and WordPress work.
 - Examples covering Full Site Editing, custom blocks, accessibility, testing, static analysis, CI/CD, and security.
 - Examples of architecture decisions, mentoring, delivery under ambiguity, and communication with clients or stakeholders.
 
-### What to investigate
+### What To Investigate
 
 - [ ] Add the application date and interview dates if known
 - [ ] Add any written or verbal feedback if received
 - [ ] Record which examples or questions were difficult
 - [ ] Capture improvements for future senior WordPress/PHP interviews
 
-## Skill connectors
+## Skill Connectors
 
 - [[Skills & Evidence/PHP|PHP]] — direct match for senior PHP, OOPHP, testing, static analysis, and REST APIs.
 - [[Skills & Evidence/WordPress|WordPress]] — direct match for WordPress, Gutenberg, Full Site Editing, and custom blocks.
@@ -111,7 +111,7 @@ The user applied, progressed through the interview process, and was not offered 
 - [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] — direct match for accessibility, responsive design, and performance evidence.
 - [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] — relevant to architecture, delivery, mentoring, and communication.
 
-## Source record
+## Source Record
 
 - **Canonical URL:** https://vatu.dev/va010
 - **Job ID:** VA010

@@ -47,7 +47,7 @@ tags: [job-search/opportunity]
 - **IR35** — outside IR35 (advertised)
 - **Closing Date** — unknown
 
-## Classification and Verification
+## Classification And Verification
 
 - **Source Status** — Active on the recruiter site on 2026-12-07.
 - **Duration** — unknown (conflicting recruiter sources)
@@ -57,7 +57,7 @@ tags: [job-search/opportunity]
 
 ByteHire is recruiting for an undisclosed client. The engineer builds and supports a transaction-driven PHP platform, contributes to architecture, writes automated tests and documentation, and uses coding agents in daily work. Essentials include commercial PHP 8 with Laravel or Symfony, DDD, production event sourcing, hexagonal architecture, BDD with Gherkin and Behat or Cucumber, and PHPUnit or Pest. Useful extras include CQRS, Livewire or Vue, EventSauce, static analysis, architectural tests, billing integrations and regulated-sector experience. Applications go to the ByteHire applicant portal.
 
-## Fit and Questions
+## Fit And Questions
 
 I have PHP, automated testing and AI-assisted development evidence. I need to check whether I can demonstrate production event sourcing, DDD, hexagonal architecture and BDD before tailoring. The [recruiter index](https://www.bytehire.io/open-roles) says six months and gives a posting date of 1 December 2026. The detailed advert says TBC. I need to confirm duration, start date, engagement and payment terms.
 

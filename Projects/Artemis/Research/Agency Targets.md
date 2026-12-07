@@ -14,7 +14,7 @@ Use this page for agencies and consultancies that may have subcontracting, overf
 |---|---|---|---|---|---|
 | Human Made | Enterprise WordPress freelance engineering | [Freelance network](https://humanmade.com/freelancer/) | 2026-11-30 | Review onboarding effort and confirm rates, terms and assignment timing if pursuing | Public talent pool; no immediate assignment advertised |
 
-## Relationship sources
+## Relationship Sources
 
 - WordCamp Manchester 2026 connections:
 - Vatu referral context:
@@ -22,7 +22,7 @@ Use this page for agencies and consultancies that may have subcontracting, overf
 
 Do not proactively contact Indigo Tree colleagues unless Michael explicitly asks. Add a person to `Contacts` before treating a relationship as a follow-up item.
 
-## Qualification checklist
+## Qualification Checklist
 
 - Does the agency use external developers or subcontractors?
 - Is there a current brief, overflow need, or credible route to one?

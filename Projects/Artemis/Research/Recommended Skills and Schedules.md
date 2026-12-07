@@ -4,11 +4,11 @@ updated: 2026-11-27
 tags: [job-search/workflow]
 ---
 
-# Recommended Skills and Schedules
+# Recommended Skills And Schedules
 
 These are useful next additions once the shared opportunity and income model has been used for a few weeks.
 
-## Skills to consider
+## Skills To Consider
 
 ### Opportunity Evaluator
 
@@ -26,7 +26,7 @@ Turn a project enquiry into scope, assumptions, milestones, acceptance criteria,
 
 Reconcile agreed work, invoices, payment dates, expenses, and outstanding balances. It should flag missing records and overdue items without calculating benefits, tax, or take-home pay.
 
-## Schedule recommendations
+## Schedule Recommendations
 
 The Monday 08:00 Job Hunter and Sunday 20:00 Vault Learner/Cleaner/Reminder schedules are active.
 
