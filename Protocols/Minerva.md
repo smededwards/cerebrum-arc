@@ -16,7 +16,7 @@ I use the minimal YAML frontmatter defined in [Cerebrum Metadata Schema](../Docs
 
 ## Google Drive
 
-I keep the corresponding [Minerva Protocol folder](https://drive.google.com/drive/folders/1doIGrSHgoHeSo3tTXaryxaQvTkONw7Me) in Google Drive.
+I keep the corresponding [Minerva Protocol folder](https://drive.google.com/drive/folders/1okz0AOADILlijFUI6WlmtVKTP4BUzNMz) in Google Drive.
 
 ## What I Put In The View
 

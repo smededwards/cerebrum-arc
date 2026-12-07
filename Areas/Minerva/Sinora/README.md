@@ -19,7 +19,7 @@ I chose Sinora as the name for this application. I have not assigned it a fixed 
 
 ## Google Drive
 
-I keep the corresponding [Sinora folder](https://drive.google.com/drive/folders/1naQoJS3TcLbbBXBtTNowQqXAcweLTgry) in Google Drive.
+I keep the corresponding [Sinora folder](https://drive.google.com/drive/folders/1Ayr-PSbjQv2BiJ9uZLsrw035wXQnsGj3) in Google Drive.
 
 ## How I Expand This Project
 

@@ -18,7 +18,7 @@ Samsara is a Sanskrit term for the cycle of birth, death, and rebirth. I use the
 
 ## Google Drive
 
-I keep the corresponding [Samsara folder](https://drive.google.com/drive/folders/1CTVDMgs1vPDCw5WS9Fw9x4gkb5fhpFK4) in Google Drive.
+I keep the corresponding [Samsara folder](https://drive.google.com/drive/folders/1E-jtSRg8O56rfRNPDruGuFkzLN2CyaN6) in Google Drive.
 
 ## How I Expand This Project
 

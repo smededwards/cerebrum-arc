@@ -19,7 +19,7 @@ Veda is a Sanskrit word associated with knowledge, and the Vedas are a body of a
 
 ## Google Drive
 
-I keep the corresponding [Vedas folder](https://drive.google.com/drive/folders/13z9a3h4-lhE1BRGE81PXDbhntj9B9jAJ) in Google Drive.
+I keep the corresponding [Vedas folder](https://drive.google.com/drive/folders/1_m4lp6LjysLRH72YObSuAcjPM-Ga8YR6) in Google Drive.
 
 ## How I Expand This Project
 

@@ -16,7 +16,7 @@ Corvus is Latin for "crow" and is the International Astronomical Union's name fo
 
 ## Google Drive
 
-I keep the corresponding [Corvus folder](https://drive.google.com/drive/folders/1i70tPUHwDFHY2TEscaeRneBVq6FR8aQJ) in Google Drive.
+I keep the corresponding [Corvus folder](https://drive.google.com/drive/folders/10VhluOAs_fRodyCn8ZR2kY8C3Dwy67qm) in Google Drive.
 
 ## Current Status
 

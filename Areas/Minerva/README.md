@@ -19,7 +19,7 @@ Minerva is the Roman goddess associated with wisdom, strategy, and crafts, and i
 
 ## Google Drive
 
-I keep the corresponding [Minerva folder](https://drive.google.com/drive/folders/1iLymTZMHDubpdvjuFzdDrUeoVnAtR-To) in Google Drive.
+I keep the corresponding [Minerva folder](https://drive.google.com/drive/folders/1Bk4FXWmwuaLPMuCAgz-z6dAr8p_OHkYp) in Google Drive.
 
 ## Related Projects
 
