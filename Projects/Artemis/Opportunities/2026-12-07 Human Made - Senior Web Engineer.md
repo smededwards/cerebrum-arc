@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: freelance
 opportunity_id: B613C43D6D
 company: Human Made
@@ -38,7 +38,7 @@ updated: 2026-12-07
 tags: [job-search/opportunity, wordpress, php, javascript, freelance, remote]
 ---
 
-# Senior Web Engineer — Human Made
+# Senior Web Engineer - Human Made
 
 ## Snapshot
 
@@ -100,13 +100,13 @@ This is an excellent technical match for enterprise WordPress work: the advert e
 
 ## Skill Connectors
 
-- [[Skills & Evidence/WordPress|WordPress]] — direct enterprise WordPress, internals and architecture match.
-- [[Skills & Evidence/PHP|PHP]] — direct PHP requirement.
-- [[Skills & Evidence/React|React]] — adjacent JavaScript evidence; React is not explicitly required.
-- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] — direct REST API and complex-system relevance.
-- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] — direct performance and security match.
-- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — supporting engineering-delivery evidence; CI/CD is not explicitly required.
-- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] — direct technical-guidance and autonomous-delivery match.
+- [[Skills & Evidence/WordPress|WordPress]] - direct enterprise WordPress, internals and architecture match.
+- [[Skills & Evidence/PHP|PHP]] - direct PHP requirement.
+- [[Skills & Evidence/React|React]] - adjacent JavaScript evidence; React is not explicitly required.
+- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] - direct REST API and complex-system relevance.
+- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] - direct performance and security match.
+- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] - supporting engineering-delivery evidence; CI/CD is not explicitly required.
+- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] - direct technical-guidance and autonomous-delivery match.
 
 ## Fit And Questions
 

@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: contract
 opportunity_id: 5428960008
 company: Fueled
@@ -23,7 +23,7 @@ updated: 2026-12-07
 tags: [job-search/opportunity, full-stack, wordpress, php, react, remote]
 ---
 
-# Full Stack Web Engineer — Fueled
+# Full Stack Web Engineer - Fueled
 
 ## Snapshot
 
@@ -151,13 +151,13 @@ Fueled links to a talent-process page and says all applicants will receive a res
 
 ## Skill Connectors
 
-- [[Skills & Evidence/WordPress|WordPress]] — direct match for enterprise WordPress, themes, plugins, and Gutenberg.
-- [[Skills & Evidence/PHP|PHP]] — direct match for modern PHP and plugin development.
-- [[Skills & Evidence/React|React]] — direct match for React.js Gutenberg blocks and frontend delivery.
-- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] — supporting evidence for end-to-end web-platform work.
-- [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] — direct match for daily AI-assisted implementation with validation.
-- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — relevant to deployment and production workflows.
-- [[Skills & Evidence/Testing & Code Quality|Testing and code quality]] — relevant to reviewable, production-ready pull requests.
+- [[Skills & Evidence/WordPress|WordPress]] - direct match for enterprise WordPress, themes, plugins, and Gutenberg.
+- [[Skills & Evidence/PHP|PHP]] - direct match for modern PHP and plugin development.
+- [[Skills & Evidence/React|React]] - direct match for React.js Gutenberg blocks and frontend delivery.
+- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] - supporting evidence for end-to-end web-platform work.
+- [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] - direct match for daily AI-assisted implementation with validation.
+- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] - relevant to deployment and production workflows.
+- [[Skills & Evidence/Testing & Code Quality|Testing and code quality]] - relevant to reviewable, production-ready pull requests.
 
 ## Next Action
 

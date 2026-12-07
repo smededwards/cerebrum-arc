@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: permanent-employment
 opportunity_id: ""
 company: Automattic
@@ -38,7 +38,7 @@ updated: 2026-12-07
 tags: [job-search/opportunity, wordpress, php, javascript, remote]
 ---
 
-# Experienced Software Engineer — Automattic
+# Experienced Software Engineer - Automattic
 
 ## Snapshot
 
@@ -47,7 +47,7 @@ tags: [job-search/opportunity, wordpress, php, javascript, remote]
 - **Location / pattern:** Worldwide, fully remote.
 - **Source:** Automattic employer application.
 - **Link:** <https://automattic.com/work-with-us/job/experienced-software-engineer/>
-- **Salary:** $70,000–$170,000 USD annually; Automattic says the range is global and paid in local currency.
+- **Salary:** $70,000-$170,000 USD annually; Automattic says the range is global and paid in local currency.
 - **Opportunity type:** Employer application; employment type is not separately stated.
 - **Opportunity ID:** Not stated.
 - **Rate / payment basis:** Annual salary.
@@ -97,19 +97,19 @@ Automattic is seeking experienced engineers for its product ecosystem, including
 ### Package And Working Arrangement
 
 - Fully remote and globally distributed.
-- Salary range of $70,000–$170,000 USD, stated as global regardless of location and paid in local currency.
+- Salary range of $70,000-$170,000 USD, stated as global regardless of location and paid in local currency.
 - Open vacation policy and country-specific benefits.
 - Travel for team meetups is expected.
 
 ## Skill Connectors
 
-- [[Skills & Evidence/WordPress|WordPress]] — direct match for WordPress.com, Gutenberg and the wider WordPress ecosystem.
-- [[Skills & Evidence/PHP|PHP]] — directly named as a primary language at Automattic.
-- [[Skills & Evidence/React|React]] — relevant to modern JavaScript product and Gutenberg work; the advert does not name React as a requirement.
-- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] — supporting evidence for distributed product and API delivery.
-- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] — relevant to scale and performance-oriented engineering.
-- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — supporting evidence for continuous integration and frequent deployment.
-- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] — relevant to ownership, collaboration and distributed delivery.
+- [[Skills & Evidence/WordPress|WordPress]] - direct match for WordPress.com, Gutenberg and the wider WordPress ecosystem.
+- [[Skills & Evidence/PHP|PHP]] - directly named as a primary language at Automattic.
+- [[Skills & Evidence/React|React]] - relevant to modern JavaScript product and Gutenberg work; the advert does not name React as a requirement.
+- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] - supporting evidence for distributed product and API delivery.
+- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] - relevant to scale and performance-oriented engineering.
+- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] - supporting evidence for continuous integration and frequent deployment.
+- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] - relevant to ownership, collaboration and distributed delivery.
 
 ## Fit And Questions
 
@@ -121,7 +121,7 @@ Automattic is seeking experienced engineers for its product ecosystem, including
 
 ### Gaps To Address
 
-- The advert is broad and does not identify a specific product team, country employment entity or seniority band beyond “experienced”.
+- The advert is broad and does not identify a specific product team, country employment entity or seniority band beyond "experienced".
 - The role expects three to four weeks of travel per year.
 - The application will need product-scale evidence beyond WordPress client delivery.
 

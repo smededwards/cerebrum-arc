@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: "permanent-employment"
 opportunity_id: "57586300"
 company: "ADLIB"
@@ -9,7 +9,7 @@ location: "London"
 work_pattern: "remote-first; fortnightly London office visits"
 source: "ADLIB advert on Reed"
 url: "https://www.adlib-recruitment.co.uk/job/senior-wordpress-engineer"
-salary: "£58,000–£67,000 annually"
+salary: "£58,000-£67,000 annually"
 currency: "GBP"
 payment_basis: "annual salary"
 rate: "unknown"
@@ -37,27 +37,27 @@ updated: 2026-12-07
 tags: [job-search/opportunity]
 ---
 
-# Senior WordPress Engineer — ADLIB
+# Senior WordPress Engineer - ADLIB
 
 ## Snapshot
 
-- **Location / pattern** — London. remote-first; fortnightly London office visits.
-- **Opportunity type** — permanent-employment.
-- **Pay** — £58,000–£67,000 annually. Rate unknown. Payment basis annual salary.
-- **Duration / workload** — permanent. full-time.
-- **IR35** — not applicable.
+- **Location / pattern** - London. remote-first; fortnightly London office visits.
+- **Opportunity type** - permanent-employment.
+- **Pay** - £58,000-£67,000 annually. Rate unknown. Payment basis annual salary.
+- **Duration / workload** - permanent. full-time.
+- **IR35** - not applicable.
 
 ## Classification And Verification
 
-- **Source status** — Active recruiter listing with Apply now; end employer undisclosed.
-- **Checked** — 2026-11-30.
-- **Closing date** — unknown.
+- **Source status** - Active recruiter listing with Apply now; end employer undisclosed.
+- **Checked** - 2026-11-30.
+- **Closing date** - unknown.
 
 ## Commercial Record
 
-- **Payment arrangement** — unknown.
-- **Start date** — unknown.
-- **Commercial stage** — potential opportunity.
+- **Payment arrangement** - unknown.
+- **Start date** - unknown.
+- **Commercial stage** - potential opportunity.
 
 ## Advert Summary
 
@@ -73,14 +73,14 @@ Watching. Decide whether fortnightly London visits are feasible and verify eligi
 
 ## Source Record
 
-- **Canonical URL** — https://www.adlib-recruitment.co.uk/job/senior-wordpress-engineer
-- **Related Source** — [Reed 57586300](https://www.reed.co.uk/jobs/senior-wordpress-engineer/57586300)
-- **Source** — ADLIB advert on Reed
-- **Job ID** — 57586300
-- **Retrieved** — 2026-11-30
-- **Rechecked** — 2026-12-07. The direct recruiter advert shows an Apply control and confirms the salary and fortnightly London visits.
+- **Canonical URL** - https://www.adlib-recruitment.co.uk/job/senior-wordpress-engineer
+- **Related Source** - [Reed 57586300](https://www.reed.co.uk/jobs/senior-wordpress-engineer/57586300)
+- **Source** - ADLIB advert on Reed
+- **Job ID** - 57586300
+- **Retrieved** - 2026-11-30
+- **Rechecked** - 2026-12-07. The direct recruiter advert shows an Apply control and confirms the salary and fortnightly London visits.
 
 ## Next Action
 
 - [ ] Review the conditions in Decision.
-- **Due** — 2026-11-30
+- **Due** - 2026-11-30

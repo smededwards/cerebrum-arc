@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: permanent-employment
 opportunity_id: ""
 company: Multidots
@@ -38,7 +38,7 @@ updated: 2026-12-07
 tags: [job-search/opportunity, wordpress, php, react, leadership, remote]
 ---
 
-# Senior Engineering Manager — Multidots
+# Senior Engineering Manager - Multidots
 
 ## Snapshot
 
@@ -98,13 +98,13 @@ This is a close match for senior WordPress leadership: the role owns an engineer
 
 ## Skill Connectors
 
-- [[Skills & Evidence/WordPress|WordPress]] — direct enterprise WordPress, Gutenberg, block API and plugin match.
-- [[Skills & Evidence/PHP|PHP]] — supporting evidence for WordPress engineering; the advert does not explicitly name PHP.
-- [[Skills & Evidence/React|React]] — directly named through Gutenberg/React expertise.
-- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] — direct REST API and adjacent publishing-platform relevance.
-- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] — direct performance and Core Web Vitals match.
-- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — direct Git workflow, PHPUnit and CI/CD match.
-- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] — direct pod leadership, estimation, hiring, training and pre-sales match.
+- [[Skills & Evidence/WordPress|WordPress]] - direct enterprise WordPress, Gutenberg, block API and plugin match.
+- [[Skills & Evidence/PHP|PHP]] - supporting evidence for WordPress engineering; the advert does not explicitly name PHP.
+- [[Skills & Evidence/React|React]] - directly named through Gutenberg/React expertise.
+- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] - direct REST API and adjacent publishing-platform relevance.
+- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] - direct performance and Core Web Vitals match.
+- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] - direct Git workflow, PHPUnit and CI/CD match.
+- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] - direct pod leadership, estimation, hiring, training and pre-sales match.
 
 ## Fit And Questions
 
@@ -122,7 +122,7 @@ This is a close match for senior WordPress leadership: the role owns an engineer
 
 ### Questions To Verify
 
-- Does “Europe” include UK-based employment or contracting?
+- Does "Europe" include UK-based employment or contracting?
 - What salary range and payment arrangement apply to the UK?
 - How much formal people management is expected compared with technical leadership?
 - What are the working-hours overlap and client-facing meeting expectations?

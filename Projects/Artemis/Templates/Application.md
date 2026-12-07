@@ -12,7 +12,7 @@ outcome: ""
 tags: [job-search/application]
 ---
 
-# Application — {{title}}
+# Application - {{title}}
 
 - **Opportunity:**
 - **Submitted:**

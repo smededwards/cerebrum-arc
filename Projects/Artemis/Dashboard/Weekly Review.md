@@ -23,8 +23,8 @@ The Sunday maintenance run keeps this page short and current. Work through the u
 
 ## Companies To Research
 
-- [[Opportunities/2026-11-27 Awesome Motive - AI Engineer|Awesome Motive]] — verify eligible countries, employment entity, and salary range before tailoring.
-- [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer|Fueled]] — if location eligibility is met, verify fee, workload, and payment terms.
+- [[Opportunities/2026-11-27 Awesome Motive - AI Engineer|Awesome Motive]] - verify eligible countries, employment entity, and salary range before tailoring.
+- [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer|Fueled]] - if location eligibility is met, verify fee, workload, and payment terms.
 
 ## Interview Preparation And Reflection
 
@@ -38,15 +38,16 @@ The Sunday maintenance run keeps this page short and current. Work through the u
 
 ## Latest Job Hunter Matches
 
-- [ ] [[Opportunities/2026-12-07 Itineris - Senior WordPress Developer|Itineris]] — check pay, London visit frequency and Roots stack evidence before the 31 December deadline.
-- [ ] [[Opportunities/2026-12-07 ByteHire - Mid-Senior PHP Software Engineer|ByteHire]] — check production event sourcing and BDD evidence, then confirm duration and payment terms.
-- [ ] [[Opportunities/2026-11-30 Inspired Thinking Group - Lead Frontend Developer (3-6 month Contract)|Inspired Thinking Group]] — review UK remote terms, rate, IR35 and formal line-management evidence.
-- [ ] [[Opportunities/2026-11-30 ADLIB - Senior WordPress Engineer|ADLIB]] — decide whether fortnightly London visits are workable.
-- [ ] [[Opportunities/2026-11-30 ORBIIT - Full-Stack WordPress & WooCommerce Developer|ORBIIT]] — confirm whether recruitment is still open after the advertised start, then check UK eligibility, rate, IR35 and payment timing.
-- [ ] [[Opportunities/2026-12-07 Multidots - Senior Engineering Manager|Multidots Senior Engineering Manager]] — verify UK employment, salary and expected people-management scope.
-- [ ] [[Opportunities/2026-12-07 Human Made - Senior Web Engineer|Human Made]] — prepare the enterprise WordPress portfolio and confirm freelance rate and project timing.
-- [ ] [[Opportunities/2026-12-07 Automattic - Experienced Software Engineer|Automattic]] — tailor evidence for large-scale PHP/WordPress product engineering and verify UK salary and travel details.
-- [ ] [[Opportunities/2026-12-07 Immediate - Head of Engineering Technical Excellence|Immediate]] — confirm the required number of London office days before deciding whether to apply.
+- [ ] [[Opportunities/2026-12-07 Itineris - Senior WordPress Developer|Itineris]] - check pay, London visit frequency and Roots stack evidence before the 31 December deadline.
+- [ ] [[Opportunities/2026-12-07 ByteHire - Mid-Senior PHP Software Engineer|ByteHire]] - check production event sourcing and BDD evidence, then confirm duration and payment terms.
+- [ ] [[Opportunities/2026-11-30 Inspired Thinking Group - Lead Frontend Developer (3-6 month Contract)|Inspired Thinking Group]] - review UK remote terms, rate, IR35 and formal line-management evidence.
+- [ ] [[Opportunities/2026-11-30 ADLIB - Senior WordPress Engineer|ADLIB]] - decide whether fortnightly London visits are workable.
+- [ ] [[Opportunities/2026-11-30 ORBIIT - Full-Stack WordPress & WooCommerce Developer|ORBIIT]] - confirm whether recruitment is still open after the advertised start, then check UK eligibility, rate, IR35 and payment timing.
+- [ ] [[Opportunities/2026-12-07 Multidots - Senior Engineering Manager|Multidots Senior Engineering Manager]] - verify UK employment, salary and expected people-management scope.
+- [ ] [[Opportunities/2026-12-07 Human Made - Senior Web Engineer|Human Made]] - prepare the enterprise WordPress portfolio and confirm freelance rate and project timing.
+- [ ] [[Opportunities/2026-12-07 Automattic - Experienced Software Engineer|Automattic]] - tailor evidence for large-scale PHP/WordPress product engineering and verify UK salary and travel details.
+- [ ] [[Opportunities/2026-12-07 Immediate - Head of Engineering Technical Excellence|Immediate]] - confirm the required number of London office days before deciding whether to apply.
+- [ ] [[Opportunities/2026-12-07 rtCamp - Senior Lead WordPress Role Custom Application|rtCamp custom senior/lead role]] - decide whether to draft a custom proposal and confirm UK contractor terms.
 - See [[Research/Job Hunter Log|Job Hunter Log]] for source coverage.
 - Existing watchlist captures from 2026-11-27 are [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer|Fueled]] and [[Opportunities/2026-11-27 Awesome Motive - AI Engineer|Awesome Motive]].
 

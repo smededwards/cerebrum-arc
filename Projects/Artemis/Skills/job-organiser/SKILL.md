@@ -20,8 +20,8 @@ I use this skill when I provide a URL to a job advert and want to consider or ap
 2. Identify the canonical advert URL, job title, company name, requisition or job ID, and source platform.
 3. Extract the fields in the schema below. Keep the advert's wording where it matters, especially salary, location, eligibility, and requirements.
 4. Separate facts from interpretation. Mark missing, ambiguous, or conflicting details as `unknown` or `needs verification`; never guess.
-5. Create a note in `Opportunities` using `Templates/Opportunity` as the base. Link the company with a note in `Companies` when one exists; create a company note only when I ask or the workflow needs it.
-6. Add a `## Skill connectors` section. Link each requirement to the closest existing note in `Skills & Evidence`, and label it as a direct match, supporting evidence, or gap to address. Do not treat a connector as proof that the requirement is fully met.
+5. Classify the source as a named vacancy or an active custom application route. For a custom route, state clearly that it is not a named vacancy and that work, assignment, start date, and compensation are not guaranteed unless the source says otherwise. Create a note in `Opportunities` using `Templates/Opportunity` as the base only when the employer explicitly invites that route and it is relevant to my search. Link the company with a note in `Companies` when one exists; create a company note only when I ask or the workflow needs it.
+6. Add a `## Skill Connectors` section. Link each requirement to the closest existing note in `Skills & Evidence`, and label it as a direct match, supporting evidence, or gap to address. Do not treat a connector as proof that the requirement is fully met.
 7. If an important requirement has no existing skill note, record it under `Gaps to address`; create a new skill note only when my evidence supports it or I ask for one.
 8. Add the source URL and retrieval date. If the page cannot be read, explain why and ask for a pasted advert or accessible URL instead of fabricating a note.
 9. Return a short summary with the created note, the main role details, the strongest skill matches, and any points I should verify before applying.
@@ -44,6 +44,7 @@ Capture these details when available:
 - office or travel expectations
 - date posted, closing date, and whether the advert appears open
 - application method and any requested documents or questions
+- route classification: named vacancy, active custom route, or speculative contact
 - visa sponsorship, right-to-work, security-clearance, or other eligibility requirements
 - source platform, canonical URL, requisition ID, and retrieval date
 
@@ -56,6 +57,7 @@ Keep interpretation separate from the source text:
 - **Questions to verify:** unclear pay, location, reporting line, travel, sponsorship, working hours, or hiring process
 - **Application effort:** likely tailoring needed, portfolio or case study requested, and any assessment stages
 - **Risk flags:** vague employer identity, missing salary, contradictory location, expired advert, suspicious application route, or requests for sensitive information
+- **Route limits:** whether the employer is advertising a defined role, inviting a tailored proposal, or merely accepting general expressions of interest
 
 Do not score fit unless my criteria or evidence are available. If a score would help, label it as a provisional assessment and show the evidence behind it.
 

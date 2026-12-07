@@ -11,7 +11,7 @@ follow_up_due: ""
 tags: [job-search/interview]
 ---
 
-# Interview — {{title}}
+# Interview - {{title}}
 
 - **Opportunity:**
 - **Stage:**

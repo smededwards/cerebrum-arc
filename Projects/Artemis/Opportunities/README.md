@@ -6,14 +6,14 @@ I use [[Templates/Opportunity]] and link it to the company, application, contact
 
 Opportunity types: `permanent-employment`, `fixed-term-employment`, `contract`, `agency-subcontracting`, `freelance-project`, `retainer`.
 
-Shared statuses: `watching`, `researching`, `contacted`, `tailoring`, `applied`, `screening`, `interviewing`, `proposal`, `active`, `invoiced`, `paid`, `offer`, `closed`.
+Shared statuses: `Watching`, `Researching`, `Contacted`, `Tailoring`, `Applied`, `Screening`, `Interviewing`, `Proposal`, `Active`, `Invoiced`, `Paid`, `Offer`, `Closed`.
 
 Verification confidence:
 
-- `employer-verified` — a current employer advert or application page was checked.
-- `aggregator-only` — the role appears on a job board, but the employer page has not been confirmed.
-- `uncertain` — the sources conflict, access is limited, or the current status cannot be established.
-- `closed` — the employer or source confirms that applications are no longer being accepted.
+- `employer-verified` - a current employer advert or application page was checked.
+- `aggregator-only` - the role appears on a job board, but the employer page has not been confirmed.
+- `uncertain` - the sources conflict, access is limited, or the current status cannot be established.
+- `Closed` - the employer or source confirms that applications are no longer being accepted.
 
 I use one note when the same opportunity appears on several sources. I record the canonical URL, employer or client reference, and any secondary sources instead of creating duplicates. A contact or agency relationship is not automatically an opportunity.
 

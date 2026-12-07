@@ -4,7 +4,7 @@ updated: 2026-12-07
 tags: [job-search/agency-directories, wordpress, europe, uk]
 ---
 
-# Agency Directories — Europe And UK
+# Agency Directories - Europe And UK
 
 I use these directories to discover WordPress agencies and technical partner companies that may not appear in ordinary job searches. A directory listing proves that an agency is discoverable or part of a partner ecosystem; it does not prove that the agency is hiring.
 

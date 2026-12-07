@@ -2,7 +2,7 @@
 
 This is the evidence bank for CVs, cover letters, and interviews.
 
-- [[Skills & Evidence/Michael Edwards - Evidence Profile]] — current profile, skills, and reusable evidence from the CV
+- [[Skills & Evidence/Michael Edwards - Evidence Profile]] - current profile, skills, and reusable evidence from the CV
 
 - [[Templates/Achievement]] for measurable outcomes and STAR stories
 - [[Templates/Skill]] for skills supported by evidence

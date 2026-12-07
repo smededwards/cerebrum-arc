@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: permanent-employment
 opportunity_id: SXYlejR18d
 company: SiteCare
@@ -37,7 +37,7 @@ updated: 2026-12-07
 tags: [job-search/opportunity, wordpress, php, react, remote]
 ---
 
-# WordPress Developer — SiteCare
+# WordPress Developer - SiteCare
 
 ## Snapshot
 
@@ -132,13 +132,13 @@ The application is made through SiteCare's employer application page. No closing
 
 ## Skill Connectors
 
-- [[Skills & Evidence/WordPress|WordPress]] — direct match for custom themes, plugins, Gutenberg, WooCommerce and complex WordPress sites.
-- [[Skills & Evidence/PHP|PHP]] — direct match for the required PHP development.
-- [[Skills & Evidence/React|React]] — direct match for React-based WordPress work and Gutenberg blocks.
-- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] — direct match for Core Web Vitals and site-speed work.
-- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — supporting evidence for Git-based delivery and build tooling; the advert does not explicitly require CI/CD.
-- [[Skills & Evidence/Testing & Code Quality|Testing and code quality]] — supporting evidence for debugging and maintainable production code; specific testing requirements are not stated.
-- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] — supporting evidence for distributed collaboration and technical communication.
+- [[Skills & Evidence/WordPress|WordPress]] - direct match for custom themes, plugins, Gutenberg, WooCommerce and complex WordPress sites.
+- [[Skills & Evidence/PHP|PHP]] - direct match for the required PHP development.
+- [[Skills & Evidence/React|React]] - direct match for React-based WordPress work and Gutenberg blocks.
+- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] - direct match for Core Web Vitals and site-speed work.
+- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] - supporting evidence for Git-based delivery and build tooling; the advert does not explicitly require CI/CD.
+- [[Skills & Evidence/Testing & Code Quality|Testing and code quality]] - supporting evidence for debugging and maintainable production code; specific testing requirements are not stated.
+- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] - supporting evidence for distributed collaboration and technical communication.
 
 ## Fit And Questions
 
@@ -153,7 +153,7 @@ The application is made through SiteCare's employer application page. No closing
 
 - The application page does not state salary or rate, although it asks for desired annual salary in USD.
 - The employer page and WP Remote Work disagree about full-time versus contract/freelance engagement.
-- The 9 am–5 pm Eastern schedule is a material time-zone consideration for UK-based work.
+- The 9 am-5 pm Eastern schedule is a material time-zone consideration for UK-based work.
 - The advert does not mention WP-CLI, REST APIs, headless architecture, automated testing or technical leadership as explicit requirements.
 
 ### Questions To Verify

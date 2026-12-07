@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: "fixed-term-contract"
 opportunity_id: "15645"
 company: "ORBIIT"
@@ -37,27 +37,27 @@ updated: 2026-11-30
 tags: [job-search/opportunity]
 ---
 
-# Full-Stack WordPress & WooCommerce Developer — ORBIIT
+# Full-Stack WordPress & WooCommerce Developer - ORBIIT
 
 ## Snapshot
 
-- **Location / pattern** — Remote; UK morning and occasional late evening check-ins. remote.
-- **Opportunity type** — fixed-term-contract.
-- **Pay** — unknown. Rate unknown. Payment basis unknown.
-- **Duration / workload** — Mid-November 2026 to end of January 2027. full-time workload; flexible hours.
-- **IR35** — unknown.
+- **Location / pattern** - Remote; UK morning and occasional late evening check-ins. remote.
+- **Opportunity type** - fixed-term-contract.
+- **Pay** - unknown. Rate unknown. Payment basis unknown.
+- **Duration / workload** - Mid-November 2026 to end of January 2027. full-time workload; flexible hours.
+- **IR35** - unknown.
 
 ## Classification And Verification
 
-- **Source status** — Unverified availability; advertised start has passed.
-- **Checked** — 2026-11-30.
-- **Closing date** — unknown.
+- **Source status** - Unverified availability; advertised start has passed.
+- **Checked** - 2026-11-30.
+- **Closing date** - unknown.
 
 ## Commercial Record
 
-- **Payment arrangement** — unknown.
-- **Start date** — mid-November 2026 as advertised.
-- **Commercial stage** — potential opportunity.
+- **Payment arrangement** - unknown.
+- **Start date** - mid-November 2026 as advertised.
+- **Commercial stage** - potential opportunity.
 
 ## Advert Summary
 
@@ -73,12 +73,12 @@ Watching. Check whether the project is still recruiting after its planned start,
 
 ## Source Record
 
-- **Canonical URL** — https://itpro.lk/job/15645/full-stack-wordpress-woocommerce-developer-at-orbiit/
-- **Source** — ORBIIT advert on ITPro.lk
-- **Job ID** — 15645
-- **Retrieved** — 2026-11-30
+- **Canonical URL** - https://itpro.lk/job/15645/full-stack-wordpress-woocommerce-developer-at-orbiit/
+- **Source** - ORBIIT advert on ITPro.lk
+- **Job ID** - 15645
+- **Retrieved** - 2026-11-30
 
 ## Next Action
 
 - [ ] Review the conditions in Decision.
-- **Due** — 2026-11-30
+- **Due** - 2026-11-30
