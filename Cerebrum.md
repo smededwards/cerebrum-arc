@@ -1,6 +1,8 @@
 # Cerebrum
 
-I use Cerebrum as my personal Second Brain and Bullet Journal system with Codex, Obsidian, and Notion.
+I use Cerebrum as a Personal Life Operating System (PLOS) to manage my personal and professional life. I combine a Second Brain, the Bullet Journal Method, and Atomic Habits, with a focus on capturing, organising, and reviewing information to support decision-making and personal growth.
+
+I use Cerebrum as my personal Second Brain and Bullet Journal system with Codex, Obsidian, and Google Drive.
 
 ## Project Names
 
@@ -112,7 +114,7 @@ I use Lucian as the central conduit between my personal and professional hemisph
 
 ### Athena
 
-I use Athena as my main personal knowledge-management layer for information from all of my projects.
+I use Athena as my main personal knowledge-management layer for information from all of my projects and personal information.
 
 ### Corvus
 
