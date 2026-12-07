@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: permanent-employment
 opportunity_id: ""
 company: Multidots
@@ -38,7 +38,7 @@ updated: 2026-12-07
 tags: [job-search/opportunity, wordpress, architecture, leadership, remote]
 ---
 
-# Principal Engineering Manager — Multidots
+# Principal Engineering Manager - Multidots
 
 ## Snapshot
 
@@ -98,12 +98,12 @@ This is a stretch leadership opportunity with a direct WordPress architecture fo
 
 ## Skill Connectors
 
-- [[Skills & Evidence/WordPress|WordPress]] — direct match for enterprise WordPress architecture, multisite, headless and integrations.
-- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] — direct match for headless and composable architecture.
-- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] — direct platform performance and reliability match.
-- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — direct CI/CD, containerisation and hosting-tooling match.
-- [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] — direct AI engineering workflow and adoption match.
-- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] — direct organisation-level standards, hiring, training and client leadership match.
+- [[Skills & Evidence/WordPress|WordPress]] - direct match for enterprise WordPress architecture, multisite, headless and integrations.
+- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] - direct match for headless and composable architecture.
+- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] - direct platform performance and reliability match.
+- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] - direct CI/CD, containerisation and hosting-tooling match.
+- [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] - direct AI engineering workflow and adoption match.
+- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] - direct organisation-level standards, hiring, training and client leadership match.
 
 ## Fit And Questions
 
@@ -121,7 +121,7 @@ This is a stretch leadership opportunity with a direct WordPress architecture fo
 
 ### Questions To Verify
 
-- Does “Europe” include UK-based employment or contracting?
+- Does "Europe" include UK-based employment or contracting?
 - What salary range and payment arrangement apply to the UK?
 - How are profitability and utilisation responsibilities divided between engineering and delivery leadership?
 - What level of formal people management is expected?

@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: "contract"
 opportunity_id: "5C8D5DC72B"
 company: "Inspired Thinking Group"
@@ -13,7 +13,7 @@ salary: "unknown"
 currency: "unknown"
 payment_basis: "unknown"
 rate: "unknown"
-contract_duration: "3–6 months"
+contract_duration: "3-6 months"
 estimated_workload: "unknown"
 ir35_status: "unknown"
 payment_arrangement: "unknown"
@@ -37,27 +37,27 @@ updated: 2026-12-07
 tags: [job-search/opportunity]
 ---
 
-# Lead Frontend Developer (3-6 Month Contract) — Inspired Thinking Group
+# Lead Frontend Developer (3-6 Month Contract) - Inspired Thinking Group
 
 ## Snapshot
 
-- **Location / pattern** — Birmingham / remote on Indeed; employer advert does not state location. needs verification.
-- **Opportunity type** — contract.
-- **Pay** — unknown. Rate unknown. Payment basis unknown.
-- **Duration / workload** — 3–6 months. unknown.
-- **IR35** — unknown.
+- **Location / pattern** - Birmingham / remote on Indeed; employer advert does not state location. needs verification.
+- **Opportunity type** - contract.
+- **Pay** - unknown. Rate unknown. Payment basis unknown.
+- **Duration / workload** - 3-6 months. unknown.
+- **IR35** - unknown.
 
 ## Classification And Verification
 
-- **Source status** — Active application link on employer advert.
-- **Checked** — 2026-11-30.
-- **Closing date** — unknown.
+- **Source status** - Active application link on employer advert.
+- **Checked** - 2026-11-30.
+- **Closing date** - unknown.
 
 ## Commercial Record
 
-- **Payment arrangement** — unknown.
-- **Start date** — unknown.
-- **Commercial stage** — potential opportunity.
+- **Payment arrangement** - unknown.
+- **Start date** - unknown.
+- **Commercial stage** - potential opportunity.
 
 ## Advert Summary
 
@@ -73,13 +73,13 @@ Watching. Confirm UK remote eligibility, rate, IR35, workload and payment terms.
 
 ## Source Record
 
-- **Canonical URL** — https://apply.workable.com/itg/j/5C8D5DC72B/
-- **Source** — Employer Workable advert
-- **Job ID** — 5C8D5DC72B
-- **Retrieved** — 2026-11-30
-- **Rechecked** — 2026-12-07. The employer advert still links to its application form.
+- **Canonical URL** - https://apply.workable.com/itg/j/5C8D5DC72B/
+- **Source** - Employer Workable advert
+- **Job ID** - 5C8D5DC72B
+- **Retrieved** - 2026-11-30
+- **Rechecked** - 2026-12-07. The employer advert still links to its application form.
 
 ## Next Action
 
 - [ ] Review the conditions in Decision.
-- **Due** — 2026-11-30
+- **Due** - 2026-11-30

@@ -1,6 +1,10 @@
-# Artemis — Job Hunting Vault
+# Artemis - Job Hunting Vault
 
 Artemis is a workspace for tracking roles, applications, interviews, and follow-ups.
+
+## Name
+
+Artemis is the Greek goddess associated with hunting, wild places, and the moon. I use the name for a project that helps me search deliberately for the next professional opportunity.
 
 ## Current Status
 
@@ -14,7 +18,7 @@ I will review the open opportunities in [[Dashboard/Weekly Review]], starting wi
 
 Open [[Dashboard/Home]] first.
 
-Workflow instructions: [[AGENTS]] · [[SKILLS]]
+Workflow instructions: [[AGENTS]] ; [[SKILLS]]
 
 ## Workflow
 

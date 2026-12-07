@@ -28,8 +28,8 @@ The scheduled Vault Learner/Cleaner/Reminder appends a dated summary here. It re
 
 ## 2026-12-06
 
-- **Files reviewed** — Dashboards, six opportunity notes, evidence links, folder READMEs, research notes and logs, and workflow instructions. Applications, Contacts, Companies and Interviews contain only their READMEs.
-- **Markdown Formatter** — Checked 50 Markdown files for frontmatter spacing and fence balance. Added missing frontmatter spacing in none. Structural delimiter or fence flags: none.
-- **Reminders surfaced** — Inspired Thinking Group, ADLIB and ORBIIT have unchecked decisions due 2026-11-30. Human Made is a freelance pool. No open application, proposal, confirmed work, invoice, outstanding balance or receipt is recorded.
-- **Items for review** — Indeed indicates Birmingham or remote for Inspired Thinking Group and the employer advert omits location. ORBIIT's advertised start has passed and recruitment is unverified. Vatu is closed and has eight inbound evidence links that need updating with any archive move. Artemis's Humanizer references point to a missing local skill directory.
-- **Statuses, moves and workflow changes** — None supported by this run.
+- **Files reviewed** - Dashboards, six opportunity notes, evidence links, folder READMEs, research notes and logs, and workflow instructions. Applications, Contacts, Companies and Interviews contain only their READMEs.
+- **Markdown Formatter** - Checked 50 Markdown files for frontmatter spacing and fence balance. Added missing frontmatter spacing in none. Structural delimiter or fence flags: none.
+- **Reminders surfaced** - Inspired Thinking Group, ADLIB and ORBIIT have unchecked decisions due 2026-11-30. Human Made is a freelance pool. No open application, proposal, confirmed work, invoice, outstanding balance or receipt is recorded.
+- **Items for review** - Indeed indicates Birmingham or remote for Inspired Thinking Group and the employer advert omits location. ORBIIT's advertised start has passed and recruitment is unverified. Vatu is closed and has eight inbound evidence links that need updating with any archive move. Artemis's Humanizer references point to a missing local skill directory.
+- **Statuses, moves and workflow changes** - None supported by this run.

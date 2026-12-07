@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: "watching"
+status: "Watching"
 opportunity_type: "contract"
 opportunity_id: "BH-443c"
 company: "ByteHire"
@@ -37,21 +37,21 @@ updated: "2026-12-07"
 tags: [job-search/opportunity]
 ---
 
-# ByteHire - Mid-Senior PHP Software Engineer
+# Mid-Senior PHP Software Engineer - ByteHire
 
 ## Snapshot
 
-- **Location / Pattern** — UK remote
-- **Opportunity Type** — contract, full-time
-- **Salary / Rate** — £350 per day
-- **IR35** — outside IR35 (advertised)
-- **Closing Date** — unknown
+- **Location / Pattern** - UK remote
+- **Opportunity Type** - contract, full-time
+- **Salary / Rate** - £350 per day
+- **IR35** - outside IR35 (advertised)
+- **Closing Date** - unknown
 
 ## Classification And Verification
 
-- **Source Status** — Active on the recruiter site on 2026-12-07.
-- **Duration** — unknown (conflicting recruiter sources)
-- **Payment Arrangement / Start Date** — Unknown.
+- **Source Status** - Active on the recruiter site on 2026-12-07.
+- **Duration** - unknown (conflicting recruiter sources)
+- **Payment Arrangement / Start Date** - Unknown.
 
 ## Advert Summary
 
@@ -63,18 +63,18 @@ I have PHP, automated testing and AI-assisted development evidence. I need to ch
 
 ## Skill Connectors
 
-- Direct match — [[Skills & Evidence/PHP|PHP]]
-- Supporting evidence — [[Skills & Evidence/Testing & Code Quality|Testing & Code Quality]]
-- Supporting evidence — [[Skills & Evidence/AI-Assisted Development|AI-Assisted Development]]
+- Direct match - [[Skills & Evidence/PHP|PHP]]
+- Supporting evidence - [[Skills & Evidence/Testing & Code Quality|Testing & Code Quality]]
+- Supporting evidence - [[Skills & Evidence/AI-Assisted Development|AI-Assisted Development]]
 
 ## Source Record
 
-- **Canonical URL** — https://www.bytehire.io/pages/job-list/mid-senior-php-software-engineer--bh-443c.html
-- **Source Platform** — ByteHire
-- **Job ID** — BH-443c
-- **Posted** — 2026-12-01 (recruiter index)
-- **Retrieved** — 2026-12-07
-- **Related Sources** — [Outside Spy](https://contracts.outsidespy.co.uk/job/363461/php-developer-at-bytehire-united-kingdom-350-per-day/) and [Outside IR35](https://outsideir35.org.uk/jobs/php-developer/HKkjPkxGV0).
+- **Canonical URL** - https://www.bytehire.io/pages/job-list/mid-senior-php-software-engineer--bh-443c.html
+- **Source Platform** - ByteHire
+- **Job ID** - BH-443c
+- **Posted** - 2026-12-01 (recruiter index)
+- **Retrieved** - 2026-12-07
+- **Related Sources** - [Outside Spy](https://contracts.outsidespy.co.uk/job/363461/php-developer-at-bytehire-united-kingdom-350-per-day/) and [Outside IR35](https://outsideir35.org.uk/jobs/php-developer/HKkjPkxGV0).
 
 ## Next Action
 

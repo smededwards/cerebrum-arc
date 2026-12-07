@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: permanent-employment
 opportunity_id: ""
 company: Marzipan
@@ -9,7 +9,7 @@ location: Liverpool, UK
 work_pattern: hybrid; up to 3 days per week in Liverpool city centre
 source: Marzipan careers page; Indeed
 url: https://wearemarzipan.com/careers/web-developer
-salary: £34,000–£40,000
+salary: £34,000-£40,000
 currency: GBP
 payment_basis: annual salary
 rate: unknown
@@ -37,7 +37,7 @@ updated: 2026-12-07
 tags: [job-search/opportunity, wordpress, react, headless, full-stack]
 ---
 
-# Senior Web Developer — Marzipan
+# Senior Web Developer - Marzipan
 
 ## Snapshot
 
@@ -46,7 +46,7 @@ tags: [job-search/opportunity, wordpress, react, headless, full-stack]
 - **Location / pattern:** Liverpool, UK. Hybrid, with the ability to commute to Liverpool city centre up to three days per week.
 - **Source:** [Marzipan careers page](https://wearemarzipan.com/careers/web-developer); [Indeed listing](https://uk.indeed.com/viewjob?jk=8c404dc27a49c041).
 - **Link:** https://wearemarzipan.com/careers/web-developer
-- **Salary:** £34,000–£40,000 annually.
+- **Salary:** £34,000-£40,000 annually.
 - **Opportunity type:** Permanent employment, full time.
 - **Opportunity ID:** Unknown.
 - **Rate / payment basis:** Unknown rate; annual salary.
@@ -126,7 +126,7 @@ Marzipan is hiring a full-time Senior Web Developer to build and run websites fo
 - Full-time permanent employment.
 - Liverpool, UK, with flexible hybrid working.
 - Up to three days per week in the Liverpool city-centre office.
-- Salary of £34,000–£40,000.
+- Salary of £34,000-£40,000.
 - Professional development budget, pension, free on-site parking, regular socials, progression pathway and a MacBook.
 
 ### Application Process
@@ -135,13 +135,13 @@ Applications are made through the employer careers page with a CV and optional L
 
 ## Skill Connectors
 
-- [[Skills & Evidence/WordPress|WordPress]] — direct match for WordPress site development and maintenance.
-- [[Skills & Evidence/React|React]] — direct match for React and Next.js frontend work.
-- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] — direct match for headless CMS work and API-oriented delivery; Sanity is not explicitly evidenced in the profile.
-- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] — direct match for accessible front ends, performance, Core Web Vitals and Lighthouse work.
-- [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] — direct match for professional AI-assisted development tools, subject to confirming Claude-specific experience.
-- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — supporting evidence for GitHub workflows and deployment pipelines; Vercel is not explicitly evidenced.
-- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] — supporting evidence for client communication, documentation and technical delivery.
+- [[Skills & Evidence/WordPress|WordPress]] - direct match for WordPress site development and maintenance.
+- [[Skills & Evidence/React|React]] - direct match for React and Next.js frontend work.
+- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] - direct match for headless CMS work and API-oriented delivery; Sanity is not explicitly evidenced in the profile.
+- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] - direct match for accessible front ends, performance, Core Web Vitals and Lighthouse work.
+- [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] - direct match for professional AI-assisted development tools, subject to confirming Claude-specific experience.
+- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] - supporting evidence for GitHub workflows and deployment pipelines; Vercel is not explicitly evidenced.
+- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] - supporting evidence for client communication, documentation and technical delivery.
 
 ## Fit And Questions
 
@@ -163,7 +163,7 @@ Applications are made through the employer careers page with a CV and optional L
 
 - How many office days are expected in a normal week?
 - How much of the workload is WordPress compared with Next.js and Sanity?
-- What seniority and progression does Marzipan attach to the £34,000–£40,000 range?
+- What seniority and progression does Marzipan attach to the £34,000-£40,000 range?
 - Which analytics, hosting and monitoring tools are used day to day?
 - What start date and notice-period flexibility are expected?
 

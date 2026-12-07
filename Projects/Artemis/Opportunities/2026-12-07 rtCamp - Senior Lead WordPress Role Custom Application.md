@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: contract
 opportunity_id: unknown
 company: rtCamp
@@ -38,7 +38,7 @@ updated: 2026-12-07
 tags: [job-search/opportunity, wordpress, php, leadership, remote, contract]
 ---
 
-# Senior / Lead WordPress Role — rtCamp
+# Senior / Lead WordPress Role - rtCamp
 
 ## Snapshot
 

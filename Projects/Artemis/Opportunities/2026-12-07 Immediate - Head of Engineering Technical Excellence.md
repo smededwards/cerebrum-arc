@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: permanent-employment
 opportunity_id: 745B305444
 company: Immediate
@@ -38,7 +38,7 @@ updated: 2026-12-07
 tags: [job-search/opportunity, leadership, architecture, publishing, hybrid]
 ---
 
-# Head Of Engineering - Technical Excellence — Immediate
+# Head Of Engineering - Technical Excellence - Immediate
 
 ## Snapshot
 
@@ -100,11 +100,11 @@ This is an adjacent publishing-technology leadership opportunity rather than a W
 
 ## Skill Connectors
 
-- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] — direct architecture, APIs and integration match.
-- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] — relevant to resilient, scalable and quality-focused platforms.
-- [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] — direct AI/ML and agentic-engineering relevance.
-- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — supporting evidence for engineering standards and production delivery; the advert does not detail the toolchain.
-- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] — direct senior leadership, hiring, architecture and stakeholder match.
+- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] - direct architecture, APIs and integration match.
+- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] - relevant to resilient, scalable and quality-focused platforms.
+- [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] - direct AI/ML and agentic-engineering relevance.
+- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] - supporting evidence for engineering standards and production delivery; the advert does not detail the toolchain.
+- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] - direct senior leadership, hiring, architecture and stakeholder match.
 
 ## Fit And Questions
 

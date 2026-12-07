@@ -17,7 +17,7 @@ Senior WordPress Engineer with over 13 years of experience delivering enterprise
 
 Skill connectors:
 
-[[Skills & Evidence/WordPress|WordPress]] · [[Skills & Evidence/PHP|PHP]] · [[Skills & Evidence/React|React]] · [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] · [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] · [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] · [[Skills & Evidence/Testing & Code Quality|Testing and code quality]] · [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] · [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]]
+[[Skills & Evidence/WordPress|WordPress]] ; [[Skills & Evidence/PHP|PHP]] ; [[Skills & Evidence/React|React]] ; [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] ; [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] ; [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] ; [[Skills & Evidence/Testing & Code Quality|Testing and code quality]] ; [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] ; [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]]
 
 ### WordPress Ecosystem
 
@@ -66,7 +66,7 @@ Skill connectors:
 
 ### Bauer Media Group - Senior Software Engineer
 
-September 2025 - June 2026 · Peterborough, UK · Remote
+September 2025 - June 2026 ; Peterborough, UK ; Remote
 
 - Developed shared WordPress publishing features for Bauer brands including Parkers, CAR, MCN, and Today's Golfer, using headless architecture, REST APIs, and React components.
 - Evaluated AI integration options and prototyped OpenAI-powered editorial tools for quality control and summarisation, including brand-specific prompts, human-review safeguards, and audit logging requirements.
@@ -76,7 +76,7 @@ September 2025 - June 2026 · Peterborough, UK · Remote
 
 ### Mantarray - Full Stack Developer (Freelance)
 
-October 2024 - September 2025 · Liverpool, UK · Remote
+October 2024 - September 2025 ; Liverpool, UK ; Remote
 
 - Worked with enterprise clients including MVF and Naturecan to refactor legacy setups into scalable WordPress platforms using custom themes, bespoke plugins, and third-party API integrations.
 - Reduced database-query overhead, configured asset caching, and improved search-engine visibility across high-traffic client properties.

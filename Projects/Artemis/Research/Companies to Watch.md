@@ -32,18 +32,18 @@ These companies are worth checking because they operate large newspapers, magazi
 |---|---|---|---|
 | [Future plc](https://www.futureplc.com/careers/) | Platform needs verification by role; the group owns a large portfolio of specialist media and magazine brands. | [Future careers](https://www.futureplc.com/careers/) | TechRadar, PC Gamer, Cycling Weekly and other brands create potential publishing-platform and web-product routes. |
 | [Reach plc](https://careers.smartrecruiters.com/ReachPlc) | Platform needs verification by role; Reach is a large UK news and magazine publisher. | [Reach careers](https://careers.smartrecruiters.com/ReachPlc) | Mirror, Express, Daily Star and regional news brands create opportunities in publishing technology, product and platform work. |
-| [Hearst UK](https://www.hearst.co.uk/careers) | Platform needs verification by role; the company runs major UK magazine and digital brands. | [Hearst UK careers](https://www.hearst.co.uk/careers) | Harper’s Bazaar, Cosmopolitan, Esquire, Elle and other brands support UK digital, data and product teams. |
+| [Hearst UK](https://www.hearst.co.uk/careers) | Platform needs verification by role; the company runs major UK magazine and digital brands. | [Hearst UK careers](https://www.hearst.co.uk/careers) | Harper's Bazaar, Cosmopolitan, Esquire, Elle and other brands support UK digital, data and product teams. |
 | [Immediate](https://www.immediate.co.uk/jobs/) | Current public careers material describes its proprietary Fabric CMS, so do not assume WordPress; check for adjacent web-platform roles. | [Immediate jobs](https://www.immediate.co.uk/jobs/) | Radio Times, Good Food and BBC magazine brands; current Product & Tech hiring makes it a useful adjacent target. |
 | [Condé Nast](https://www.condenastcareers.com/) | Platform needs verification by role; global magazine and digital publisher with UK brands. | [Condé Nast careers](https://www.condenastcareers.com/) | Vogue, GQ, Wired, Vanity Fair and The New Yorker create potential digital publishing and platform routes. |
 | [The Telegraph](https://careers.telegraph.co.uk/) | Platform needs verification by role; major UK newspaper and digital subscription publisher. | [Telegraph careers](https://careers.telegraph.co.uk/) | Strong fit for publishing platforms, subscriptions, performance, analytics and editorial tooling. |
 
 ## WordPress VIP Europe And UK Shortlist
 
-I keep the detailed evidence in [[Research/WordPress VIP Partners - Europe and UK|WordPress VIP Partners — Europe and UK]]. The strongest regional hiring routes are Human Made, Multidots and Itineris. Angry Creative accepts speculative senior WordPress applications from its Sweden/UK operation. Elementary Digital and Moove Agency are useful UK partner targets, but I did not verify a current named vacancy for either in this check.
+I keep the detailed evidence in [[Research/WordPress VIP Partners - Europe and UK|WordPress VIP Partners - Europe and UK]]. The strongest regional hiring routes are Human Made, Multidots and Itineris. Angry Creative accepts speculative senior WordPress applications from its Sweden/UK operation. Elementary Digital and Moove Agency are useful UK partner targets, but I did not verify a current named vacancy for either in this check.
 
 ## Additional Agency Discovery Sources
 
-I keep the directory sources and their limitations in [[Research/Agency Directories - Europe and UK|Agency Directories — Europe and UK]]. The highest-value additions are WP Engine's Agency Partner Directory, Pantheon's Partner Directory, Woo Agency Partners and Codeable's UK developer directory. I use Clutch, Sortlist, GoodFirms and iT Rate only to discover candidates for independent verification.
+I keep the directory sources and their limitations in [[Research/Agency Directories - Europe and UK|Agency Directories - Europe and UK]]. The highest-value additions are WP Engine's Agency Partner Directory, Pantheon's Partner Directory, Woo Agency Partners and Codeable's UK developer directory. I use Clutch, Sortlist, GoodFirms and iT Rate only to discover candidates for independent verification.
 
 ## How I Use The List
 

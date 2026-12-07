@@ -4,8 +4,8 @@ Keep master materials here. Store tailored copies with the relevant application 
 
 ## Current Source Files
 
-- [Michael Edwards - CV](https://drive.google.com/file/d/1bATZAqgy7COObYQf_5VpgoPzd_Rr8hmf/view?usp=drivesdk) — current three-page CV stored in the Artemis Google Drive folder
-- [Michael Edwards - Cover Letter](https://drive.google.com/file/d/1BdHefnRRTX3nMBDDi5GQc7Qg7dIO8Sud/view?usp=drivesdk) — Hex-targeted cover letter example stored in the Artemis Google Drive folder
+- [Michael Edwards - CV](https://drive.google.com/file/d/1bATZAqgy7COObYQf_5VpgoPzd_Rr8hmf/view?usp=drivesdk) - current three-page CV stored in the Artemis Google Drive folder
+- [Michael Edwards - Cover Letter](https://drive.google.com/file/d/1BdHefnRRTX3nMBDDi5GQc7Qg7dIO8Sud/view?usp=drivesdk) - Hex-targeted cover letter example stored in the Artemis Google Drive folder
 
 ## Current Profile
 

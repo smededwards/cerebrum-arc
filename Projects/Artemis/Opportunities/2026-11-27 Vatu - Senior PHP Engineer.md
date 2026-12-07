@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: closed
+status: Closed
 opportunity_type: permanent-employment
 opportunity_id: VA010
 outcome: unsuccessful
@@ -10,7 +10,7 @@ location: United Kingdom
 work_pattern: remote
 source: Vatu careers
 url: https://vatu.dev/va010
-salary: £40,000–£60,000 depending on experience
+salary: £40,000-£60,000 depending on experience
 currency: GBP
 payment_basis: annual
 date_discovered: 2026-11-27
@@ -23,7 +23,7 @@ updated: 2026-11-27
 tags: [job-search/opportunity, closed, unsuccessful, php, wordpress, remote]
 ---
 
-# Senior PHP Engineer — Vatu
+# Senior PHP Engineer - Vatu
 
 ## Snapshot
 
@@ -32,7 +32,7 @@ tags: [job-search/opportunity, closed, unsuccessful, php, wordpress, remote]
 - **Location / pattern:** Fully remote, UK-based only
 - **Source:** Vatu careers
 - **Link:** https://vatu.dev/va010
-- **Salary:** £40,000–£60,000 depending on experience
+- **Salary:** £40,000-£60,000 depending on experience
 - **Employment type:** Full time
 - **Start:** Immediate start was listed
 - **Hours:** 40 hours per week
@@ -103,13 +103,13 @@ I applied, progressed through the interview process, and was not offered the rol
 
 ## Skill Connectors
 
-- [[Skills & Evidence/PHP|PHP]] — direct match for senior PHP, OOPHP, testing, static analysis, and REST APIs.
-- [[Skills & Evidence/WordPress|WordPress]] — direct match for WordPress, Gutenberg, Full Site Editing, and custom blocks.
-- [[Skills & Evidence/React|React]] — relevant to custom ReactJS blocks.
-- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — direct match for CI/CD pipelines and build workflows.
-- [[Skills & Evidence/Testing & Code Quality|Testing and code quality]] — direct match for unit testing, static analysis, and production quality.
-- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] — direct match for accessibility, responsive design, and performance evidence.
-- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] — relevant to architecture, delivery, mentoring, and communication.
+- [[Skills & Evidence/PHP|PHP]] - direct match for senior PHP, OOPHP, testing, static analysis, and REST APIs.
+- [[Skills & Evidence/WordPress|WordPress]] - direct match for WordPress, Gutenberg, Full Site Editing, and custom blocks.
+- [[Skills & Evidence/React|React]] - relevant to custom ReactJS blocks.
+- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] - direct match for CI/CD pipelines and build workflows.
+- [[Skills & Evidence/Testing & Code Quality|Testing and code quality]] - direct match for unit testing, static analysis, and production quality.
+- [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] - direct match for accessibility, responsive design, and performance evidence.
+- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] - relevant to architecture, delivery, mentoring, and communication.
 
 ## Source Record
 

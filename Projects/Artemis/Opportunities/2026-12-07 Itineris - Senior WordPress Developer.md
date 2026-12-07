@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: "watching"
+status: "Watching"
 opportunity_type: "employment (tenure unknown)"
 opportunity_id: "unknown"
 company: "Itineris"
@@ -37,21 +37,21 @@ updated: "2026-12-07"
 tags: [job-search/opportunity]
 ---
 
-# Itineris - Senior WordPress Developer
+# Senior WordPress Developer - Itineris
 
 ## Snapshot
 
-- **Location / Pattern** — UK remote with occasional London office days (travel expenses paid)
-- **Opportunity Type** — employment (tenure unknown), full-time
-- **Salary / Rate** — Competitive, amount unknown
-- **IR35** — unknown
-- **Closing Date** — 2026-12-31
+- **Location / Pattern** - UK remote with occasional London office days (travel expenses paid)
+- **Opportunity Type** - employment (tenure unknown), full-time
+- **Salary / Rate** - Competitive, amount unknown
+- **IR35** - unknown
+- **Closing Date** - 2026-12-31
 
 ## Classification And Verification
 
-- **Source Status** — Active on the employer site on 2026-12-07.
-- **Duration** — unknown
-- **Payment Arrangement / Start Date** — Unknown.
+- **Source Status** - Active on the employer site on 2026-12-07.
+- **Duration** - unknown
+- **Payment Arrangement / Start Date** - Unknown.
 
 ## Advert Summary
 
@@ -63,18 +63,18 @@ My enterprise WordPress and React work at Bauer fits the publishing and platform
 
 ## Skill Connectors
 
-- Direct match — [[Skills & Evidence/WordPress|WordPress]]
-- Direct match — [[Skills & Evidence/PHP|PHP]]
-- Direct match — [[Skills & Evidence/React|React]]
-- Direct match — [[Skills & Evidence/Accessibility & Performance|Accessibility & Performance]]
+- Direct match - [[Skills & Evidence/WordPress|WordPress]]
+- Direct match - [[Skills & Evidence/PHP|PHP]]
+- Direct match - [[Skills & Evidence/React|React]]
+- Direct match - [[Skills & Evidence/Accessibility & Performance|Accessibility & Performance]]
 
 ## Source Record
 
-- **Canonical URL** — https://www.itineris.co.uk/job/senior-wordpress-developer/
-- **Source Platform** — Itineris
-- **Job ID** — unknown
-- **Posted** — unknown
-- **Retrieved** — 2026-12-07
+- **Canonical URL** - https://www.itineris.co.uk/job/senior-wordpress-developer/
+- **Source Platform** - Itineris
+- **Job ID** - unknown
+- **Posted** - unknown
+- **Retrieved** - 2026-12-07
 
 ## Next Action
 

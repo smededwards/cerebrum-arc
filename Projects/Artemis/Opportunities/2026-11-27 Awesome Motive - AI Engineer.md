@@ -1,6 +1,6 @@
 ---
 type: opportunity
-status: watching
+status: Watching
 opportunity_type: permanent-employment
 opportunity_id: wk-awesomemotive-EAE33061D1
 company: Awesome Motive
@@ -22,7 +22,7 @@ updated: 2026-11-27
 tags: [job-search/opportunity, ai, engineering, remote]
 ---
 
-# AI Engineer — Awesome Motive
+# AI Engineer - Awesome Motive
 
 ## Snapshot
 
@@ -166,7 +166,7 @@ The advert says the company may not respond individually to every applicant and 
 - What salary range and employment entity apply to the candidate's location?
 - Which countries are currently eligible for employment for this specific role? The benefits list is not necessarily an employment-eligibility list.
 - Is the role permanent or subject to a different local employment arrangement?
-- How often are meetings required outside the 9 AM–1 PM EST overlap?
+- How often are meetings required outside the 9 AM-1 PM EST overlap?
 - Which product or team would the successful candidate join?
 - What does the interview and technical-assessment process involve?
 - What level of travel is expected beyond the company retreat and team meetups?
@@ -183,11 +183,11 @@ The advert says the company may not respond individually to every applicant and 
 
 ## Skill Connectors
 
-- [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] — relevant to daily AI coding-tool use and AI product work; add stronger production evidence if available.
-- [[Skills & Evidence/React|React]] — relevant to the full-stack requirement.
-- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] — supporting evidence for API and product delivery.
-- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — supporting production-delivery evidence.
-- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] — relevant to communication, documentation, and ownership.
+- [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] - relevant to daily AI coding-tool use and AI product work; add stronger production evidence if available.
+- [[Skills & Evidence/React|React]] - relevant to the full-stack requirement.
+- [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] - supporting evidence for API and product delivery.
+- [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] - supporting production-delivery evidence.
+- [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] - relevant to communication, documentation, and ownership.
 
 ## Next Action
 

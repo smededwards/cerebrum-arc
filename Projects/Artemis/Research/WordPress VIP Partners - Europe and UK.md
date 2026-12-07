@@ -4,7 +4,7 @@ updated: 2026-12-07
 tags: [job-search/company-research, wordpress, wordpress-vip, europe, uk]
 ---
 
-# WordPress VIP Partners — Europe And UK
+# WordPress VIP Partners - Europe And UK
 
 I use this note to separate WordPress VIP partnership from evidence that a company operates in Europe or the UK and actually accepts applications there. A VIP directory profile is a market signal, not proof of a vacancy.
 
@@ -16,7 +16,7 @@ The official WordPress VIP service-partner directory currently shows 67 partners
 
 | Partner | Regional evidence | Hiring evidence | Relevance to my search |
 |---|---|---|---|
-| [Human Made](https://wpvip.com/partners/service-partners/human-made/) | Enterprise WordPress partner with a remote team across Europe, Asia and the Americas. | The official freelancer route lists an active Senior Web Engineer application open to UK/EMEA applicants. [Freelancer route](https://humanmade.com/freelancer/) · [Application](https://apply.workable.com/humanmade/j/B613C43D6D/apply/) | Excellent senior WordPress, PHP, REST, architecture, performance and enterprise fit. Already recorded in Opportunities. |
+| [Human Made](https://wpvip.com/partners/service-partners/human-made/) | Enterprise WordPress partner with a remote team across Europe, Asia and the Americas. | The official freelancer route lists an active Senior Web Engineer application open to UK/EMEA applicants. [Freelancer route](https://humanmade.com/freelancer/) ; [Application](https://apply.workable.com/humanmade/j/B613C43D6D/apply/) | Excellent senior WordPress, PHP, REST, architecture, performance and enterprise fit. Already recorded in Opportunities. |
 | [Multidots](https://wpvip.com/partners/service-partners/multidots/) | London office and engineering team across Europe, North America and APAC. | Current employer openings include Senior Engineering Manager for Asia, USA and Europe and Principal Engineering Manager for USA and Europe. [Careers](https://careers.multidots.com/) | Strongest direct senior/lead WordPress leadership route. Already recorded in Opportunities. |
 | [Itineris](https://wpvip.com/partners/service-partners/itineris/) | Offices in London, Ghent and Atlanta. | Employer careers route and current Senior WordPress Developer opportunity are UK-based/UK-remote. [UK careers](https://itineris.net/careers-uk/) | Direct senior WordPress route with UK geography. Already recorded in Opportunities. |
 | [Angry Creative](https://wpvip.com/partners/service-partners/angry-creative/) | Offices in Norrköping, Stockholm and Brighton; European operation with a UK presence. | No named opening currently, but the employer explicitly welcomes speculative applications from senior WordPress developers. [Work with us](https://angrycreative.com/working-with-us/) | Worth a speculative senior WordPress application, but not a live vacancy. |
@@ -39,8 +39,8 @@ The official WordPress VIP service-partner directory currently shows 67 partners
 
 - I checked the official VIP service-partner directory and partner profiles first.
 - I checked employer careers pages or official application routes for regional and hiring evidence.
-- “Active application” means a named role or employer application route was visible; it does not guarantee that a project or offer is available immediately.
-- “Regional presence” does not establish UK work authorisation, employment entity, salary, rate, or remote eligibility.
+- "Active application" means a named role or employer application route was visible; it does not guarantee that a project or offer is available immediately.
+- "Regional presence" does not establish UK work authorisation, employment entity, salary, rate, or remote eligibility.
 - I did not add a partner to Opportunities solely because it appeared in the VIP directory.
 
 Last checked: 2026-12-07.
