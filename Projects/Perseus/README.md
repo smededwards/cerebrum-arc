@@ -4,9 +4,13 @@
 
 I keep my canonical Perseus area in `Areas/Perseus/`. I am retaining this project folder as a migration placeholder while I decide how to classify the imported Perseus subfolders.
 
+## Name
+
+Perseus is the Greek hero who defeated Medusa. It is also the name of a constellation whose traditional figure is the hero. I use the name for practical personal reference material that helps me retrieve important information when I need it.
+
 ## Related Projects
 
-- [Perseus area](../../Areas/Perseus/README.md) — my canonical personal reference area.
+- [Perseus area](../../Areas/Perseus/README.md) - my canonical personal reference area.
 
 ## How I Expand This Project
 

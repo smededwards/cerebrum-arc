@@ -4,6 +4,10 @@
 
 I use Vedas for my shared AI skills repository.
 
+## Name
+
+Veda is a Sanskrit word associated with knowledge, and the Vedas are a body of ancient Indian sacred texts. I use the name for shared knowledge and reusable skills.
+
 ## How I Expand This Project
 
 - Desired Outcome:

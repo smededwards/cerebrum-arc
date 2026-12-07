@@ -4,6 +4,10 @@
 
 I use Zeno as my ongoing education area. It helps me develop knowledge and practical ability across subjects without turning every learning goal into a separate project.
 
+## Name
+
+Zeno refers to Zeno of Citium, the ancient Greek philosopher associated with founding Stoicism. I use the name for an education area built around deliberate practice, reflection, and steady progress.
+
 ## Learning Areas
 
 - Web development

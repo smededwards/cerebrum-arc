@@ -4,6 +4,10 @@
 
 I use Perseus as my practical personal reference area. It gives me quick access to the personal particulars, health information, and support details I may need when completing forms, planning care, or asking Codex for help.
 
+## Name
+
+Perseus is the Greek hero who defeated Medusa. It is also the name of a constellation whose traditional figure is the hero. I use the name for practical reference information that helps me face real-world tasks with the facts I need at hand.
+
 ## What I Keep Here
 
 - Official identifiers and form-filling details, such as my National Insurance number, passport number, and NHS number.

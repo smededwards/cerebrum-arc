@@ -4,6 +4,10 @@
 
 I use Sinora for the application I am currently building.
 
+## Name
+
+I chose Sinora as the name for this application. I have not assigned it a fixed historical meaning, so I keep its meaning open while the product takes shape.
+
 ## How I Expand This Project
 
 - Desired Outcome:

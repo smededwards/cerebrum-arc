@@ -4,6 +4,10 @@
 
 Corvus is a protocol rather than a project. I keep the canonical protocol in [Docs](../../Docs/corvus-protocol.md) and retain this record as a migration redirect.
 
+## Name
+
+Corvus is Latin for "crow" and is the International Astronomical Union's name for the Crow constellation. I use it for a protocol that watches for messages and contacts that may need a response.
+
 ## Current Status
 
 I have built the first read-only review foundation: a follow-up schema, a review queue, and a reusable Corvus skill. I have not connected live call, message, calendar, or task sources yet.

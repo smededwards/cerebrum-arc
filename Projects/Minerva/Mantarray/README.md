@@ -4,6 +4,10 @@
 
 I use Mantarray for my freelance web development.
 
+## Name
+
+Mantarray is my chosen project spelling and does not have a separate established meaning that I want to impose on it. It evokes a manta ray while leaving the project name distinct for my freelance web development work.
+
 ## How I Expand This Project
 
 - Desired Outcome:
