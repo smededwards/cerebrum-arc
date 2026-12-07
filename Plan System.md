@@ -80,4 +80,4 @@ I want a reliable view of what needs attention. I also want the system to organi
 
 ## Source Material
 
-- [Cerebrum](./Cerebrum.md) — my current concept and project naming scheme.
+- [Cerebrum](./Cerebrum.md) - my current concept and project naming scheme.

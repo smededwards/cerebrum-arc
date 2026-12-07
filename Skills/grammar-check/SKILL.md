@@ -1,6 +1,6 @@
 ---
 name: grammar-check
-description: Review Cerebrum prose for confirmed grammar, spelling, punctuation, and usage errors while preserving the user's voice, meaning, links, metadata, and British spelling.
+description: Review Cerebrum prose for confirmed grammar, spelling, punctuation, and usage errors while preserving my voice, meaning, links, metadata, and British spelling.
 ---
 
 # Grammar Check

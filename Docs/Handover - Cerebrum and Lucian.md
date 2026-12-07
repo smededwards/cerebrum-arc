@@ -10,17 +10,17 @@
 
 ```text
 Obsidian Mobile
-      ↕
+      |
 Lucian mobile/sync adapter
-      ↕
+      |
 Private GitHub repository
-      ↕
+      |
 Cerebrum checkout on Mac
-      ↕
+      |
 Lucian local server
-      ↕ MCP
+      | MCP
 Codex
-      ↕
+      |
 Cerebrum model
 ```
 
@@ -28,7 +28,7 @@ Cerebrum model
 
 I prefer Node.js and TypeScript because I can share types and validation across:
 
-- Lucian’s protocol;
+- Lucian's protocol;
 - the Codex MCP server;
 - Obsidian integrations;
 - mobile clients;
@@ -64,7 +64,7 @@ The first MCP server should be local and read-only. It should not automatically 
 Before applying an edit, Lucian should:
 
 1. Confirm that the local checkout is current.
-2. Read the target note’s content hash.
+2. Read the target note's content hash.
 3. Refuse to overwrite the note if it changed elsewhere.
 4. Generate a diff.
 5. Run `scripts/check-cerebrum.py`.
@@ -86,7 +86,7 @@ A domain would only become useful if I later expose Lucian as a remote HTTP serv
 4. Implement a read-only local vault adapter.
 5. Add the Codex MCP adapter.
 6. Add GitHub pull and status support.
-7. Test mobile edit → GitHub → Mac → Lucian → Codex.
+7. Test mobile edit -> GitHub -> Mac -> Lucian -> Codex.
 8. Add controlled write and push workflows only after the read path is reliable.
 
 No repository files have been changed.

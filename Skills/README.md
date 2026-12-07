@@ -15,10 +15,10 @@ I add a skill here when it represents a repeatable way of working across project
 
 ## Required Skills
 
-- [humanizer](./humanizer/SKILL.md) — I use this to edit prose, remove AI writing patterns, and preserve meaning.
-- [first-person](./first-person/SKILL.md) — I use this to ensure my writing stays in first person, using writing style, humanizer, and grammar reviews in order.
-- [grammar-check](./grammar-check/SKILL.md) — I use this to correct confirmed grammar and spelling errors while preserving voice and structure.
-- [capture](./capture/SKILL.md) — I use this to process Inbox and Daily Capture items into the right destination.
-- [project-area](./project-area/SKILL.md) — I use this to maintain project and life-area records.
-- [reviews](./reviews/SKILL.md) — I use this to run weekly, 15 day, and 90 day reviews.
-- [archive](./archive/SKILL.md) — I use this to prepare and confirm moves into Aether.
+- [humanizer](./humanizer/SKILL.md) - I use this to edit prose, remove AI writing patterns, and preserve meaning.
+- [first-person](./first-person/SKILL.md) - I use this to ensure my writing stays in first person, using writing style, humanizer, and grammar reviews in order.
+- [grammar-check](./grammar-check/SKILL.md) - I use this to correct confirmed grammar and spelling errors while preserving voice and structure.
+- [capture](./capture/SKILL.md) - I use this to process Inbox and Daily Capture items into the right destination.
+- [project-area](./project-area/SKILL.md) - I use this to maintain project and life-area records.
+- [reviews](./reviews/SKILL.md) - I use this to run weekly, 15 day, and 90 day reviews.
+- [archive](./archive/SKILL.md) - I use this to prepare and confirm moves into Aether.

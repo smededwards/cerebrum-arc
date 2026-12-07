@@ -18,10 +18,10 @@ I expect the structure to become:
 
 ```text
 lucian/
-├── apps/android/
-├── services/mcp/
-├── packages/protocol/
-└── docs/
+|-- apps/android/
+|-- services/mcp/
+|-- packages/protocol/
+`-- docs/
 ```
 
 ### Shared Protocol Contracts
