@@ -8,7 +8,9 @@ I use this page as my starting point for the system.
 - [[Inbox/project-tasks|Project task queue]]
 - [[Projects/README|Projects]]
 - [[Areas/README|Areas]]
+- [[Areas/Minerva/README|Minerva development area]]
 - [[Areas/Perseus/README|Perseus personal reference]]
+- [[Protocols/README|Protocols]]
 - [[Reviews/README|Reviews]]
 - [[Docs/README|Docs]]
 - [[Docs/decision-log|Decision log]]
@@ -19,14 +21,14 @@ I use this page as my starting point for the system.
 
 ## Current Attention
 
-I use [[Docs/minerva-attention-system|Minerva's attention system]] to decide which records belong in the working view and how I distinguish now, next, waiting, and paused work.
+I use [[Protocols/Minerva|Minerva's attention protocol]] to decide which records belong in the working view and how I distinguish now, next, waiting, and paused work.
 
 ### Active Projects And Areas
 
 - [[Projects/Plutus/README|Plutus]] - finances and debts.
 - [[Projects/Artemis/README|Artemis]] - career and job hunting.
 - [[Projects/Apollo/README|Apollo]] - Child Arrangements Order work.
-- [[Projects/Minerva/Sinora/README|Sinora]] - application currently being built.
+- [[Areas/Minerva/Sinora/README|Sinora]] - application currently being built.
 - [[Docs/corvus-protocol|Corvus]] - contact and follow-up protocol under development.
 - [[Areas/Perseus/README|Perseus]] - personal reference and health information.
 

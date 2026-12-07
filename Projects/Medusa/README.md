@@ -1,3 +1,12 @@
+---
+type: project
+status: active
+priority: medium
+next_action: null
+due_date: null
+review_date: null
+---
+
 # Medusa
 
 ## Role

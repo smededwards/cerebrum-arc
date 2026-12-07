@@ -1,3 +1,9 @@
+---
+type: redirect
+status: archived
+priority: low
+---
+
 # Perseus
 
 ## Role

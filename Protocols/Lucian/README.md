@@ -1,8 +1,14 @@
+---
+type: protocol
+status: active
+priority: medium
+---
+
 # Lucian
 
 ## Role
 
-I use Lucian as the central conduit between my personal and professional hemispheres. The name comes from my writing about the man who ran to Marathon, and the project is becoming my personal AI runner.
+I use Lucian as the protocol for carrying information between my personal and professional hemispheres. The name comes from my writing about the man who ran to Marathon, and the related application implements parts of this protocol.
 
 ## Name
 
@@ -16,7 +22,7 @@ I keep the corresponding [Lucian folder](https://drive.google.com/drive/folders/
 
 I keep Lucian's Kotlin Android application in `/Users/smededwards/Developer/Lucian` so that the application code stays with my other development work while this folder records the project's role and decisions.
 
-## How I Expand This Project
+## How I Develop This Protocol
 
 - Desired Outcome:
 - Current Status:

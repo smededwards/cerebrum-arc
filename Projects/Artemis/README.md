@@ -1,3 +1,12 @@
+---
+type: project
+status: active
+priority: medium
+next_action: Review the open opportunities.
+due_date: null
+review_date: null
+---
+
 # Artemis - Job Hunting Vault
 
 Artemis is a workspace for tracking roles, applications, interviews, and follow-ups.

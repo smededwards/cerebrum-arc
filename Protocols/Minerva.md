@@ -1,3 +1,9 @@
+---
+type: protocol
+status: active
+priority: medium
+---
+
 # Minerva Attention System
 
 ## Purpose
@@ -5,6 +11,8 @@
 I use Minerva as my trusted attention layer. It helps me see what needs attention across my finite projects and ongoing life areas without making me maintain a separate task database.
 
 I keep the view deliberately split. Projects and areas appear together when I decide what needs attention, while each type keeps its own record rules.
+
+I use the minimal YAML frontmatter defined in [Cerebrum Metadata Schema](../Docs/metadata-schema.md). I use explicit fields only; I do not infer attention from note prose.
 
 ## What I Put In The View
 
@@ -68,6 +76,8 @@ During my weekly review, I:
 8. choose a small set of items for the coming week.
 
 I do not fill empty fields for completeness. I add a field when it helps me make a decision or take the next action.
+
+When an active record lacks the metadata needed for its type, I place it in `Needs Metadata` until I complete the record.
 
 ## Dashboard Structure
 

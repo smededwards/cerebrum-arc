@@ -1,8 +1,14 @@
+---
+type: protocol
+status: active
+priority: medium
+---
+
 # Corvus
 
 ## Role
 
-Corvus is a protocol rather than a project. I keep the canonical protocol in [Docs](../../Docs/corvus-protocol.md) and retain this record as a migration redirect.
+I use Corvus as a protocol rather than a project. I keep the canonical protocol in [Docs](../../Docs/corvus-protocol.md) and keep this record as its entry point.
 
 ## Name
 

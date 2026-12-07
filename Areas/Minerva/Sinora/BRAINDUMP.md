@@ -23,9 +23,6 @@ I use this page to capture what I want, what I hope for, what concerns me, and w
 ## Questions
 
 - I need to confirm the name and relevance of the Karo Keep reference.
-
-## Questions
-
 -
 
 ## Useful Links
