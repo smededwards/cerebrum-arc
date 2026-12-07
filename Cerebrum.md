@@ -129,7 +129,7 @@ I use [Corvus](./Docs/corvus-protocol.md) as a protocol for reminding myself to 
 - Personal Inventory
 - Travel
 - Health
-- Education — [Zeno](./Areas/Zeno/README.md)
+- Education - [Zeno](./Areas/Zeno/README.md)
 - Friends & Extended Family
 
 ## Initial Working Inventory
@@ -140,32 +140,32 @@ I use this as the first working scope for my Second Brain and Bullet Journal sys
 
 I treat projects as finite efforts with an intended outcome or finish point. I give each project an outcome, status, next action, and due date when relevant.
 
-- Plutus — current finances and debts work
-- Artemis — career and job hunting
-- Stylus — writing and poetry work
-- Vedas — shared AI skills repository
-- Effemeral — Spotify and Last.fm music organiser
-- Mantarray — freelance web development
-- Portfolio — overall portfolio work
-  - Aeon / Flux — portfolio functionality and plugin customisations
-  - Rune / Auger — portfolio block editor customisations
-  - Obel — portfolio theme
+- Plutus - current finances and debts work
+- Artemis - career and job hunting
+- Stylus - writing and poetry work
+- Vedas - shared AI skills repository
+- Effemeral - Spotify and Last.fm music organiser
+- Mantarray - freelance web development
+- Portfolio - overall portfolio work
+  - Aeon / Flux - portfolio functionality and plugin customisations
+  - Rune / Auger - portfolio block editor customisations
+  - Obel - portfolio theme
 
-- Libra — RSS/XML reader work
-- Oishin — phone and watch hourly notification app
-- Apollo — work relating to Jose, Mariana, and the Child Arrangements Order
-- Medusa — ex-partner and divorce archive or active case work
-- Nissa — digital clean-up, subscriptions, and online media organisation
-- Lucian — central conduit and personal AI runner
-- Athena — main personal knowledge-management layer
-- Sinora — application I am currently building
+- Libra - RSS/XML reader work
+- Oishin - phone and watch hourly notification app
+- Apollo - work relating to Jose, Mariana, and the Child Arrangements Order
+- Medusa - ex-partner and divorce archive or active case work
+- Nissa - digital clean-up, subscriptions, and online media organisation
+- Lucian - central conduit and personal AI runner
+- Athena - main personal knowledge-management layer
+- Sinora - application I am currently building
 
 ### Life Areas
 
 I treat life areas as ongoing responsibilities. I give each area a standard to maintain, a current concern, and a next action when needed.
 
-- Personal particulars, health reference, and support — [Perseus](./Areas/Perseus/README.md)
-- Personal journals and reflections — not yet assigned to a dedicated record
+- Personal particulars, health reference, and support - [Perseus](./Areas/Perseus/README.md)
+- Personal journals and reflections - not yet assigned to a dedicated record
 - Chores
 - Errands
 - Cooking and food shopping
@@ -177,11 +177,11 @@ I treat life areas as ongoing responsibilities. I give each area a standard to m
 
 ### Operating Cycle
 
-- Samsara — the 90 day improvement cycle with four 15 day sprints.
+- Samsara - the 90 day improvement cycle with four 15 day sprints.
 
 ### Archive And Reference
 
-- Aether — confirmed archive for completed, inactive, or reference material
+- Aether - confirmed archive for completed, inactive, or reference material
 
 ### Deferred Classification Decisions
 

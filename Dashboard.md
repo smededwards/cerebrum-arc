@@ -23,12 +23,12 @@ I use [[Docs/minerva-attention-system|Minerva's attention system]] to decide whi
 
 ### Active Projects And Areas
 
-- [[Projects/Plutus/README|Plutus]] — finances and debts.
-- [[Projects/Artemis/README|Artemis]] — career and job hunting.
-- [[Projects/Apollo/README|Apollo]] — Child Arrangements Order work.
-- [[Projects/Minerva/Sinora/README|Sinora]] — application currently being built.
-- [[Docs/corvus-protocol|Corvus]] — contact and follow-up protocol under development.
-- [[Areas/Perseus/README|Perseus]] — personal reference and health information.
+- [[Projects/Plutus/README|Plutus]] - finances and debts.
+- [[Projects/Artemis/README|Artemis]] - career and job hunting.
+- [[Projects/Apollo/README|Apollo]] - Child Arrangements Order work.
+- [[Projects/Minerva/Sinora/README|Sinora]] - application currently being built.
+- [[Docs/corvus-protocol|Corvus]] - contact and follow-up protocol under development.
+- [[Areas/Perseus/README|Perseus]] - personal reference and health information.
 
 ### Attention Review
 
@@ -53,6 +53,6 @@ I use [[Docs/minerva-attention-system|Minerva's attention system]] to decide whi
 
 ## System Records
 
-- [[Docs/decision-log|Decision log]] — I record decisions that change how I use Cerebrum.
-- [[Reviews/README|Review records]] — I keep dated weekly and longer-term reviews here.
-- [[Docs/corvus-review-queue|Corvus review queue]] — I review possible replies and follow-ups here.
+- [[Docs/decision-log|Decision log]] - I record decisions that change how I use Cerebrum.
+- [[Reviews/README|Review records]] - I keep dated weekly and longer-term reviews here.
+- [[Docs/corvus-review-queue|Corvus review queue]] - I review possible replies and follow-ups here.

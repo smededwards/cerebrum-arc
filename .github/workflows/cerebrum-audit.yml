@@ -59,3 +59,27 @@ jobs:
           else
             python3 scripts/check-markdown-headings.py
           fi
+
+  plain-text:
+    name: Plain text characters
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+
+      - name: Check plain-text characters
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [[ "${{ github.event_name }}" == "pull_request" ]]; then
+            mapfile -t files < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
+            if [[ "${#files[@]}" -eq 0 ]]; then
+              echo "No files changed; skipping plain-text character check."
+              exit 0
+            fi
+
+            python3 scripts/check-plain-text.py "${files[@]}"
+          else
+            python3 scripts/check-plain-text.py
+          fi

@@ -24,6 +24,7 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 - I do not move material to Aether without confirming that it is complete, inactive, or reference-only.
 - I keep README files useful as entry points by explaining the role, current status, next action, and important links.
 - I keep skills within the boundaries in `Skills/TOOL-BOUNDARIES.md` and their declared scope.
+- When I run writing skills across Cerebrum, I review vault content but exclude the `Skills/` folder itself.
 - Whenever I create or edit written content, I run the `First Person` skill in `Skills/first-person/SKILL.md`. It runs `write-like-me:write-like-me`, `humanizer`, and `grammar-check` in that order.
 
 ## Pull Requests
@@ -36,6 +37,8 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 - My examples are `docs(agents): define repository workflow` and `feat(inbox): add daily capture index`.
 - I use GitHub Actions to check pull request titles, commit messages, and Markdown formatting.
 - I write all visible Markdown headings in Title Case and rely on the Markdown heading case check to block inconsistent headings.
+- I use plain ASCII punctuation in vault text and avoid typographic quotes, smart apostrophes, decorative arrows, box-drawing characters, and emoji.
 - I use `scripts/check-cerebrum.py` to audit the Cerebrum structure.
 - I use `scripts/check-markdown-headings.py` to audit Markdown heading case.
-- I require the `Conventional Commit title`, `Conventional Commit messages`, `Markdownlint`, `Markdown heading case`, and `Cerebrum structure` checks before I merge a pull request when GitHub branch protection allows it.
+- I use `scripts/check-plain-text.py` to audit text for forbidden typographic and decorative characters.
+- I require the `Conventional Commit title`, `Conventional Commit messages`, `Markdownlint`, `Markdown heading case`, `Plain text characters`, and `Cerebrum structure` checks before I merge a pull request when GitHub branch protection allows it.

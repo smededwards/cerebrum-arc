@@ -7,7 +7,7 @@ I use this page to capture what I want, what I hope for, what concerns me, and w
 - I want Stylus to hold my poetry work.
 - I want to keep Absent Light connected to the wider writing system.
 - I want to remember that Caelum was an earlier possible name for Stylus.
-- I want “Light” to remain a reference to Absent Light rather than a separate project.
+- I want "Light" to remain a reference to Absent Light rather than a separate project.
 
 ## What I Hope For
 
