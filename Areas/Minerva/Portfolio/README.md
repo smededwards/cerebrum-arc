@@ -1,3 +1,12 @@
+---
+type: project
+status: active
+priority: medium
+next_action: null
+due_date: null
+review_date: null
+---
+
 # Portfolio
 
 ## Role
@@ -14,9 +23,9 @@ I keep the corresponding [Portfolio folder](https://drive.google.com/drive/folde
 
 ## Related Projects I Keep Here
 
-- [[Projects/Minerva/Aeon/README|Aeon]] / [[Projects/Minerva/Aeon/Flux/README|Flux]] - my portfolio functionality and plugin customisations.
-- [[Projects/Minerva/Rune/README|Rune]] / [[Projects/Minerva/Rune/Auger/README|Auger]] - my portfolio block editor customisations.
-- [[Projects/Minerva/Obel/README|Obel]] - my portfolio theme.
+- [[Areas/Minerva/Aeon/README|Aeon]] / [[Areas/Minerva/Aeon/Flux/README|Flux]] - my portfolio functionality and plugin customisations.
+- [[Areas/Minerva/Rune/README|Rune]] / [[Areas/Minerva/Rune/Auger/README|Auger]] - my portfolio block editor customisations.
+- [[Areas/Minerva/Obel/README|Obel]] - my portfolio theme.
 - [[Projects/Perseus/Libra/README|Libra]] - my RSS and XML reader work, currently awaiting final classification.
 
 ## How I Expand This Project

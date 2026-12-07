@@ -10,6 +10,7 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 - I use `Inbox/Daily Capture/` as the temporary landing place for unprocessed capture.
 - I use `Projects/` for one expandable folder and README for each named project.
 - I use `Areas/` for ongoing life responsibilities.
+- I use `Protocols/` for repeatable operating rules and methods that guide my Projects and Areas.
 - I use `Reviews/` for my weekly, 15 day, and 90 day review rhythms.
 - I use `Docs/` for system documentation and durable guides.
 - I use `Aether/` as the archive for completed, inactive, or reference material.

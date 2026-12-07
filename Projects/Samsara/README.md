@@ -1,3 +1,9 @@
+---
+type: cycle
+status: active
+priority: medium
+---
+
 # Samsara
 
 ## Role

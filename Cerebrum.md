@@ -26,7 +26,7 @@ I use Stylus for my writing and poetry.
 
 ### Minerva
 
-I use Minerva to organise and remember my development projects.
+I use Minerva as my ongoing development area. I keep its finite development projects under [Areas/Minerva](./Areas/Minerva/README.md) and use the [Minerva attention protocol](./Protocols/Minerva.md) to decide what needs attention.
 
 --
 
@@ -156,7 +156,6 @@ I treat projects as finite efforts with an intended outcome or finish point. I g
 - Apollo - work relating to Jose, Mariana, and the Child Arrangements Order
 - Medusa - ex-partner and divorce archive or active case work
 - Nissa - digital clean-up, subscriptions, and online media organisation
-- Lucian - central conduit and personal AI runner
 - Athena - main personal knowledge-management layer
 - Sinora - application I am currently building
 
@@ -174,6 +173,15 @@ I treat life areas as ongoing responsibilities. I give each area a standard to m
 - Travel
 - Health
 - Friends and extended family
+- Development work - [Minerva](./Areas/Minerva/README.md)
+
+### Protocols
+
+I use protocols for repeatable rules and operating methods rather than finite outcomes or ongoing responsibilities.
+
+- [Corvus](./Protocols/Corvus/README.md) - contact and follow-up protocol
+- [Lucian](./Protocols/Lucian/README.md) - information-conduit protocol
+- [Minerva](./Protocols/Minerva.md) - attention protocol
 
 ### Operating Cycle
 
@@ -185,7 +193,7 @@ I treat life areas as ongoing responsibilities. I give each area a standard to m
 
 ### Deferred Classification Decisions
 
-- I will decide whether Plutus, Medusa, Lucian, and Athena should remain projects or become ongoing systems or areas after my first pilot.
+- I will decide whether Plutus, Medusa, and Athena should remain projects or become ongoing systems or areas after my first pilot.
 - I will reconcile the legacy `Projects/Perseus/` grouping with the canonical `Areas/Perseus/` record before I add more material there.
 - I will add further life areas as they become visible through daily capture and weekly reviews.
 

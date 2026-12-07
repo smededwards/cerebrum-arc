@@ -5,6 +5,15 @@ I use these starting structures when I create or repair a record. I keep the fie
 ## Project
 
 ```markdown
+---
+type: project
+status: active
+priority: medium
+next_action: null
+due_date: null
+review_date: null
+---
+
 # Project Name
 
 ## Role
@@ -29,6 +38,13 @@ I use Due Date when the project has a meaningful deadline. I use Review Date whe
 ## Area
 
 ```markdown
+---
+type: area
+status: active
+priority: medium
+review_date: null
+---
+
 # Area Name
 
 ## Role
