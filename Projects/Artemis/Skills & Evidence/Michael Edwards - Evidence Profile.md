@@ -1,6 +1,6 @@
 ---
 type: profile
-source: "[[Materials/Michael Edwards - CV.pdf]]"
+source: "https://drive.google.com/file/d/1bATZAqgy7COObYQf_5VpgoPzd_Rr8hmf/view?usp=drivesdk"
 updated: 2026-11-27
 tags: [job-search/profile, job-search/evidence]
 ---
