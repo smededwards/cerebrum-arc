@@ -2,7 +2,6 @@
 type: dashboard
 updated: 2026-11-27
 ---
-
 # Artemis
 
 > Keep the search visible and the next action clear.

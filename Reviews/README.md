@@ -18,6 +18,11 @@ Each weekly review should leave me with:
 
 I record the review in a dated file. I leave unknown information blank and record the follow-up question instead of guessing.
 
+## Recent Weekly Reviews
+
+- [6 December 2026](./2026-12-06-weekly-review.md)
+- [29 November 2026](./2026-11-29-weekly-review.md)
+
 ## 15-Day Review Output
 
 I use the 15-day review to adjust the current sprint. I check whether my active priorities still fit my available time, remove work that has lost its value, and bring forward anything that needs a decision.

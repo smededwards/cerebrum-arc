@@ -21,7 +21,7 @@ start_date: "unknown"
 closing_date: "unknown"
 recruiter_or_contact: "unknown"
 date_discovered: 2026-11-30
-last_verified: 2026-11-30
+last_verified: 2026-12-07
 last_interaction: ""
 follow_up_date: "2026-11-30"
 quoted_value: ""
@@ -33,7 +33,7 @@ outstanding_balance: ""
 outcome: ""
 priority: "high"
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-07
 tags: [job-search/opportunity]
 ---
 
@@ -77,6 +77,7 @@ Watching. Confirm UK remote eligibility, rate, IR35, workload and payment terms.
 - **Source** — Employer Workable advert
 - **Job ID** — 5C8D5DC72B
 - **Retrieved** — 2026-11-30
+- **Rechecked** — 2026-12-07. The employer advert still links to its application form.
 
 ## Next action
 
