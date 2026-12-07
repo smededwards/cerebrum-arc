@@ -8,6 +8,10 @@ I use Flux for the portfolio functionality and plugin customisations that sit wi
 
 Flux means a flow or continual change. I use the name for the moving, changeable functionality within Aeon.
 
+## Google Drive
+
+I keep the corresponding [Flux folder](https://drive.google.com/drive/folders/1-DiDdCGXXy9Rx6VRMqgvKRX5sRpGSrkj) in Google Drive.
+
 ## How I Expand This Project
 
 - Desired Outcome:

@@ -6,6 +6,10 @@ Artemis is a workspace for tracking roles, applications, interviews, and follow-
 
 Artemis is the Greek goddess associated with hunting, wild places, and the moon. I use the name for a project that helps me search deliberately for the next professional opportunity.
 
+## Google Drive
+
+I keep the corresponding [Artemis folder](https://drive.google.com/drive/folders/1GHf_VKSKhqMzAwRwwvYsNgZ8W-yAbPwP) in Google Drive.
+
 ## Current Status
 
 I have a working structure and five opportunities awaiting decisions. I have no submitted applications, outstanding responses, named contact follow-ups, or upcoming interviews recorded.

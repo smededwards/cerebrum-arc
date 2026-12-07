@@ -8,6 +8,10 @@ I keep my canonical Perseus area in `Areas/Perseus/`. I am retaining this projec
 
 Perseus is the Greek hero who defeated Medusa. It is also the name of a constellation whose traditional figure is the hero. I use the name for practical personal reference material that helps me retrieve important information when I need it.
 
+## Google Drive
+
+I keep the corresponding [Perseus folder](https://drive.google.com/drive/folders/1pAWjRKCFB2-SFmMlkAUErg2TT_XkAaQs) in Google Drive.
+
 ## Related Projects
 
 - [Perseus area](../../Areas/Perseus/README.md) - my canonical personal reference area.

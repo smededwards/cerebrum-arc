@@ -8,6 +8,10 @@ I use Stylus for my writing and poetry work.
 
 A stylus is a writing instrument. I use the name for the place where I develop writing, poetry, and related creative work.
 
+## Google Drive
+
+I keep the corresponding [Stylus folder](https://drive.google.com/drive/folders/137pvjVjZwov31MZkiV3bJLLSyQoTnOh_) in Google Drive.
+
 ## How I Expand This Project
 
 - Desired Outcome:

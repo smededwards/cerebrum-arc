@@ -8,6 +8,10 @@ I use Mantarray for my freelance web development.
 
 Mantarray is my chosen project spelling and does not have a separate established meaning that I want to impose on it. It evokes a manta ray while leaving the project name distinct for my freelance web development work.
 
+## Google Drive
+
+I keep the corresponding [Mantarray folder](https://drive.google.com/drive/folders/1edRC6MDV19TuuNykS1_azq66jjmHkqcm) in Google Drive.
+
 ## How I Expand This Project
 
 - Desired Outcome:

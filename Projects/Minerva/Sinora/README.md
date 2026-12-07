@@ -8,6 +8,10 @@ I use Sinora for the application I am currently building.
 
 I chose Sinora as the name for this application. I have not assigned it a fixed historical meaning, so I keep its meaning open while the product takes shape.
 
+## Google Drive
+
+I keep the corresponding [Sinora folder](https://drive.google.com/drive/folders/1naQoJS3TcLbbBXBtTNowQqXAcweLTgry) in Google Drive.
+
 ## How I Expand This Project
 
 - Desired Outcome:

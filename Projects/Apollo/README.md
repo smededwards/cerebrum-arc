@@ -8,6 +8,10 @@ I use Apollo for work relating to Jose, Mariana, and the Child Arrangements Orde
 
 Apollo is the Greek god associated with light, music, poetry, prophecy, and healing. I use the name here as a reminder to bring clarity and steadiness to this work.
 
+## Google Drive
+
+I keep the corresponding [Apollo folder](https://drive.google.com/drive/folders/1NXwPeVPr_LHAmY-PkxoIL9ix-1900wke) in Google Drive.
+
 ## How I Expand This Project
 
 - Desired Outcome:

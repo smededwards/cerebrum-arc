@@ -8,6 +8,10 @@ I use Obel for my portfolio theme and related presentation work.
 
 I chose Obel as the name for this portfolio theme project. I have not assigned it a fixed historical meaning, so its practical meaning comes from the visual and presentation work it contains.
 
+## Google Drive
+
+I keep the corresponding [Obel folder](https://drive.google.com/drive/folders/1tpbV2MRxl2mmZE4zIa_53huwT_sFHcGg) in Google Drive.
+
 ## How I Expand This Project
 
 - Desired Outcome:

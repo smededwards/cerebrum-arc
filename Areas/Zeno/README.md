@@ -8,6 +8,10 @@ I use Zeno as my ongoing education area. It helps me develop knowledge and pract
 
 Zeno refers to Zeno of Citium, the ancient Greek philosopher associated with founding Stoicism. I use the name for an education area built around deliberate practice, reflection, and steady progress.
 
+## Google Drive
+
+I keep the corresponding [Zeno folder](https://drive.google.com/drive/folders/1WkeOAeR-ifAlJBm3E_9_Q9QynKlWoYhA) in Google Drive.
+
 ## Learning Areas
 
 - Web development
