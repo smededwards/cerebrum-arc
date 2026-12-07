@@ -1,0 +1,51 @@
+filters:
+  and:
+    - file.inFolder("Opportunities")
+    - note.type == "opportunity"
+views:
+  - type: kanban
+    name: Opportunity board
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - researching
+      - watching
+      - contacted
+      - tailoring
+      - applied
+      - screening
+      - interviewing
+      - proposal
+      - offer
+      - active
+      - invoiced
+      - paid
+      - closed
+      - 
+  - type: kanban
+    name: Potential opportunities
+    filters:
+      or:
+        - status == "researching"
+        - status == "watching"
+        - status == "contacted"
+        - status == "tailoring"
+        - status == "applied"
+        - status == "screening"
+        - status == "interviewing"
+        - status == "proposal"
+        - status == "offer"
+    groupBy:
+      property: status
+      direction: ASC
+    groupOrder:
+      - researching
+      - watching
+      - contacted
+      - tailoring
+      - applied
+      - screening
+      - interviewing
+      - proposal
+      - offer

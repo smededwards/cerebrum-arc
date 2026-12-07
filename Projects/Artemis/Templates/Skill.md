@@ -16,10 +16,10 @@ tags: [job-search/skill]
 
 -
 
-## Proof or artefact
+## Proof Or Artefact
 
 -
 
-## Development gap
+## Development Gap
 
 -

@@ -23,7 +23,7 @@ tags: [job-search/contact]
 - **Last contact:**
 - **Next contact:**
 
-## Related opportunities
+## Related Opportunities
 
 -
 
@@ -31,7 +31,7 @@ tags: [job-search/contact]
 
 How we met, what they know, and why the connection matters:
 
-## Interaction log
+## Interaction Log
 
 ### {{date}}
 

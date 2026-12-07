@@ -6,7 +6,7 @@ source: "[[Skills & Evidence/Michael Edwards - Evidence Profile]]"
 tags: [job-search/skill, ai]
 ---
 
-# AI-assisted development
+# AI-Assisted Development
 
 ## Evidence
 
@@ -14,11 +14,11 @@ tags: [job-search/skill, ai]
 - Defined brand-specific prompts, human-review safeguards, and audit logging requirements.
 - CV profile identifies AI-assisted tooling and workflow automation as current skills.
 
-## Development point
+## Development Point
 
 Add a standalone STAR example with the tool, problem, workflow, review safeguards, and result.
 
-## Related roles
+## Related Roles
 
 - [[Opportunities/2026-11-27 Awesome Motive - AI Engineer]]
 - [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer]]

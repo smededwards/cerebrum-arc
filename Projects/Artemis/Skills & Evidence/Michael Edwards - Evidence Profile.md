@@ -9,24 +9,24 @@ tags: [job-search/profile, job-search/evidence]
 
 This note is the reusable baseline for job matching, CV tailoring, cover letters, and interview preparation. Check the source CV before treating it as a complete employment history.
 
-## Profile summary
+## Profile Summary
 
 Senior WordPress Engineer with over 13 years of experience delivering enterprise publishing platforms, marketing websites, and bespoke digital products. Specialisms include WordPress, Gutenberg, PHP, React, and API-first architectures. Recent work includes researching and prototyping AI-assisted editorial tools and improving development practices across distributed engineering teams.
 
-## Technical skills
+## Technical Skills
 
 Skill connectors:
 
 [[Skills & Evidence/WordPress|WordPress]] · [[Skills & Evidence/PHP|PHP]] · [[Skills & Evidence/React|React]] · [[Skills & Evidence/Headless & API-First Web|Headless and API-first web]] · [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] · [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] · [[Skills & Evidence/Testing & Code Quality|Testing and code quality]] · [[Skills & Evidence/Accessibility & Performance|Accessibility and performance]] · [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]]
 
-### WordPress ecosystem
+### WordPress Ecosystem
 
 - [[Skills & Evidence/WordPress|Custom themes and plugin development]]
 - [[Skills & Evidence/WordPress|Block Editor / Gutenberg]]
 - [[Skills & Evidence/Headless & API-First Web|REST API and headless WordPress]]
 - [[Skills & Evidence/WordPress|WP-CLI, multisite, ACF, and WooCommerce]]
 
-### Languages and frameworks
+### Languages And Frameworks
 
 - [[Skills & Evidence/PHP|PHP]]
 - Laravel
@@ -35,13 +35,13 @@ Skill connectors:
 - Next.js
 - TypeScript
 
-### Tooling and DevOps
+### Tooling And DevOps
 
 - Git
 - [[Skills & Evidence/CI-CD & DevOps|GitHub Actions, Docker, Composer, and CI/CD]]
 - [[Skills & Evidence/CI-CD & DevOps|CI/CD workflows]]
 
-### Additional skills
+### Additional Skills
 
 - [[Skills & Evidence/AI-Assisted Development|AI-assisted tooling]]
 - Workflow automation
@@ -54,7 +54,7 @@ Skill connectors:
 - Responsive design
 - SEO
 
-### Leadership and delivery
+### Leadership And Delivery
 
 - [[Skills & Evidence/Technical Leadership & Delivery|Technical project scoping and estimation]]
 - Development workflow optimisation
@@ -62,7 +62,7 @@ Skill connectors:
 - [[Skills & Evidence/Technical Leadership & Delivery|Technical documentation and team mentoring]]
 - Engineering standards
 
-## Reusable evidence
+## Reusable Evidence
 
 ### Bauer Media Group - Senior Software Engineer
 
@@ -82,7 +82,7 @@ October 2024 - September 2025 · Liverpool, UK · Remote
 - Reduced database-query overhead, configured asset caching, and improved search-engine visibility across high-traffic client properties.
 - Automated CI/CD deployment pipelines, set code-quality standards, and introduced unit-testing workflows.
 
-## Positioning themes
+## Positioning Themes
 
 - Senior WordPress and PHP engineering
 - Headless and API-first publishing systems
@@ -91,7 +91,7 @@ October 2024 - September 2025 · Liverpool, UK · Remote
 - AI-assisted development with human review and safeguards
 - Technical leadership, documentation, mentoring, and process improvement
 
-## Evidence still to add
+## Evidence Still To Add
 
 - [ ] Remaining CV employment history and earlier roles
 - [ ] Quantified outcomes for major projects

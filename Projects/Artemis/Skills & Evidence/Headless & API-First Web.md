@@ -6,7 +6,7 @@ source: "[[Skills & Evidence/Michael Edwards - Evidence Profile]]"
 tags: [job-search/skill, headless, api]
 ---
 
-# Headless and API-first web
+# Headless And API-First Web
 
 ## Evidence
 
@@ -14,7 +14,7 @@ tags: [job-search/skill, headless, api]
 - REST API design and integration, with React and Next.js frontends consuming content.
 - Third-party API integrations and content migration between legacy and native Gutenberg systems.
 
-## Related roles
+## Related Roles
 
 - [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer]]
 - [[Opportunities/2026-11-27 Vatu - Senior PHP Engineer]]

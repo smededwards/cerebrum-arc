@@ -22,17 +22,17 @@ tags: [job-search/interview]
 
 ## Preparation
 
-### My three strongest points
+### My Three Strongest Points
 
 1.
 2.
 3.
 
-### Stories to prepare
+### Stories To Prepare
 
 - [[Skills & Evidence/]]
 
-### Questions to ask
+### Questions To Ask
 
 1.
 2.
@@ -40,7 +40,7 @@ tags: [job-search/interview]
 
 ## Notes
 
-## Follow-up
+## Follow-Up
 
 - [ ] Send thank-you / follow-up
 - [ ] Record new information

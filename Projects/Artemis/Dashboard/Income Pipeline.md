@@ -3,12 +3,11 @@ type: dashboard-income
 updated: 2026-12-07
 tags: [job-search/dashboard, job-search/income]
 ---
-
 # Income Pipeline
 
 Potential work is not received income. Keep these states distinct.
 
-## Potential opportunities
+## Potential Opportunities
 
 - [[Opportunities/2026-12-07 Itineris - Senior WordPress Developer|Itineris]] — full-time UK remote, occasional paid London travel, salary amount unknown. Closes 31 December 2026.
 - [[Opportunities/2026-12-07 ByteHire - Mid-Senior PHP Software Engineer|ByteHire]] — UK-remote contract at £350/day, advertised outside IR35. Duration and payment terms need confirmation.
@@ -18,31 +17,31 @@ Potential work is not received income. Keep these states distinct.
 - [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer|Fueled]] — LATAM contractor pool on the watchlist. USD contractor fees are mentioned. Rate, duration, workload, and payment timing are unknown. The note records IR35 as inapplicable unless the UK engagement changes.
 - [[Opportunities/2026-11-27 Awesome Motive - AI Engineer|Awesome Motive]] — full-time employment on the watchlist. Salary and country eligibility are unconfirmed.
 
-## Due commercial checks
+## Due Commercial Checks
 
 - The Inspired Thinking Group, ADLIB and ORBIIT decisions above were due on 2026-11-30. Confirm the contract terms for Inspired Thinking Group, the travel requirement for ADLIB and recruitment and payment terms for ORBIIT.
 
-## Applications and proposals
+## Applications And Proposals
 
 - No open applications, proposals, or quoted values are recorded.
 
-## Confirmed work
+## Confirmed Work
 
 - No agreed or active work, agreed amounts, or payment dates are recorded.
 
-## Invoiced / awaiting payment
+## Invoiced / Awaiting Payment
 
 - No invoices, outstanding balances, or payment follow-ups are recorded.
 
-## Received income
+## Received Income
 
 - No receipts are recorded.
 
-## Contacts and follow-ups
+## Contacts And Follow-Ups
 
 - No dated contact follow-ups are recorded. Review [[Research/Agency Targets|Agency Targets]] for subcontracting prospects, including the Human Made freelance pool and [[Research/Income Routes|Income Routes]] for the UK-remote contract search.
 
-## Weekly measures
+## Weekly Measures
 
 - Conversations:
 - Qualified opportunities:

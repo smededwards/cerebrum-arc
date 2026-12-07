@@ -6,7 +6,7 @@ source: "[[Skills & Evidence/Michael Edwards - Evidence Profile]]"
 tags: [job-search/skill, testing, quality]
 ---
 
-# Testing and code quality
+# Testing And Code Quality
 
 ## Evidence
 
@@ -14,7 +14,7 @@ tags: [job-search/skill, testing, quality]
 - Mantarray: introduced unit-testing workflows and code-quality standards.
 - Bauer Media Group: validation, keyboard navigation, and production-quality editorial tooling.
 
-## Related roles
+## Related Roles
 
 - [[Opportunities/2026-11-27 Vatu - Senior PHP Engineer]]
 - [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer]]

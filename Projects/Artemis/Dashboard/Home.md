@@ -1,12 +1,12 @@
 ---
 type: dashboard
-updated: 2026-11-27
+updated: 2026-12-07
 ---
 # Artemis
 
 > Keep the search visible and the next action clear.
 
-## Search focus
+## Search Focus
 
 - **Target roles:**
 - **Preferred locations:**
@@ -15,12 +15,16 @@ updated: 2026-11-27
 - **Notice period:**
 - **Search started:**
 
-## This week
+## This Week
 
 - [ ] Review open opportunities
 - [ ] Follow up on due items
 - [ ] Add an achievement to the evidence bank
 - [ ] Tailor one application material
+
+## Opportunity Board
+
+![[Dashboard/Opportunities.base]]
 
 ## Navigation
 
@@ -39,7 +43,7 @@ updated: 2026-11-27
 - [[Research/Job Search Criteria|Job search criteria]] — current matching rules
 - [[Research/Income Routes|Income routes]] — employment, contract, project, and retainer strategy
 
-## Quick capture
+## Quick Capture
 
 - [[Templates/Opportunity|New opportunity]]
 - [[Templates/Application|New application]]
@@ -47,6 +51,4 @@ updated: 2026-11-27
 - [[Templates/Contact|New contact]]
 - [[Templates/Achievement|New achievement]]
 
-## Optional Dataview blocks
-
-The vault does not depend on Dataview. Add queries here if you install it later.
+The opportunity board is an Obsidian Base grouped by opportunity status. Move a card between columns to update the note's `status` property.

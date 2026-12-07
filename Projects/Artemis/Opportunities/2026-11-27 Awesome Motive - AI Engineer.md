@@ -39,15 +39,15 @@ tags: [job-search/opportunity, ai, engineering, remote]
 - **Job ID:** wk-awesomemotive-EAE33061D1
 - **Retrieved:** 2026-11-27
 
-## Advert summary
+## Advert Summary
 
-### Full description
+### Full Description
 
 Awesome Motive is hiring an AI Engineer to design, build, and ship AI systems used by real people. The role covers AI features inside products used on over 30 million websites and internal tools built from behavioural and operational data. The work turns real-world data and user goals into generated campaigns and content, plain-English recommendations, and automations that save time.
 
 The company says it hires for calibre first and then matches people to the team where they can have the most impact. Attention to detail is described as a core value.
 
-### The type of person they want
+### The Type Of Person They Want
 
 - A builder who understands how AI works and can make it useful to people, not just technically impressive.
 - Someone who cares about output quality rather than which model produced it.
@@ -113,7 +113,7 @@ The company says it hires for calibre first and then matches people to the team 
 - Internal tools and data platforms used daily by non-technical teams.
 - Published research, open-source contributions, or technical writing that shows depth.
 
-### Package and working arrangement
+### Package And Working Arrangement
 
 - Remote position with a globally distributed team.
 - Company home base in Florida, USA.
@@ -129,7 +129,7 @@ The company says it hires for calibre first and then matches people to the team 
 - Company-paid travel, including the annual company retreat and team meetups.
 - Welcome box, anniversary gifts, and a technology stipend.
 
-### Application process
+### Application Process
 
 The application asks for:
 
@@ -146,22 +146,22 @@ The application asks for:
 
 The advert says the company may not respond individually to every applicant and will contact strong matches.
 
-## Fit and questions
+## Fit And Questions
 
-### Fit signals
+### Fit Signals
 
 - Strong match for production AI engineering, LLM systems, full-stack product work, evaluation, and data-backed features if supported by the user's evidence bank.
 - The role explicitly values AI coding-tool fluency, production quality, and the ability to explain technical decisions.
 - The marketing-product context may suit experience with WordPress, SaaS, conversion, content, analytics, or small-business users.
 
-### Gaps to address
+### Gaps To Address
 
 - Add evidence for production AI systems used by real users, not just experiments.
 - Prepare examples covering Python, full-stack delivery, RAG, vector search, evaluation, observability, data pipelines, and cloud deployment.
 - Prepare a clear explanation of daily AI coding-tool use and how outputs are verified.
 - Prepare a measurable product outcome, not only a technical implementation.
 
-### Questions to verify
+### Questions To Verify
 
 - What salary range and employment entity apply to the candidate's location?
 - Which countries are currently eligible for employment for this specific role? The benefits list is not necessarily an employment-eligibility list.
@@ -171,7 +171,7 @@ The advert says the company may not respond individually to every applicant and 
 - What does the interview and technical-assessment process involve?
 - What level of travel is expected beyond the company retreat and team meetups?
 
-## Source record
+## Source Record
 
 - **Canonical URL:** https://apply.workable.com/awesomemotive/j/EAE33061D1/
 - **Application URL:** https://apply.workable.com/awesomemotive/j/EAE33061D1/apply
@@ -181,7 +181,7 @@ The advert says the company may not respond individually to every applicant and 
 - **Retrieved:** 2026-11-27
 - **Extraction note:** The official Workable page was JavaScript-rendered and returned no readable body text to the reader. The advert details were cross-checked against the indexed Workable application/current-openings pages and a captured copy of the same advert.
 
-## Skill connectors
+## Skill Connectors
 
 - [[Skills & Evidence/AI-Assisted Development|AI-assisted development]] — relevant to daily AI coding-tool use and AI product work; add stronger production evidence if available.
 - [[Skills & Evidence/React|React]] — relevant to the full-stack requirement.
@@ -189,7 +189,7 @@ The advert says the company may not respond individually to every applicant and 
 - [[Skills & Evidence/CI-CD & DevOps|CI/CD and DevOps]] — supporting production-delivery evidence.
 - [[Skills & Evidence/Technical Leadership & Delivery|Technical leadership and delivery]] — relevant to communication, documentation, and ownership.
 
-## Next action
+## Next Action
 
 - [ ] Decide whether the role fits the current search criteria
 - [ ] Locate evidence for the required production AI and full-stack experience

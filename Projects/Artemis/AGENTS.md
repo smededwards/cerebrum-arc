@@ -1,14 +1,14 @@
-# Artemis workflow
+# Artemis Workflow
 
 Artemis is an Obsidian vault for a focused job search. Keep the vault useful at the point where a decision or follow-up is made.
 
-## Before editing
+## Before Editing
 
 1. Read `SKILLS.md` and identify the skill that applies.
 2. Read the target note and its linked opportunity, company, application, or interview notes.
 3. Preserve existing facts. Do not invent employers, achievements, dates, salary figures, contacts, or outcomes.
 
-## Writing workflow
+## Writing Workflow
 
 - Use the templates in `Templates` for new notes.
 - Keep one note per opportunity, application, interview, company, contact, achievement, and skill.
@@ -18,7 +18,7 @@ Artemis is an Obsidian vault for a focused job search. Keep the vault useful at 
 - Keep private information to what is needed for the search.
 - Use ISO dates (`YYYY-MM-DD`) in frontmatter and filenames where practical.
 
-## Humanizer workflow
+## Humanizer Workflow
 
 Use `Skills/humanizer/SKILL.md` for prose that will be sent or reused, including:
 
@@ -37,7 +37,7 @@ Follow the humanizer's order:
 
 Do not run the humanizer over YAML frontmatter, template tokens, Obsidian link targets, code, commands, or paths. In a mixed note, rewrite prose only.
 
-## Note-specific rules
+## Note-Specific Rules
 
 - Opportunity notes are the decision record for a role.
 - Application notes record exactly what was submitted.
@@ -45,14 +45,14 @@ Do not run the humanizer over YAML frontmatter, template tokens, Obsidian link t
 - Achievement notes must distinguish the situation, your actions, and the result.
 - Archive closed searches instead of deleting them; they may contain useful evidence or feedback.
 
-## Income workflow
+## Income Workflow
 
 - Treat employment, contracts, agency subcontracting, fixed-scope projects, and retainers as opportunity types in the same board.
 - Keep contacts and relationship targets separate from live opportunities.
 - Keep potential, quoted, agreed, invoiced, received, and outstanding income separate.
 - Record IR35, payment arrangement, contract length, workload, and follow-up dates when relevant; use `unknown` instead of guessing.
 
-## Change discipline
+## Change Discipline
 
 - Make the smallest change that solves the request.
 - Do not rename established folders or templates without a specific request.

@@ -22,23 +22,23 @@ tags: [job-search/application]
 - **Cover letter:**
 - **Portfolio version:**
 
-## Tailoring decisions
+## Tailoring Decisions
 
 - Key requirement addressed:
 - Strongest evidence used:
 - Deliberate omission or gap:
 
-## Submission record
+## Submission Record
 
 - Portal / recipient:
 - Confirmation received:
 - Reference number:
 
-## Follow-up
+## Follow-Up
 
 - [ ]
 
-## Outcome and learning
+## Outcome And Learning
 
 - Outcome:
 - Feedback:

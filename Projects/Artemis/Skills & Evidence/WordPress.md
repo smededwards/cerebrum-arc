@@ -15,7 +15,7 @@ tags: [job-search/skill, wordpress]
 - Bauer Media Group: shared publishing features, plugins, Gutenberg tools, and WP-CLI migration tooling.
 - Mantarray: enterprise WordPress platforms, custom themes, plugins, and third-party integrations.
 
-## Related roles
+## Related Roles
 
 - [[Opportunities/2026-11-27 Vatu - Senior PHP Engineer]]
 - [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer]]

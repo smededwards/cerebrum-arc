@@ -47,23 +47,23 @@ tags: [job-search/opportunity]
 - **Duration / workload** — permanent. full-time.
 - **IR35** — not applicable.
 
-## Classification and verification
+## Classification And Verification
 
 - **Source status** — Active recruiter listing with Apply now; end employer undisclosed.
 - **Checked** — 2026-11-30.
 - **Closing date** — unknown.
 
-## Commercial record
+## Commercial Record
 
 - **Payment arrangement** — unknown.
 - **Start date** — unknown.
 - **Commercial stage** — potential opportunity.
 
-## Advert summary
+## Advert Summary
 
 Maintain a multisite estate supporting over 1,500 sites and help build a Site Editor platform with reusable blocks. Required experience covers WordPress/PHP, large multisite environments, recent mid-sized or large agency work, core and REST, hooks, caching, custom themes/plugins/blocks, WP-CLI, deployments, reviews and AI-assisted coding. React, TypeScript, Next.js and cloud tooling are beneficial. Includes training budget, private medical insurance, life assurance, employee assistance, pension and 25 days of holiday.
 
-## Skill connectors
+## Skill Connectors
 
 Direct matches: [[Skills & Evidence/WordPress|Gutenberg, plugins and WP-CLI]], [[Skills & Evidence/PHP|PHP]], [[Skills & Evidence/Headless & API-First Web|REST APIs]]. Supporting evidence: [[Skills & Evidence/AI-Assisted Development|AI tooling]]. Verify recent agency size and substantiate large-estate multisite work.
 
@@ -71,7 +71,7 @@ Direct matches: [[Skills & Evidence/WordPress|Gutenberg, plugins and WP-CLI]], [
 
 Watching. Decide whether fortnightly London visits are feasible and verify eligibility and deadline. Posted 2026-11-18. Recruiter requests a CV via Reed.
 
-## Source record
+## Source Record
 
 - **Canonical URL** — https://www.adlib-recruitment.co.uk/job/senior-wordpress-engineer
 - **Related Source** — [Reed 57586300](https://www.reed.co.uk/jobs/senior-wordpress-engineer/57586300)
@@ -80,7 +80,7 @@ Watching. Decide whether fortnightly London visits are feasible and verify eligi
 - **Retrieved** — 2026-11-30
 - **Rechecked** — 2026-12-07. The direct recruiter advert shows an Apply control and confirms the salary and fortnightly London visits.
 
-## Next action
+## Next Action
 
 - [ ] Review the conditions in Decision.
 - **Due** — 2026-11-30

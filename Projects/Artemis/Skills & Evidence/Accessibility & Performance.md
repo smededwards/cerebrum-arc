@@ -6,7 +6,7 @@ source: "[[Skills & Evidence/Michael Edwards - Evidence Profile]]"
 tags: [job-search/skill, accessibility, performance]
 ---
 
-# Accessibility and performance
+# Accessibility And Performance
 
 ## Evidence
 
@@ -14,7 +14,7 @@ tags: [job-search/skill, accessibility, performance]
 - Bauer Media Group: keyboard navigation and article validation in shared editorial tools.
 - Mantarray: reduced database-query overhead, configured asset caching, and improved search visibility on high-traffic properties.
 
-## Related roles
+## Related Roles
 
 - [[Opportunities/2026-11-27 Vatu - Senior PHP Engineer]]
 - [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer]]

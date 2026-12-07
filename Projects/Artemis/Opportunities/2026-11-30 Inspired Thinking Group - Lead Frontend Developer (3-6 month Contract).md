@@ -37,7 +37,7 @@ updated: 2026-12-07
 tags: [job-search/opportunity]
 ---
 
-# Lead Frontend Developer (3-6 month Contract) — Inspired Thinking Group
+# Lead Frontend Developer (3-6 Month Contract) — Inspired Thinking Group
 
 ## Snapshot
 
@@ -47,23 +47,23 @@ tags: [job-search/opportunity]
 - **Duration / workload** — 3–6 months. unknown.
 - **IR35** — unknown.
 
-## Classification and verification
+## Classification And Verification
 
 - **Source status** — Active application link on employer advert.
 - **Checked** — 2026-11-30.
 - **Closing date** — unknown.
 
-## Commercial record
+## Commercial Record
 
 - **Payment arrangement** — unknown.
 - **Start date** — unknown.
 - **Commercial stage** — potential opportunity.
 
-## Advert summary
+## Advert Summary
 
 Develop responsive CMS sites, SPAs and e-commerce tools with a cross-functional team. Lead delivery strategy, planning, reviews, documentation, mentoring and line management. The technical stack includes React or modern JavaScript, TypeScript, REST, responsive and accessible HTML/CSS, bundlers, GitLab and TDD/Jest. Cursor is used daily across delivery.
 
-## Skill connectors
+## Skill Connectors
 
 Direct matches: [[Skills & Evidence/React|React]], [[Skills & Evidence/Headless & API-First Web|REST APIs]], [[Skills & Evidence/Accessibility & Performance|accessibility and performance]]. Supporting evidence: [[Skills & Evidence/AI-Assisted Development|AI-assisted tooling]] and [[Skills & Evidence/Technical Leadership & Delivery|mentoring]]. Gaps to substantiate include daily Cursor use and formal line management.
 
@@ -71,7 +71,7 @@ Direct matches: [[Skills & Evidence/React|React]], [[Skills & Evidence/Headless 
 
 Watching. Confirm UK remote eligibility, rate, IR35, workload and payment terms. Employer advert links to an application form. Indeed listing ID  b288a5815634c565 refers to the same role.
 
-## Source record
+## Source Record
 
 - **Canonical URL** — https://apply.workable.com/itg/j/5C8D5DC72B/
 - **Source** — Employer Workable advert
@@ -79,7 +79,7 @@ Watching. Confirm UK remote eligibility, rate, IR35, workload and payment terms.
 - **Retrieved** — 2026-11-30
 - **Rechecked** — 2026-12-07. The employer advert still links to its application form.
 
-## Next action
+## Next Action
 
 - [ ] Review the conditions in Decision.
 - **Due** — 2026-11-30

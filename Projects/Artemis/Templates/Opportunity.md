@@ -22,6 +22,7 @@ closing_date: ""
 recruiter_or_contact: ""
 date_discovered: {{date}}
 last_verified: {{date}}
+verification_confidence: employer-verified
 last_interaction: ""
 follow_up_date: ""
 quoted_value: ""
@@ -55,14 +56,15 @@ tags: [job-search/opportunity]
 - **Closing date:**
 - **Priority:**
 
-## Classification and verification
+## Classification And Verification
 
 - **Date discovered:**
 - **Last verified:**
 - **Source status:** Active / Unverified / Expired / Closed
+- **Verification confidence:** employer-verified / aggregator-only / uncertain / closed
 - **Duplicate or related sources:**
 
-## Commercial record
+## Commercial Record
 
 - **Payment arrangement:**
 - **Start date:**
@@ -74,19 +76,19 @@ tags: [job-search/opportunity]
 - **Received:**
 - **Outstanding:**
 
-## Why this role?
+## Why This Role?
 
 ## Requirements
 
-### Strong match
+### Strong Match
 
 -
 
-### Partial match / gap
+### Partial Match / Gap
 
 -
 
-### Evidence to use
+### Evidence To Use
 
 - [[Skills & Evidence/]]
 
@@ -109,13 +111,13 @@ tags: [job-search/opportunity]
 - **Decision:**
 - **Reason:**
 
-## Linked notes
+## Linked Notes
 
 - Application:
 - Contacts:
 - Interviews:
 
-## Next action
+## Next Action
 
 - [ ]
 - **Due:**

@@ -47,23 +47,23 @@ tags: [job-search/opportunity]
 - **Duration / workload** — Mid-November 2026 to end of January 2027. full-time workload; flexible hours.
 - **IR35** — unknown.
 
-## Classification and verification
+## Classification And Verification
 
 - **Source status** — Unverified availability; advertised start has passed.
 - **Checked** — 2026-11-30.
 - **Closing date** — unknown.
 
-## Commercial record
+## Commercial Record
 
 - **Payment arrangement** — unknown.
 - **Start date** — mid-November 2026 as advertised.
 - **Commercial stage** — potential opportunity.
 
-## Advert summary
+## Advert Summary
 
 Build and launch a bespoke WooCommerce store with a custom theme, JavaScript product tooling, PHP 8 plugins and REST endpoints. Scope includes catalogue imports and mapping, WooCommerce fulfilment and payment integrations, server operations, testing, security and documentation. Requires 4+ years of commercial WordPress/WooCommerce, PHP/JavaScript, CSV or Excel imports, Linux and Git. Akeneo, WP All Import, Elasticsearch, payment and Xero integrations, Playwright or PHPUnit and managed hosting are desirable. The advert requests WooCommerce work samples, optional GitHub and weekly availability.
 
-## Skill connectors
+## Skill Connectors
 
 Direct matches: [[Skills & Evidence/WordPress|themes, plugins and WooCommerce]], [[Skills & Evidence/PHP|PHP]], [[Skills & Evidence/Headless & API-First Web|REST]]. Supporting evidence: [[Skills & Evidence/Testing & Code Quality|testing]]. Gap: verify four years of WooCommerce-specific evidence and supplier data import examples.
 
@@ -71,14 +71,14 @@ Direct matches: [[Skills & Evidence/WordPress|themes, plugins and WooCommerce]],
 
 Watching. Check whether the project is still recruiting after its planned start, UK contractor eligibility, rate, IR35, invoicing and payment timing. Eight5 mirrors the same brief and links to ITPro.
 
-## Source record
+## Source Record
 
 - **Canonical URL** — https://itpro.lk/job/15645/full-stack-wordpress-woocommerce-developer-at-orbiit/
 - **Source** — ORBIIT advert on ITPro.lk
 - **Job ID** — 15645
 - **Retrieved** — 2026-11-30
 
-## Next action
+## Next Action
 
 - [ ] Review the conditions in Decision.
 - **Due** — 2026-11-30
