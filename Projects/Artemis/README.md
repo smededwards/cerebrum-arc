@@ -2,6 +2,14 @@
 
 Artemis is a workspace for tracking roles, applications, interviews, and follow-ups.
 
+## Current Status
+
+I have a working structure and five opportunities awaiting decisions. I have no submitted applications, outstanding responses, named contact follow-ups, or upcoming interviews recorded.
+
+## Next Action
+
+I will review the open opportunities in [[Dashboard/Weekly Review]], starting with location eligibility and working arrangements.
+
 ## Start here
 
 Open [[Dashboard/Home]] first.

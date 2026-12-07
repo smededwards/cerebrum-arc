@@ -1,6 +1,6 @@
 ---
 type: dashboard-review
-updated: 2026-11-30
+updated: 2026-12-07
 tags: [job-search/dashboard]
 ---
 
@@ -10,7 +10,7 @@ The Sunday maintenance run keeps this page short and current. Work through the u
 
 ## Follow-ups
 
-- Review the three new opportunities dated 2026-11-30 below.
+- Three opportunity decisions were due on 2026-11-30 and remain unchecked. See the latest Job Hunter matches below.
 - [ ] Decide whether to keep [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer|Fueled]] on the watchlist. The contractor pool requires applicants to be based in Latin America.
 - [ ] Decide whether to pursue [[Opportunities/2026-11-27 Awesome Motive - AI Engineer|Awesome Motive]] after checking location eligibility, employment terms, and available production AI evidence.
 
@@ -37,13 +37,14 @@ The Sunday maintenance run keeps this page short and current. Work through the u
 - No watchlist role has a recorded closing date. The two roles were last verified on 2026-11-27.
 - [[Opportunities/2026-11-27 Vatu - Senior PHP Engineer|Vatu]] is closed and unsuccessful. Its archive move needs the eight evidence links updated together.
 
-## This week's job matches
+## Latest Job Hunter matches
 
+- [ ] [[Opportunities/2026-12-07 Itineris - Senior WordPress Developer|Itineris]] — check pay, London visit frequency and Roots stack evidence before the 31 December deadline.
+- [ ] [[Opportunities/2026-12-07 ByteHire - Mid-Senior PHP Software Engineer|ByteHire]] — check production event sourcing and BDD evidence, then confirm duration and payment terms.
 - [ ] [[Opportunities/2026-11-30 Inspired Thinking Group - Lead Frontend Developer (3-6 month Contract)|Inspired Thinking Group]] — review UK remote terms, rate, IR35 and formal line-management evidence.
 - [ ] [[Opportunities/2026-11-30 ADLIB - Senior WordPress Engineer|ADLIB]] — decide whether fortnightly London visits are workable.
-- [ ] [[Opportunities/2026-11-30 ORBIIT - Full-Stack WordPress & WooCommerce Developer|ORBIIT]] — check whether the project still needs someone.
+- [ ] [[Opportunities/2026-11-30 ORBIIT - Full-Stack WordPress & WooCommerce Developer|ORBIIT]] — confirm whether recruitment is still open after the advertised start, then check UK eligibility, rate, IR35 and payment timing.
 - See [[Research/Job Hunter Log|Job Hunter Log]] for source coverage.
-
 - Existing watchlist captures from 2026-11-27 are [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer|Fueled]] and [[Opportunities/2026-11-27 Awesome Motive - AI Engineer|Awesome Motive]].
 
 ## Income actions
@@ -55,5 +56,5 @@ The Sunday maintenance run keeps this page short and current. Work through the u
 
 ## Last maintenance run
 
-- **Date:** 2026-11-29
-- **Summary:** Reviewed eligibility, application and interview records, income stages, and the linked Vatu archive candidate.
+- **Date:** 2026-12-06
+- **Summary:** Three 30 November opportunity decisions are overdue. No open applications awaiting responses, named contact follow-ups, upcoming interviews or payment follow-ups are recorded.
