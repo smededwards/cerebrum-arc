@@ -30,3 +30,9 @@ I use Corvus to remind myself to contact people, follow up on missed calls, and 
 ## Current Status
 
 I have defined the purpose and initial workflow. I still need to choose the task system, reminder timing, and contact record that will support it.
+
+## Development Note
+
+I will develop Corvus as a read-only review protocol first. It will identify possible follow-ups and produce task proposals before I allow it to create or reschedule anything.
+
+I have recorded the wider Lucian and Corvus implementation path in [[lucian-mcp-roadmap|Lucian MCP Roadmap]]. I use [[corvus-review-queue|Corvus Review Queue]] as the first review surface and [[corvus-follow-up-schema.yml|Corvus Follow-up Schema]] as the minimum record contract.

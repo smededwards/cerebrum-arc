@@ -55,3 +55,4 @@ I use [[Docs/minerva-attention-system|Minerva's attention system]] to decide whi
 
 - [[Docs/decision-log|Decision log]] — I record decisions that change how I use Cerebrum.
 - [[Reviews/README|Review records]] — I keep dated weekly and longer-term reviews here.
+- [[Docs/corvus-review-queue|Corvus review queue]] — I review possible replies and follow-ups here.
