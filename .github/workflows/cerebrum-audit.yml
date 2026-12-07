@@ -83,3 +83,13 @@ jobs:
           else
             python3 scripts/check-plain-text.py
           fi
+
+  vault-links:
+    name: Vault links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the pull request
+        uses: actions/checkout@v4
+
+      - name: Check local Markdown and Obsidian links
+        run: python3 scripts/check-links.py
