@@ -31,7 +31,7 @@ def title_case_visible(text: str) -> str:
     return "".join(pieces)
 
 
-def markdown_files() -> list[Path]:
+def markdown_files(paths: list[str] | None = None) -> list[Path]:
     def belongs_to_nested_repository(path: Path) -> bool:
         parent = path.parent
         while parent != ROOT:
@@ -40,10 +40,17 @@ def markdown_files() -> list[Path]:
             parent = parent.parent
         return False
 
+    if paths is not None:
+        candidates = [ROOT / path for path in paths]
+    else:
+        candidates = list(ROOT.rglob("*.md"))
+
     return sorted(
         path
-        for path in ROOT.rglob("*.md")
-        if ".git" not in path.parts and ".codex" not in path.parts
+        for path in candidates
+        if path.is_file()
+        and ".git" not in path.parts
+        and ".codex" not in path.parts
         and not belongs_to_nested_repository(path)
     )
 
@@ -81,7 +88,8 @@ def check_file(path: Path) -> list[str]:
 
 
 def main() -> int:
-    errors = [error for path in markdown_files() for error in check_file(path)]
+    paths = sys.argv[1:] or None
+    errors = [error for path in markdown_files(paths) for error in check_file(path)]
     if errors:
         print("Markdown headings must use Title Case.")
         print("Fix the headings below:")
