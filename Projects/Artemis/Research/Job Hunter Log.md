@@ -46,3 +46,11 @@ The scheduled Job Hunter appends one dated entry per run.
 - **New opportunity** - [[Opportunities/2026-12-07 rtCamp - Senior Lead WordPress Role Custom Application|rtCamp custom senior/lead WordPress role]]. rtCamp's official custom-role route is open, explicitly suited to leadership/meta proposals, and states that full-time contractual positions are available globally.
 - **Not added** - Fueled's current Full Stack Web Engineer role is restricted to Latin America. XWP has no named open position. WebDevStudios currently says there are no opportunities. Angry Creative, Elementary Digital, Moove Agency, Be API and The Digital Maze did not expose a suitable named vacancy in the public employer routes checked.
 - **Method** - Public web search and official employer careers pages only; Firecrawl was not used.
+
+## 2026-12-07 - Older Opportunity Availability Check
+
+- **Confirmed available** - [[Opportunities/2026-11-30 ADLIB - Senior WordPress Engineer|ADLIB]] remains live on the recruiter advert with a working application form, £58,000-£67,000 salary and fortnightly London visits. [[Opportunities/2026-11-30 Inspired Thinking Group - Lead Frontend Developer (3-6 month Contract)|Inspired Thinking Group]] has a current Workable application route under requisition 5B5BA5E663.
+- **Available but not suitable for my UK search** - [[Opportunities/2026-11-27 Awesome Motive - AI Engineer|Awesome Motive]] remains open, but the employer lists Miami Beach, India and Brazil rather than the UK. [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer|Fueled]] remains open for applicants based in Latin America only.
+- **Still accessible but stale** - [[Opportunities/2026-11-30 ORBIIT - Full-Stack WordPress & WooCommerce Developer|ORBIIT]] still shows an application form, but the advert says it was posted over one month ago and asks applicants to verify availability. Its advertised contract runs from mid-November 2026 to the end of January 2027.
+- **Closed** - [[Opportunities/2026-11-27 Vatu - Senior PHP Engineer|Vatu]] remains closed and unsuccessful.
+- **Conclusion** - The older opportunities are not all currently usable for a UK application. ADLIB and ITG are the clearest active UK routes; ORBIIT needs employer confirmation; Awesome Motive and Fueled are location-ineligible; Vatu is closed.

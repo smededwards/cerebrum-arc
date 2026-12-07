@@ -9,7 +9,7 @@ role: Senior PHP Engineer
 location: United Kingdom
 work_pattern: remote
 source: Vatu careers
-url: https://vatu.dev/va010
+url: <https://vatu.dev/va010>
 salary: £40,000-£60,000 depending on experience
 currency: GBP
 payment_basis: annual
@@ -31,7 +31,7 @@ tags: [job-search/opportunity, closed, unsuccessful, php, wordpress, remote]
 - **Role:** Senior PHP Engineer
 - **Location / pattern:** Fully remote, UK-based only
 - **Source:** Vatu careers
-- **Link:** https://vatu.dev/va010
+- **Link:** <https://vatu.dev/va010>
 - **Salary:** £40,000-£60,000 depending on experience
 - **Employment type:** Full time
 - **Start:** Immediate start was listed
@@ -113,7 +113,7 @@ I applied, progressed through the interview process, and was not offered the rol
 
 ## Source Record
 
-- **Canonical URL:** https://vatu.dev/va010
+- **Canonical URL:** <https://vatu.dev/va010>
 - **Job ID:** VA010
 - **Retrieved:** 2026-11-27
 - **Advert status:** The page was readable during retrieval, but no posting or closing date was shown.

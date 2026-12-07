@@ -8,7 +8,7 @@ role: Senior Engineering Manager
 location: Europe, including UK eligibility to verify
 work_pattern: fully remote
 source: Multidots employer careers page
-url: https://careers.multidots.com/careers/senior-engineering-manager/
+url: <https://careers.multidots.com/careers/senior-engineering-manager/>
 salary: unknown
 currency: unknown
 payment_basis: unknown

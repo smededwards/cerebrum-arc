@@ -6,7 +6,7 @@ views:
   - type: kanban
     name: Opportunity Board
     groupBy:
-      property: note.status
+      property: status
       direction: ASC
     groupOrder:
       - Researching
@@ -25,9 +25,9 @@ views:
       - null
   - type: kanban
     name: Potential Opportunities
-    filters: 'note.status != "Closed"'
+    filters: note.status != "Closed"
     groupBy:
-      property: note.status
+      property: status
       direction: ASC
     groupOrder:
       - Researching
@@ -41,9 +41,9 @@ views:
       - Offer
   - type: kanban
     name: Ready To Review
-    filters: 'note.status == "Watching"'
+    filters: note.status == "Watching"
     groupBy:
-      property: note.priority
+      property: priority
       direction: ASC
     groupOrder:
       - High

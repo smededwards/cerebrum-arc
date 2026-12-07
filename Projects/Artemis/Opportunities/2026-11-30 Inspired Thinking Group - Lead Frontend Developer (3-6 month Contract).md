@@ -2,13 +2,13 @@
 type: opportunity
 status: Watching
 opportunity_type: "contract"
-opportunity_id: "5C8D5DC72B"
+opportunity_id: "5B5BA5E663"
 company: "Inspired Thinking Group"
 role: "Lead Frontend Developer (3-6 month Contract)"
-location: "Birmingham / remote on Indeed; employer advert does not state location"
-work_pattern: "needs verification"
+location: "Birmingham, England, United Kingdom; remote"
+work_pattern: "remote"
 source: "Employer Workable advert"
-url: "https://apply.workable.com/itg/j/5C8D5DC72B/"
+url: "https://apply.workable.com/itg/j/5B5BA5E663"
 salary: "unknown"
 currency: "unknown"
 payment_basis: "unknown"
@@ -41,7 +41,7 @@ tags: [job-search/opportunity]
 
 ## Snapshot
 
-- **Location / pattern** - Birmingham / remote on Indeed; employer advert does not state location. needs verification.
+- **Location / pattern** - Birmingham, England, United Kingdom; remote.
 - **Opportunity type** - contract.
 - **Pay** - unknown. Rate unknown. Payment basis unknown.
 - **Duration / workload** - 3-6 months. unknown.
@@ -49,8 +49,8 @@ tags: [job-search/opportunity]
 
 ## Classification And Verification
 
-- **Source status** - Active application link on employer advert.
-- **Checked** - 2026-11-30.
+- **Source status** - Active employer application route on the current Workable requisition.
+- **Checked** - 2026-12-07.
 - **Closing date** - unknown.
 
 ## Commercial Record
@@ -73,11 +73,11 @@ Watching. Confirm UK remote eligibility, rate, IR35, workload and payment terms.
 
 ## Source Record
 
-- **Canonical URL** - https://apply.workable.com/itg/j/5C8D5DC72B/
+- **Canonical URL** - <https://apply.workable.com/itg/j/5B5BA5E663>
 - **Source** - Employer Workable advert
-- **Job ID** - 5C8D5DC72B
-- **Retrieved** - 2026-11-30
-- **Rechecked** - 2026-12-07. The employer advert still links to its application form.
+- **Job ID** - 5B5BA5E663
+- **Retrieved** - 2026-12-07
+- **Rechecked** - 2026-12-07. The current employer application route is live. The earlier 5C8D5DC72B requisition is retained only as the original source record.
 
 ## Next Action
 

@@ -8,7 +8,7 @@ role: Head of Engineering - Technical Excellence
 location: London, United Kingdom
 work_pattern: hybrid
 source: Immediate employer careers page / Workable
-url: https://immediate-media-co.workable.com/jobs/6301217/candidates/new
+url: <https://immediate-media-co.workable.com/jobs/6301217/candidates/new>
 salary: 100000+
 currency: GBP
 payment_basis: annual salary
