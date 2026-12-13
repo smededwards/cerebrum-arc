@@ -21,7 +21,7 @@ start_date: "unknown"
 closing_date: "unknown"
 recruiter_or_contact: "ADLIB"
 date_discovered: 2026-11-30
-last_verified: 2026-12-07
+last_verified: 2026-12-13
 last_interaction: ""
 follow_up_date: "2026-12-14"
 quoted_value: ""
