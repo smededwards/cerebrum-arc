@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 REQUIRED_FILES = ("AGENTS.md", "Cerebrum.md", "README.md")
 REQUIRED_DIRECTORIES = (
     Path("Inbox/Daily Capture"),
@@ -14,7 +14,7 @@ REQUIRED_DIRECTORIES = (
     Path("Reviews"),
     Path("Docs"),
     Path("Aether"),
-    Path("Skills"),
+    Path(".agents/skills"),
 )
 
 
@@ -34,7 +34,7 @@ def main() -> int:
         if not (project / "README.md").is_file():
             errors.append(f"Project is missing README.md: {project.relative_to(ROOT)}")
 
-    skills = ROOT / "Skills"
+    skills = ROOT / ".agents" / "skills"
     for skill in sorted(path for path in skills.iterdir() if path.is_dir()):
         if not (skill / "SKILL.md").is_file():
             errors.append(f"Skill is missing SKILL.md: {skill.relative_to(ROOT)}")

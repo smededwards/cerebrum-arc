@@ -14,7 +14,8 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 - I use `Reviews/` for my weekly, 15 day, and 90 day review rhythms.
 - I use `Docs/` for system documentation and durable guides.
 - I use `Aether/` as the archive for completed, inactive, or reference material.
-- I use `Skills/` for reusable skills and guidance for the Cerebrum system.
+- I use `.agents/skills/` for reusable skills and guidance for the Cerebrum system.
+- I use `.agents/scripts/` for repository maintenance and audit scripts.
 - I use `Plan Second Brain and Bullet Journal System.md` to record the agreed operating model and future development path.
 
 ## Working Rules
@@ -24,9 +25,16 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 - I start with lightweight structure and add fields or automation only when a real need appears.
 - I do not move material to Aether without confirming that it is complete, inactive, or reference-only.
 - I keep README files useful as entry points by explaining the role, current status, next action, and important links.
-- I keep skills within the boundaries in `Skills/TOOL-BOUNDARIES.md` and their declared scope.
-- When I run writing skills across Cerebrum, I review vault content but exclude the `Skills/` folder itself.
-- Whenever I create or edit written content, I run the `First Person` skill in `Skills/first-person/SKILL.md`. It runs `write-like-me:write-like-me`, `humanizer`, and `grammar-check` in that order.
+- I keep skills within the boundaries in `.agents/skills/TOOL-BOUNDARIES.md` and their declared scope.
+- When I run writing skills across Cerebrum, I review vault content but exclude the `.agents/skills/` folder itself.
+- Whenever I create or edit written content, I run the `First Person` skill in `.agents/skills/first-person/SKILL.md`. It runs `write-like-me:write-like-me`, `humanizer`, and `grammar-check` in that order.
+
+## Reply Style
+
+- I use the `i-have-adhd` response style when replying about Cerebrum work: lead with the answer or next action, number multi-step instructions, and keep the visible working set concise.
+- I make progress clear while work is underway and give one concrete next action when something remains open. I avoid forced recaps, estimates, or next steps when they add no value.
+- I keep relevant details when completeness matters. I follow the current request and higher-priority instructions if a style rule conflicts with them.
+- I use the skill only when explicitly invoked in other contexts; this guidance sets the default for Cerebrum work.
 
 ## Pull Requests
 
@@ -39,7 +47,7 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 - I use GitHub Actions to check pull request titles, commit messages, and Markdown formatting.
 - I write all visible Markdown headings in Title Case and rely on the Markdown heading case check to block inconsistent headings.
 - I use plain ASCII punctuation in vault text and avoid typographic quotes, smart apostrophes, decorative arrows, box-drawing characters, and emoji.
-- I use `scripts/check-cerebrum.py` to audit the Cerebrum structure.
-- I use `scripts/check-markdown-headings.py` to audit Markdown heading case.
-- I use `scripts/check-plain-text.py` to audit text for forbidden typographic and decorative characters.
+- I use `.agents/scripts/check-cerebrum.py` to audit the Cerebrum structure.
+- I use `.agents/scripts/check-markdown-headings.py` to audit Markdown heading case.
+- I use `.agents/scripts/check-plain-text.py` to audit text for forbidden typographic and decorative characters.
 - I require the `Conventional Commit title`, `Conventional Commit messages`, `Markdownlint`, `Markdown heading case`, `Plain text characters`, and `Cerebrum structure` checks before I merge a pull request when GitHub branch protection allows it.

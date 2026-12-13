@@ -14,7 +14,7 @@ I use this page as my starting point for the system.
 - [[Reviews/README|Reviews]]
 - [[Docs/README|Docs]]
 - [[Docs/decision-log|Decision log]]
-- [[Skills/README|Skills]]
+- [[.agents/skills/README|Skills]]
 - [[Aether/README|Aether archive]]
 - [[Reviews/90-day-cycle|90-day cycle]]
 - [[Docs/project-area-templates|Project and area templates]]

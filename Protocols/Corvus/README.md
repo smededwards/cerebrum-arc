@@ -31,4 +31,4 @@ I will connect approved sources and test whether Corvus can identify useful foll
 - Canonical Record: [Corvus Protocol](../../Docs/corvus-protocol.md)
 - Review Queue: [Corvus Review Queue](../../Docs/corvus-review-queue.md)
 - Follow-up Schema: [Corvus Follow-up Schema](../../Docs/corvus-follow-up-schema.yml)
-- Skill: [Corvus Skill](../../Skills/corvus/SKILL.md)
+- Skill: [Corvus Skill](../../.agents/skills/corvus/SKILL.md)

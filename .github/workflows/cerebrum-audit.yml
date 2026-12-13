@@ -23,18 +23,18 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
-          if [[ ! -d Skills || ! -f Cerebrum.md ]]; then
+          if [[ ! -d .agents/skills || ! -f Cerebrum.md ]]; then
             echo "Cerebrum structure is not present on this bootstrap branch; skipping the audit."
             exit 0
           fi
 
           changed=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
-          if ! grep -Eq '^(AGENTS\.md|Cerebrum\.md|Areas/|Docs/|Inbox/|Projects/|Reviews/|Skills/|Aether/|Dashboard\.md|scripts/check-cerebrum\.py)' <<< "$changed"; then
+          if ! grep -Eq '^(AGENTS\.md|Cerebrum\.md|Areas/|Docs/|Inbox/|Projects/|Reviews/|\.agents/skills/|Aether/|Dashboard\.md|\.agents/scripts/check-cerebrum\.py)' <<< "$changed"; then
             echo "No Cerebrum structure files changed; skipping the audit."
             exit 0
           fi
 
-          python3 scripts/check-cerebrum.py
+          python3 .agents/scripts/check-cerebrum.py
 
   markdown-headings:
     name: Markdown heading case
@@ -49,16 +49,16 @@ jobs:
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           if [[ "${{ github.event_name }}" == "pull_request" ]]; then
-            # Third-party agent skills keep their upstream heading conventions.
-            mapfile -t files < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- '*.md' ':(exclude).agents/skills/**')
+            # Third-party planning-with-files docs keep their upstream conventions.
+            mapfile -t files < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- '*.md' ':(exclude).agents/skills/planning-with-files/**')
             if [[ "${#files[@]}" -eq 0 ]]; then
               echo "No Markdown files changed; skipping Markdown heading case."
               exit 0
             fi
 
-            python3 scripts/check-markdown-headings.py "${files[@]}"
+            python3 .agents/scripts/check-markdown-headings.py "${files[@]}"
           else
-            python3 scripts/check-markdown-headings.py
+            python3 .agents/scripts/check-markdown-headings.py
           fi
 
   plain-text:
@@ -74,16 +74,16 @@ jobs:
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           if [[ "${{ github.event_name }}" == "pull_request" ]]; then
-            # Agent skills include executable source and upstream prose, not vault text.
-            mapfile -t files < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- . ':(exclude).agents/skills/**')
+            # Third-party planning-with-files text keeps its upstream conventions.
+            mapfile -t files < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- . ':(exclude).agents/skills/planning-with-files/**')
             if [[ "${#files[@]}" -eq 0 ]]; then
               echo "No files changed; skipping plain-text character check."
               exit 0
             fi
 
-            python3 scripts/check-plain-text.py "${files[@]}"
+            python3 .agents/scripts/check-plain-text.py "${files[@]}"
           else
-            python3 scripts/check-plain-text.py
+            python3 .agents/scripts/check-plain-text.py
           fi
 
   vault-links:
@@ -94,4 +94,4 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Check local Markdown and Obsidian links
-        run: python3 scripts/check-links.py
+        run: python3 .agents/scripts/check-links.py
