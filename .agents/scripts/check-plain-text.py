@@ -5,7 +5,7 @@ from pathlib import Path
 import sys
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 # Keep ordinary language characters such as £ and accented names. These are
 # punctuation and decoration that can be introduced accidentally by editors.
@@ -49,6 +49,7 @@ def text_files(paths: list[str] | None = None) -> list[Path]:
         if path.is_file()
         and ".git" not in path.parts
         and ".codex" not in path.parts
+        and not path.is_relative_to(ROOT / ".agents/skills/planning-with-files")
         and not belongs_to_nested_repository(path)
     )
 

@@ -18,7 +18,7 @@ I implemented this in [Dashboard.md](../Dashboard.md).
 
 ### Grammar Review Skill
 
-I implemented this in [Skills/grammar-check/SKILL.md](../Skills/grammar-check/SKILL.md). I use it to preserve my wording, voice, and British spelling.
+I implemented this in [Grammar Check](../.agents/skills/grammar-check/SKILL.md). I use it to preserve my wording, voice, and British spelling.
 
 ## Still Proposed
 

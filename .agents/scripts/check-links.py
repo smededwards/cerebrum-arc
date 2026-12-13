@@ -6,7 +6,7 @@ import re
 import sys
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 WIKILINK = re.compile(r"\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]")
 MARKDOWN_LINK = re.compile(r"(?<!!)(?:\[[^\]]*\])\(([^)]+)\)")
 

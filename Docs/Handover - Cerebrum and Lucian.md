@@ -67,7 +67,7 @@ Before applying an edit, Lucian should:
 2. Read the target note's content hash.
 3. Refuse to overwrite the note if it changed elsewhere.
 4. Generate a diff.
-5. Run `scripts/check-cerebrum.py`.
+5. Run `.agents/scripts/check-cerebrum.py`.
 6. Require explicit approval before committing or pushing.
 
 GitHub should provide synchronisation, history, backup, and recovery. Mobile edits must flow back to the Mac before Codex acts on stale content.

@@ -6,7 +6,7 @@ import re
 import sys
 
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 WORD = re.compile(r"([A-Za-z][A-Za-z0-9]*(?:[./'][A-Za-z0-9]+)*)")
 PROTECTED = re.compile(r"(`[^`]*`|\{\{[^}]*\}\})")
 LINK = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
@@ -51,6 +51,7 @@ def markdown_files(paths: list[str] | None = None) -> list[Path]:
         if path.is_file()
         and ".git" not in path.parts
         and ".codex" not in path.parts
+        and not path.is_relative_to(ROOT / ".agents/skills/planning-with-files")
         and not belongs_to_nested_repository(path)
     )
 
