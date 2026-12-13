@@ -22,3 +22,7 @@ I add a skill here when it represents a repeatable way of working across project
 - [project-area](./project-area/SKILL.md) - I use this to maintain project and life-area records.
 - [reviews](./reviews/SKILL.md) - I use this to run weekly, 15 day, and 90 day reviews.
 - [archive](./archive/SKILL.md) - I use this to prepare and confirm moves into Aether.
+
+## Additional Skills
+
+- [planning-with-files](./planning-with-files/SKILL.md) - I use this for multi-step work that needs persistent planning files.

@@ -15,6 +15,7 @@ REQUIRED_DIRECTORIES = (
     Path("Docs"),
     Path("Aether"),
     Path(".agents/skills"),
+    Path(".agents/scripts"),
 )
 
 

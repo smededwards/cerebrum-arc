@@ -29,7 +29,7 @@ jobs:
           fi
 
           changed=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
-          if ! grep -Eq '^(AGENTS\.md|Cerebrum\.md|Areas/|Docs/|Inbox/|Projects/|Reviews/|\.agents/skills/|Aether/|Dashboard\.md|\.agents/scripts/check-cerebrum\.py)' <<< "$changed"; then
+          if ! grep -Eq '^(AGENTS\.md|Cerebrum\.md|Areas/|Docs/|Inbox/|Projects/|Reviews/|\.agents/(skills|scripts)/|Aether/|Dashboard\.md)' <<< "$changed"; then
             echo "No Cerebrum structure files changed; skipping the audit."
             exit 0
           fi

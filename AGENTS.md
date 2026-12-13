@@ -50,4 +50,5 @@ I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsid
 - I use `.agents/scripts/check-cerebrum.py` to audit the Cerebrum structure.
 - I use `.agents/scripts/check-markdown-headings.py` to audit Markdown heading case.
 - I use `.agents/scripts/check-plain-text.py` to audit text for forbidden typographic and decorative characters.
+- I use `.agents/scripts/check-links.py` to verify local Markdown and Obsidian links.
 - I require the `Conventional Commit title`, `Conventional Commit messages`, `Markdownlint`, `Markdown heading case`, `Plain text characters`, and `Cerebrum structure` checks before I merge a pull request when GitHub branch protection allows it.
