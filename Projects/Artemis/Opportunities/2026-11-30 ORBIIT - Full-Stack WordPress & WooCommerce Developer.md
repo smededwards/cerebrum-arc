@@ -33,7 +33,7 @@ outstanding_balance: ""
 outcome: ""
 priority: "medium"
 created: 2026-11-30
-updated: 2026-12-07
+updated: 2026-12-13
 tags: [job-search/opportunity]
 ---
 
