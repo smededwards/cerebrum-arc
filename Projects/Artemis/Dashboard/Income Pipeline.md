@@ -1,6 +1,6 @@
 ---
 type: dashboard-income
-updated: 2026-12-07
+updated: 2026-12-13
 tags: [job-search/dashboard, job-search/income]
 ---
 # Income Pipeline
@@ -25,7 +25,7 @@ Potential work is not received income. Keep these states distinct.
 
 ## Due Commercial Checks
 
-- The Inspired Thinking Group, ADLIB and ORBIIT decisions above were due on 2026-11-30. Confirm the contract terms for Inspired Thinking Group, the travel requirement for ADLIB and recruitment and payment terms for ORBIIT.
+- Five opportunity reviews are due on 2026-12-14. Confirm the contract terms for Inspired Thinking Group, the travel requirement for ADLIB, recruitment and payment terms for ORBIIT, and the current terms for ByteHire and Itineris.
 
 ## Applications And Proposals
 

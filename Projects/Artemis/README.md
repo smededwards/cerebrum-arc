@@ -21,7 +21,7 @@ I keep the corresponding [Artemis folder](https://drive.google.com/drive/folders
 
 ## Current Status
 
-I have a working structure and five opportunities awaiting decisions. I have no submitted applications, outstanding responses, named contact follow-ups, or upcoming interviews recorded.
+I have a working structure and fifteen open opportunities awaiting decisions, alongside one closed opportunity. I have no submitted applications, outstanding responses, named contact follow-ups, or upcoming interviews recorded.
 
 ## Next Action
 

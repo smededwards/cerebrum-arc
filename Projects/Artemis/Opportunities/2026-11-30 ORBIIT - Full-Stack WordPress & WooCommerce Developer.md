@@ -23,7 +23,7 @@ recruiter_or_contact: "unknown"
 date_discovered: 2026-11-30
 last_verified: 2026-12-07
 last_interaction: ""
-follow_up_date: "2026-11-30"
+follow_up_date: "2026-12-14"
 quoted_value: ""
 agreed_value: ""
 expected_payment_date: ""
@@ -81,4 +81,4 @@ Watching. Check whether the project is still recruiting after its planned start,
 ## Next Action
 
 - [ ] Review the conditions in Decision.
-- **Due** - 2026-11-30
+- **Due** - 2026-12-14
