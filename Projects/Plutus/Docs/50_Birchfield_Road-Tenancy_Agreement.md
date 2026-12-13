@@ -1,8 +1,6 @@
 # Assured Shorthold Tenancy Agreement
 
-ASSURED SHORTHOLD TENANCY
 
-AGREEMENT
 
 For letting a dwelling on an Assured Shorthold Tenancy
 under Part 1 of the Housing Act 1988 as amended by the Housing Act 1996.
@@ -14,11 +12,11 @@ understand your legal rights you consult a housing advice centre, solicitor or C
 This agreement is made when all the parties have signed it and is dated on the date that the agreement
 is signed by or on behalf of the Landlord as detailed in the execution clause below
 
-1  Particulars
+## 1 Particulars
 
-1.1  Parties
+### 1.1 Parties
 
-1.1.1 The Landlord
+#### 1.1.1 The Landlord
 
 Name and Registered Office Address:
 
@@ -42,11 +40,11 @@ Contact Email Address:
 
 <liverpool@northwooduk.com>
 
-The “Landlord” shall include the Landlord’s successors in title and assigns. This is the person who would
+The "Landlord" shall include the Landlord's successors in title and assigns. This is the person who would
 be entitled to possession of the Property if the Tenant was not in possession and could be the current
 Landlord or someone purchasing or inheriting the Property.
 
-1.1.2 The Tenant
+#### 1.1.2 The Tenant
 
 Name:
 
@@ -57,9 +55,8 @@ Current
 
 Contact Address:
 
-page 1 of 22
 
-Tenant (1) address: 15, Fell Street, L, Liverpool, L7 2QB
+Tenant (1) address: 15, Fell Street, L, Liverpool, L7 2QB
 Tenant (2) address:
 
 Contact Telephone Number:
@@ -95,14 +92,14 @@ Contact Email Address:
 Tenant (1) email address: <adrianaroli4321@gmail.com>
 Tenant (2) email address: <smededwards@gmail.com>
 
-1.1.3 Permitted Occupiers:
+#### 1.1.3 Permitted Occupiers
 
 In addition to the Tenant, Permitted Occupiers are the only people allowed to live in the Property but they
 do not have any rights or obligations as per the Tenant listed in clause 1.1.2 and are only permitted to
 reside at the Property with the permission of the Tenant. If there are no named Permitted Occupiers
 listed in this clause 1.1.3, there are no Permitted Occupiers for this tenancy.
 
-1.1.4 Relevant Person
+#### 1.1.4 Relevant Person
 
 Under the Housing Act 2004 any person or body that provides the tenancy deposit for an assured
 shorthold tenancy is called a Relevant Person. If the Relevant Person details below have not been
@@ -111,9 +108,8 @@ Tenant.
 
 The Relevant Person is:
 
-page 2 of 22
 
-Contact Address:
+Contact Address:
 
 Contact Telephone Number:
 
@@ -121,7 +117,7 @@ Contact Fax Number:
 
 Contact Email Address:
 
-1.1.5 The Guarantor
+#### 1.1.5 The Guarantor
 
 Name:
 
@@ -136,26 +132,25 @@ against them jointly and severally. Joint and several liability means that any o
 party can be held responsible for the full obligations under the agreement if the other members do not
 fulfil their obligations.
 
-The parties listed above understand that the Landlord or the Landlord’s Agent may provide their name,
+The parties listed above understand that the Landlord or the Landlord's Agent may provide their name,
 address and other contact details to third parties including, but not limited to, the Landlord, the Tenant,
 contractors, referencing companies, utility providers, the local authority and any appropriate tenancy
 deposit scheme.
 
-1.2 The Landlord’s Agent
+### 1.2 The Landlord's Agent
 
-The “Landlord’s Agent” shall mean such agents as the Landlord may from time to time appoint.
+The "Landlord's Agent" shall mean such agents as the Landlord may from time to time appoint.
 
 1.3 The Landlord lets and the Tenant takes the Property for the Term at the Rent payable upon the
 terms and conditions of this agreement.
 
-page 3 of 22
 
-1.4 This agreement is intended to create an assured shorthold tenancy as defined in Part 1 of the
+1.4 This agreement is intended to create an assured shorthold tenancy as defined in Part 1 of the
 Housing Act 1988 (including any subsequent amendments). These tenancies do not guarantee the
 Tenant any right to remain in possession after the Fixed Element (subject to a minimum right of
 occupancy of six months).
 
-1.5 Property
+### 1.5 Property
 
 1.5.1 The Property situated at and being 50 Birchfield Road, Edge Hill, Liverpool, L7 9LY, together with
 the fixtures, fittings, furniture and effects therein and more particularly specified in the Inventory signed
@@ -167,16 +162,16 @@ of access, stairways, communal parts, paths and drives.
 Act 2004 licence **UNKNOWN** for this Property. The Tenant agrees not to use the Property in any way
 that would change the requirement for a licence or breach any licence condition.
 
-1.6 Term
+### 1.6 Term
 
 1.6.1 The Term shall be from and including Sunday 28 September 2025 to and including Sunday 27
 September 2026 (the Fixed Element) and then the tenancy continues as a monthly contractual periodic
 (the Periodic Element) until ended following either party giving notice. Please see clause 2.5 as it
 contains important information about what you must do to end the tenancy.
 
-1.6.2 The “Term” is to include any periodic continuation of the tenancy beyond the Fixed Element.
+1.6.2 The "Term" is to include any periodic continuation of the tenancy beyond the Fixed Element.
 
-1.7 Rent
+### 1.7 Rent
 
 1.7.1 The Rent shall be £1,150 per calendar month, payable in advance.
 
@@ -185,7 +180,7 @@ Bankers' Standing Order or such other method as the Landlord shall require.
 
 1.7.3 The first payment of £1,150 payable prior to the date of taking possession.
 
-1.7.4 Thereafter the “Rent Due Date” will be the 28th day of each month during the Term of this
+1.7.4 Thereafter the "Rent Due Date" will be the 28th day of each month during the Term of this
 agreement.
 
 1.7.5 Rental payments overdue by more than 14 days will be subject to interest at the rate of 3% over
@@ -196,19 +191,18 @@ is received.
 have paid it as agent, for and on behalf of the Tenant, which the Landlord shall be entitled to assume
 without enquiry.
 
-1.7.7 It is agreed that if the Landlord or the Landlord’s Agent accepts money after one of the conditions
+1.7.7 It is agreed that if the Landlord or the Landlord's Agent accepts money after one of the conditions
 which may lead to a claim for possession by the Landlord (these are the conditions listed in clause 3
 below), acceptance of the money will not create a new agreement and the Landlord will still, within the
 restrictions of the law, be able to pursue the claim for possession.
 
-page 4 of 22
 
-1.7.8 Rent Increase
+#### 1.7.8 Rent Increase
 
 1.7.8.1 The Rent will be increased by agreement or the use of a Housing Act 1988 section 13 notice if
 agreement cannot be reached.
 
-1.8 Deposit
+### 1.8 Deposit
 
 1.8.1 The Deposit of £1,269.92 will be paid by the Tenant.
 
@@ -225,7 +219,7 @@ Landlord.
 
        1.8.3.2 The reasonable costs incurred in compensating the Landlord for, or for rectifying or
 
- remedying any major breach by the Tenant of the Tenant’s obligations under the tenancy
+ remedying any major breach by the Tenant of the Tenant's obligations under the tenancy
  agreement, including those relating to the cleaning of the premises, its fixtures and fittings.
 
        1.8.3.3 Any unpaid accounts for utilities or water charges or environmental services or other similar
@@ -237,7 +231,7 @@ Landlord.
 which the Tenant has been made aware and which remains unpaid after the end of the
 tenancy.
 
-1.8.3.5 The Deposit is held as security for the performance of the Tenant’s obligations under this
+1.8.3.5 The Deposit is held as security for the performance of the Tenant's obligations under this
 agreement and to compensate the Landlord for any breach of those obligations.
 
 1.8.4 Subject to The Deposit Protection Service (The DPS) terms and conditions, the Deposit will be
@@ -262,45 +256,44 @@ The DPS. The terms and conditions and alternative dispute resolution rules gover
 the Deposit, including the repayment process, are provided and can also be found at
 <www.depositprotection.com>.
 
-page 5 of 22
 
-1.8.7 In the event that the total amount lawfully due at the end of the tenancy exceeds the amount of the
+1.8.7 In the event that the total amount lawfully due at the end of the tenancy exceeds the amount of the
 Deposit, the Tenant shall reimburse the Landlord the further amount, within 14 days of the request being
 made.
 
 1.8.8 The Deposit will be refunded, less any deductions to the Nominated Tenant.  It will then be up to
 the parties forming the Tenant to decide how it will be divided amongst themselves.
 
-1.9 Rights of Third Parties
+### 1.9 Rights Of Third Parties
 
 The parties intend that no clause of this agreement may be enforced by any third party, other than the
-Landlord’s Agent, pursuant to the Contracts (Rights of Third Parties) Act 1999.
+Landlord's Agent, pursuant to the Contracts (Rights of Third Parties) Act 1999.
 
-1.10 Permissions
+### 1.10 Permissions
 
 Where Permission is required by the Tenant:
-1.10.1 Permission, if granted, will be in writing from either the Landlord or the Landlord’s Agent.
+1.10.1 Permission, if granted, will be in writing from either the Landlord or the Landlord's Agent.
 1.10.2 Permission, if sought by the Tenant, will not be unreasonably withheld.
 
-1.11 Data Protection
+### 1.11 Data Protection
 
-The Landlord complies with Data Protection Regulations. Please follow the link below to view the office’s
+The Landlord complies with Data Protection Regulations. Please follow the link below to view the office's
 privacy policy. If you do not have online access, please request a paper copy.
 
 <https://www.northwooduk.com/liverpool-estate-agents/privacy-policy/>
 
-2  Legal Notices
+## 2 Legal Notices
 
-2.1 Section 47
+### 2.1 Section 47
 
 Under section 47 of the Landlord and Tenant Act 1987 the address of the Landlord is the registered
 office of the Landlord as stated in clause 1.1.1 of this agreement. An address within England and Wales
 for service of notices is as in clause 2.2.
 
-2.2 Section 48
+### 2.2 Section 48
 
 Until you are informed in writing to the contrary, notice is given pursuant to section 48(1) of the Landlord
-and Tenant Act 1987 that your Landlord’s address (and email address if provided below in this clause
+and Tenant Act 1987 that your Landlord's address (and email address if provided below in this clause
 2.2) for the service of notices (including notices in proceedings) and all other correspondence is as
 follows:
 
@@ -308,7 +301,7 @@ follows:
 
 If the Tenant wishes to serve notice to end the tenancy, these are the details which must be used.
 
-2.3 Notice service
+### 2.3 Notice Service
 
 2.3.1 Any notice given by or on behalf of the Landlord or any other document to be served on the Tenant
 shall be deemed to have been served on the Tenant if it is:
@@ -324,9 +317,8 @@ the Property during the Term or the last known address of the Tenant at any time
 
 2.3.1.4 personally served on the Tenant or any person making up the Tenant.
 
-page 6 of 22
 
-2.3.2 Any notice given by the Tenant or any other document to be served on the Landlord shall be
+2.3.2 Any notice given by the Tenant or any other document to be served on the Landlord shall be
 deemed to have been served on the Landlord if it is:
 
 2.3.2.1 left at the address referenced in clause 2.2 or
@@ -349,7 +341,7 @@ service shall be deemed to have been on the day it was left.
 2.3.4 If any notice or other document is sent by post it shall be deemed to have been served 48 hours
 after it was posted.
 
-2.4 Post and Notices Received
+### 2.4 Post And Notices Received
 
 2.4.1 The Tenant agrees to forward any correspondence addressed to any party who is not the Tenant
 or occupier to the Landlord and other notices, orders and directions affecting the Landlord to the
@@ -359,37 +351,36 @@ Landlord promptly and as soon as reasonably practicable. Where appropriate, the 
 reasonable steps to comply with it, having first consulted with the Landlord as is appropriate to the
 situation.
 
-2.5 Break Clause
+### 2.5 Break Clause
 
 2.5.1 This agreement creates a single tenancy that starts with a Fixed Element and then becomes
 periodic. This would normally guarantee both parties the rights and obligations for the Fixed Element and
 a minimum of one period. The following two clauses allow either party to terminate the agreement earlier
-than that date, but not before the end of the Fixed Element (the date quoted in 1.6.1 as “to and including
-(date)”).
+than that date, but not before the end of the Fixed Element (the date quoted in 1.6.1 as "to and including
+(date)").
 
 2.5.2 The Landlord may bring the tenancy to an end at, or at any time after, the expiry of the Fixed
-Element, subject to any statutory limitations, by giving to the Tenant at least two months’ written notice
+Element, subject to any statutory limitations, by giving to the Tenant at least two months' written notice
 stating that the Landlord requires possession of the Property. A notice under section 21 of the Housing
 Act 1988 will suffice to implement this sub-clause.
 
 2.5.3 The Tenant may bring the tenancy to an end at, or at any time after, the expiry of the Fixed
-Element by giving to the Landlord at least one month’s written notice stating that the Tenant wishes to
+Element by giving to the Landlord at least one month's written notice stating that the Tenant wishes to
 vacate the Property. A letter will suffice to implement this sub-clause. While the tenancy is periodic the
-one month’s written notice must expire the day before a Rent Due Date.
+one month's written notice must expire the day before a Rent Due Date.
 
-2.6 Criminal Convictions
+### 2.6 Criminal Convictions
 
 2.6.1 The Tenant agrees to notify the Landlord of any convictions during the Term of this tenancy so that
 the Landlord can appropriately notify the insurance company.
 
-3  Possession
+## 3 Possession
 
 3.1 Without limiting the other rights and remedies of the Landlord, the Landlord may seek to terminate
 the tenancy lawfully by obtaining a court order if:
 
-page 7 of 22
 
-3.1.1 the Rent or any part of it is in arrears, whether formally demanded or not, or
+3.1.1 the Rent or any part of it is in arrears, whether formally demanded or not, or
 
 3.1.2 the Tenant is in breach of any of the obligations under this agreement, or
 
@@ -403,11 +394,11 @@ Element has ended, or in operation of a break clause).
 
 Tenants who are unsure of their rights should seek appropriate advice.
 
-4  Tenant’s Obligations
+## 4 Tenant's Obligations
 
 The Tenant agrees to:
 
-4.1 Payments
+### 4.1 Payments
 
 4.1.1 Pay the Rent on the day and in the manner specified.
 
@@ -419,7 +410,7 @@ agreement. If the Landlord is held responsible by law for the payment of any of 
 agrees to refund to the Landlord the amount covering the Term of this tenancy.
 
 4.1.3 Pay for the reconnection of water, gas, electricity or telephone if the disconnection results from any
-act or omission of the Tenant or the Tenant’s agents. The Landlord is not responsible for any connection
+act or omission of the Tenant or the Tenant's agents. The Landlord is not responsible for any connection
 charges for services such as gas, electricity, water, telephone if the services are not currently connected.
 
 4.1.4 Pay the Council Tax, or any replacement taxation (even of a novel nature), in respect of the
@@ -436,16 +427,15 @@ court fees and all other associated costs, limited to only those costs the court
 4.1.8 If the Tenant breaches any of the conditions of this agreement the Tenant may be liable to pay
 damages to the Landlord for that breach, subject to any statutory limitations.
 
-4.2 Repairs
+### 4.2 Repairs
 
-4.2.1 Keep the Property including all of the Landlord’s or superior landlord’s machinery and equipment
+4.2.1 Keep the Property including all of the Landlord's or superior landlord's machinery and equipment
 clean and tidy and in good and tenantable condition and decorative order, (reasonable wear and tear,
 items which the Landlord is responsible to maintain, and damage for which the Landlord has agreed to
 insure, excepted).
 
-page 8 of 22
 
-4.2.2 Not permit any waste, injury or damage to the Property, the Landlord’s or superior landlord’s
+4.2.2 Not permit any waste, injury or damage to the Property, the Landlord's or superior landlord's
 fixtures, fittings and appliances, nor make any alteration or addition to the Property or the style or colour
 of the decorations without Permission.
 
@@ -455,7 +445,7 @@ of the decorations without Permission.
 glass in the Property being broken.
 
 4.2.5 Undertake promptly any repairs for which the Tenant is liable following any notice being served by
-the Landlord or the Landlord’s Agent and if the Tenant does not carry out the repairs the Landlord may,
+the Landlord or the Landlord's Agent and if the Tenant does not carry out the repairs the Landlord may,
 after correct written notice, enter the Property, with or without others, to effect those repairs and the
 Tenant will pay on demand the reasonable costs involved.
 
@@ -467,7 +457,7 @@ Tenant can replace them should they choose to do so).
 4.2.7 Not alter the operation of, or disable, the smoke or carbon monoxide alarms.
 
 4.2.8 The Tenant must not cause an avoidable call-out by a contractor (for example drains blocked by
-the Tenant’s waste or boiler repair claims caused by not having any credit on a utility meter, or
+the Tenant's waste or boiler repair claims caused by not having any credit on a utility meter, or
 inappropriate or unauthorised use of any appliances).
 
 4.2.9 The Tenant must attend any agreed appointments.
@@ -475,7 +465,7 @@ inappropriate or unauthorised use of any appliances).
 4.2.10 The Tenant must not arrange contractors without Permission, unless acting reasonably to effect
 emergency repairs for which the Landlord is liable.
 
-4.3 The Property
+### 4.3 The Property
 
 4.3.1 Promptly notify the Landlord in writing by letter to the address referenced in para 2.2, or by email to
 the email address referenced in para 1.1.1, when the Tenant becomes aware of:
@@ -487,24 +477,23 @@ in 4.2.1 above,
 
 4.3.1.2 any situation in the Property which may cause the Property not to be fit for human habitation.
 
-4.3.1.3 any loss, damage or occurrence which may give rise to a claim under the Landlord’s
+4.3.1.3 any loss, damage or occurrence which may give rise to a claim under the Landlord's
 
-insurance or superior landlord’s insurance.
+insurance or superior landlord's insurance.
 
-4.3.2 Where reasonable to do so, co-operate in the making of any claim under the Landlord’s insurance
-or superior landlord’s insurance.
+4.3.2 Where reasonable to do so, co-operate in the making of any claim under the Landlord's insurance
+or superior landlord's insurance.
 
 4.3.3 Use the Property in the manner a responsible and conscientious tenant would.
 
 4.3.4 Ensure the windows of the Property are cleaned in a safe manner as often as necessary and in the
 last two weeks of the tenancy.
 
-4.3.5 Not remove any of the Landlord’s or superior landlord’s possessions from the Property or store
+4.3.5 Not remove any of the Landlord's or superior landlord's possessions from the Property or store
 them in any cellar or outside the main dwelling.
 
-page 9 of 22
 
-4.3.6 Not exhibit any promotional poster or notice so as to be visible from outside the Property.
+4.3.6 Not exhibit any promotional poster or notice so as to be visible from outside the Property.
 
 4.3.7 Not affix any notice, sign, poster or other thing to the internal or external surfaces of the Property in
 such a way as to cause any damage.
@@ -512,7 +501,7 @@ such a way as to cause any damage.
 4.3.8 Not cause or unreasonably permit any blockage to the drains and pipes, gutters and channels in or
 about the Property. Common causes of blockages for which the Tenant would be responsible would
 include, but are not limited to, putting fat down the sink, failure to remove hair from plugholes and
-flushing inappropriate things (such as nappies, wet wipes (including “flushable” wet wipes) or sanitary
+flushing inappropriate things (such as nappies, wet wipes (including "flushable" wet wipes) or sanitary
 products) down the toilet.
 
 4.3.9 Not assign, underlet or part with or share possession of the whole or any part of the Property
@@ -521,8 +510,8 @@ without Permission.
 4.3.10 Not permit any visitor to stay in the Property for a period of more than three weeks within any
 three-month period without Permission.
 
-4.3.11 Permit the Landlord, superior landlord and or the Landlord’s Agent or others, after giving 24
-hours’ written notice and at reasonable hours of the daytime, to enter the Property:
+4.3.11 Permit the Landlord, superior landlord and or the Landlord's Agent or others, after giving 24
+hours' written notice and at reasonable hours of the daytime, to enter the Property:
 
 4.3.11.1 to view the state and condition and to execute repairs and other works upon the Property or
 
@@ -540,10 +529,10 @@ board to indicate that the Property is to let.
 
 damage or breach of tenancy.
 
-4.3.12 Where the Landlord or the Landlord’s Agent have served a valid written notice of the need to
+4.3.12 Where the Landlord or the Landlord's Agent have served a valid written notice of the need to
 enter to view the state and condition or to effect works (except in case of emergency when access shall
 be immediate), the Tenant agrees to them using their keys to gain access if the Tenant is unable to grant
-access to the Landlord or the Landlord’s Agent.
+access to the Landlord or the Landlord's Agent.
 
 4.3.13 Not add any aerial, antenna or satellite dish to the building without Permission.
 
@@ -565,9 +554,8 @@ condensation and prevent mildew growth and to protect it from freezing weather. 
 responsible for using a suitable cleaning product to regularly clean off and kill any mould spores or
 mildew which may appear in the property to prevent their spread. The Tenant agrees to pay attention in
 
-page 10 of 22
 
-particular, but not exclusively, to the insides of cupboards and behind furniture and to ensure any
+particular, but not exclusively, to the insides of cupboards and behind furniture and to ensure any
 problem is kept under control. Where there is excessive growth, this should be reported immediately to
 the Landlord.
 
@@ -619,13 +607,12 @@ radiators, doors or door and window furniture.
 
 4.3.32 Where an oven grill is designed to be used with the door shut the Tenant shall not use the grill
 with the door open. Such use can cause damage to surrounding cupboards and the oven itself. The
-Landlord reserves the right to repair, at the Tenant’s expense, any doors, units, drawer fronts or the oven
+Landlord reserves the right to repair, at the Tenant's expense, any doors, units, drawer fronts or the oven
 itself where the finish has been damaged.
 
-page 11 of 22
 
-4.3.33 Toasters and kettles must not be used directly underneath kitchen wall units. Such use can cause
-damage to surrounding cupboards. The Landlord reserves the right to repair, at the Tenant’s expense,
+4.3.33 Toasters and kettles must not be used directly underneath kitchen wall units. Such use can cause
+damage to surrounding cupboards. The Landlord reserves the right to repair, at the Tenant's expense,
 any units, doors or drawer fronts where the finish has been damaged.
 
 4.3.34 Not to introduce any waterbed into the Property without Permission.
@@ -654,7 +641,7 @@ injured by falling off the ladder or through the ceiling or on cables, pipes and
 is for insulation and services such as electrical cables and water tanks. Therefore the Tenant agrees not
 to access the loft space at the Property or use it for storage or any other purpose.
 
-4.4 General
+### 4.4 General
 
 4.4.1 Not permit or suffer to be done on the Property anything which may be, or may be likely to cause, a
 nuisance or annoyance to a person residing, visiting or otherwise engaged in a lawful activity in the
@@ -669,8 +656,8 @@ paying guests on the Property or place or exhibit any notice board or notice on 
 Property for any other purpose than that of a strictly private residence.
 
 4.4.4 Not permit or suffer to be done on the Property anything that may constitute negligence, misuse or
-failure to act reasonably by the Tenant or any of his visitors or friends which may render the Landlord’s
-or superior landlord’s insurance of the Property void or voidable (i.e. no longer providing cover), or which
+failure to act reasonably by the Tenant or any of his visitors or friends which may render the Landlord's
+or superior landlord's insurance of the Property void or voidable (i.e. no longer providing cover), or which
 results in an insurance claim or increases the rate of premium for such insurance.
 
 4.4.5 Not use, or suffer the Property to be used, for any illegal or immoral purpose (note, unauthorised
@@ -680,9 +667,8 @@ taking or possession of controlled drugs is considered to be illegal for the pur
 Matrimonial Causes Act 1973 or the Family Law Act 1996 and supply particulars of such proceedings to
 the Landlord on demand.
 
-page 12 of 22
 
-4.4.7 Have the use of all appliances provided in the Property, as listed in the inventory save those which
+4.4.7 Have the use of all appliances provided in the Property, as listed in the inventory save those which
 are noted as not working. However, should any items require repair, or be beyond repair, the Landlord
 does not undertake to pay for any costs of repair or to replace the appliance, except those which the
 Landlord is required by law to maintain.
@@ -694,11 +680,11 @@ reasonable notice in advance.
 annotations/corrections as necessary within seven days.
 
 4.4.10 Not change the supplier of utility services without Permission. If Permission is given, the Tenant
-will provide the Landlord with the new supplier’s details including the Property reference number.
+will provide the Landlord with the new supplier's details including the Property reference number.
 
 4.4.11 Not change the telephone number of the Property without Permission.
 
-4.4.12 Ensure that all adult occupiers of the Property maintain a “Right to Rent” as defined by the
+4.4.12 Ensure that all adult occupiers of the Property maintain a "Right to Rent" as defined by the
 Immigration Act 2014 at all times during the Term.
 
 4.4.13 Not leave food or other material around that will attract vermin. The Tenant agrees to take
@@ -716,13 +702,13 @@ notified to the Landlord and a new tenancy agreement drawn up if necessary.
 4.4.17 Not to smoke (including vaping and shisha pipes) within any buildings on the Property and not to
 permit their friends, permitted occupiers or visitors to smoke within any buildings on the Property.
 
-4.5 Insurance
+### 4.5 Insurance
 
 4.5.1 Be responsible for effecting any insurance the Tenant requires for their own possessions.
 
-4.5.2 The Landlord does not provide any insurance cover for the Tenant’s possessions.
+4.5.2 The Landlord does not provide any insurance cover for the Tenant's possessions.
 
-4.6 End of tenancy
+### 4.6 End Of Tenancy
 
 4.6.1 Return possession of the Property in the same good clean state and condition as it was originally
 provided to the Tenant, even if this was under a different tenancy agreement, and make good, pay for
@@ -733,9 +719,8 @@ Landlord or superior landlord has agreed to insure excepted).
 4.6.2 Return all keys, access devices, remote controls and parking permits to the Property on the last
 day of possession (or sooner by mutual arrangement).
 
-page 13 of 22
 
-4.6.3 Return all the linen and blankets, bedding, carpets and curtains which have been soiled during the
+4.6.3 Return all the linen and blankets, bedding, carpets and curtains which have been soiled during the
 tenancy in the same condition as at the start of the tenancy (reasonable use thereof nevertheless
 excepted).
 
@@ -744,7 +729,7 @@ excepted).
 4.6.5 Leave the fixtures fittings, furniture and effects at the end of the tenancy in the rooms and places in
 which they were at the beginning of the tenancy.
 
-4.6.6 Remove all rubbish from the Property, except one dustbin or black refuse sack’s worth which may
+4.6.6 Remove all rubbish from the Property, except one dustbin or black refuse sack's worth which may
 be left in the appropriate place for collection, before returning the Property to the Landlord.
 
 4.6.7 The Tenant must keep the appointment to check the inventory at the end of the tenancy.
@@ -753,13 +738,13 @@ be left in the appropriate place for collection, before returning the Property t
 the Property, whether carried out with or without Permission, unless the Permission to do the works
 specifically included an agreement to compensate the Tenant.
 
-4.6.9 The Tenant agrees the Landlord or the Landlord’s Agent may dispose of any goods left in the
+4.6.9 The Tenant agrees the Landlord or the Landlord's Agent may dispose of any goods left in the
 Property after the Tenant has vacated, in accordance with the Torts (Interference with Goods) Act 1977.
 
 4.6.10 The Tenant agrees to cancel their standing order or other rent payment instruction once all rent
 has been paid.
 
-5  Landlord’s obligations
+## 5 Landlord's Obligations
 
 The Landlord agrees with the Tenant as follows:
 
@@ -772,29 +757,28 @@ interruption from the Landlord or any person lawfully claiming under or in trust
 5.3 To return to the Tenant any Rent paid for any period while the Property is rendered uninhabitable by
 fire or other risk for which the Landlord or superior landlord has agreed to insure. However, the Landlord
 is under no obligation to rehouse the Tenant or to pay for any alternative accommodation. If the Landlord
-or the superior landlord or the superior landlord’s insurance does provide alternative accommodation,
+or the superior landlord or the superior landlord's insurance does provide alternative accommodation,
 then the Rent will remain payable.
 
 5.4 That the superior landlord has given the Landlord consent to sublet the Property.
 
 5.5 If an insurance policy is in place with the superior landlord, this will not override the responsibility of
 the Tenant to pay damages for breach of contract as claiming on insurance will increase the superior
-landlord’s premiums. Any insurance will not include Tenant’s belongings or liabilities for damage.
+landlord's premiums. Any insurance will not include Tenant's belongings or liabilities for damage.
 
 5.6 That the Landlord will not be responsible for any loss or inconvenience suffered as a result of a
 failure of supply or service to the Property, supplied by a third party, where such failure is not caused by
 an act or omission on the part of the Landlord.
 
-5.7 Pay the Tenant’s reasonable costs, reasonably incurred and which cannot be mitigated, if the
-Landlord or the Landlord’s Agent fail to keep the appointment to check the inventory at the end of the
+5.7 Pay the Tenant's reasonable costs, reasonably incurred and which cannot be mitigated, if the
+Landlord or the Landlord's Agent fail to keep the appointment to check the inventory at the end of the
 tenancy and another has to be scheduled.
 
 5.8 The Landlord agrees to fulfil the repairing obligations contained within Section 11(1) of the Landlord
 and Tenant Act 1985. These are quoted below;
 
-page 14 of 22
 
-      (a)  to keep in repair the structure and exterior of the dwelling-house (including drains, gutters
+      (a)  to keep in repair the structure and exterior of the dwelling-house (including drains, gutters
 
 and external pipes);
 
@@ -807,7 +791,7 @@ supply of water, gas or electricity); and
 
 heating and heating water.
 
-6  Deposit Prescribed Information
+## 6 Deposit Prescribed Information
 
 6.1 The contact details for this scheme are as follows:
 
@@ -859,25 +843,24 @@ parties forming the Tenant declare that the Nominated Tenant should represent al
 decisions regarding the Deposit and that the decision of the Nominated Tenant will be binding on all the
 parties forming the Tenant in this tenancy agreement, subject to the rules of the scheme.
 
-7  Housing Benefit
+## 7 Housing Benefit
 
-page 15 of 22
 
-7.1 The Tenant agrees that the appropriate authority may discuss with the Landlord and the Landlord’s
+7.1 The Tenant agrees that the appropriate authority may discuss with the Landlord and the Landlord's
 Agent the details of any housing benefit, council tax or universal credit claims made at any time in
 relation to the renting of the Property.
 
-7.2 If the Landlord or Landlord’s Agent so requires and the rules allow it, the Tenant consents to any
+7.2 If the Landlord or Landlord's Agent so requires and the rules allow it, the Tenant consents to any
 benefit being paid directly to the Landlord.
 
 7.3 The Tenant agrees to refund to the Landlord any benefit overpayment recovery which is sought from
 the Landlord in respect of this tenancy, either before or after the Tenant has vacated the Property, where
 this creates a shortfall in the money owed to the Landlord.
 
-8  Guarantor
+## 8 Guarantor
 
 8.1 In consideration for the Landlord granting the Tenant a tenancy of the Property, the Guarantor
-agrees to pay the Landlord and the Landlord’s Agent for any reasonable losses suffered as a result of
+agrees to pay the Landlord and the Landlord's Agent for any reasonable losses suffered as a result of
 the Tenant failing to fulfil any of his obligations under this agreement or failing to pay Rent or other
 monies lawfully due.
 
@@ -887,14 +870,14 @@ under this agreement for the full Term and until vacant possession is given to t
 8.3 The Guarantor agrees to make payments lawfully due under clause 8.1 or 8.2 even after the Tenant
 has returned possession of the Property to the Landlord.
 
-Signatures
+## Signatures
 
-The Landlord or the Landlord’s Agent sign this agreement to confirm acceptance of the terms within it
+The Landlord or the Landlord's Agent sign this agreement to confirm acceptance of the terms within it
 and in accordance with Statutory Instrument 2007 No. 797 Regulation 2(1)(g)(vii), the Landlord certifies
 that the information provided about the Tenancy Deposit Protection prescribed information is accurate to
 the best of his knowledge and belief; and that the Tenant has had the opportunity to sign this document
 containing the information provided by the Landlord, by way of confirmation that the information is
-accurate to the best of the Tenant’s knowledge and belief.
+accurate to the best of the Tenant's knowledge and belief.
 
 Signed by the agent, for and on behalf of, the Landlord
 
@@ -915,9 +898,8 @@ Statutory Instrument 2007 No. 797 Regulation 2(1)(g)(vii)(bb), the Tenant confir
 provided for the Tenancy Deposit Protection prescribed information is accurate to the best of his
 knowledge and belief.
 
-page 16 of 22
 
-Tenant 1
+Tenant 1
 
 Signature of Tenant 1:
 
@@ -941,15 +923,14 @@ Address of Witness: ------------------------------------------------------------
 
 Occupation of Witness: ------------------------------------------------------------------------------------
 
-page 17 of 22
 
-Version 2019.1
+Version 2019.1
 
-Appendix A
+## Appendix A
 
-Tenancy Deposit
+### Tenancy Deposit
 
-TENANT FEE GUIDE
+### Tenant Fee Guide
 (For all Tenancy agreements commencing after June 1st 2019)
 
 Holding Deposit* - Maximum of 1 weeks rent (per tenancy)
@@ -976,14 +957,13 @@ Tenants are  liable for the actual cost of replacing  any lost key(s) or other s
 results in locks needing to be changed, the actual costs of a locksmith, new lock and replacement keys for
 the tenant, landlord & any other persons requiring keys will be charged to the tenant.
 
-page 18 of 22
 
-Variation of Contract (At Tenant’s Request)
+Variation of Contract (At Tenant's Request)
 
 £50 (inc VAT) to cover agents costs in contacting landlord, taking landlord instructions & preparations of
 new contracts (if required) & system adjustments.
 
-Change of Sharer (At Tenant’s Request)
+Change of Sharer (At Tenant's Request)
 
 £50 (inc VAT) per replacement tenancy or any reasonable costs incurred if higher:
 To cover the costs associated with taking landlords instructions, new tenant referencing and Right To Rent
@@ -1006,7 +986,7 @@ whichever is the sooner
 Council tax, water rates, gas and electricity charges along with any other bills which are your
 responsibility  under  the  tenancy  agreement  up  to  the  date  the  premises  are  re-let,  or  the
 expiration of the tenancy agreement, whichever is the sooner
-There will be a charge if appropriate, for the landlord’s costs for re letting the property.
+There will be a charge if appropriate, for the landlord's costs for re letting the property.
 These costs will be no more than the maximum amount of rent outstanding.
 
 Late Rent Payment
@@ -1038,9 +1018,8 @@ Tenant full name: Mr Michael Christopher Edwards
 
 Date:
 
-page 19 of 22
 
-PLEASE BE ADVISED ALL PROPERTIES ARE LET AS SEEN
+PLEASE BE ADVISED ALL PROPERTIES ARE LET AS SEEN
 
 Northwood  reserve  the  right  to  add  to,  alter,  or  amend  any  of  the  above  charges  without  prior
 notification. An up to date list of fees and charges are available on request, please speak to your
@@ -1048,11 +1027,10 @@ lettings consultant regarding this.
 
 All prices correct as of 28 March 2025
 
-page 20 of 22
 
-TENANCY CHECKLIST
+## Appendix B
 
-Appendix B
+### Tenancy Checklist
 
 Pre-tenancy documents:
 
@@ -1105,9 +1083,8 @@ Tenant full name: Mr Michael Christopher Edwards
 
 Date:
 
-page 21 of 22
 
-Property address:
+Property address:
 50 Birchfield Road, Edge Hill, Liverpool, L7 9LY
 
 Signed by:
@@ -1119,5 +1096,3 @@ Print name:
 Date:
 
 Dated:  28 March 2025
-
-page 22 of 22
