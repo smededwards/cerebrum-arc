@@ -49,7 +49,8 @@ jobs:
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           if [[ "${{ github.event_name }}" == "pull_request" ]]; then
-            mapfile -t files < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- '*.md')
+            # Third-party agent skills keep their upstream heading conventions.
+            mapfile -t files < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- '*.md' ':(exclude).agents/skills/**')
             if [[ "${#files[@]}" -eq 0 ]]; then
               echo "No Markdown files changed; skipping Markdown heading case."
               exit 0
@@ -73,7 +74,8 @@ jobs:
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
           if [[ "${{ github.event_name }}" == "pull_request" ]]; then
-            mapfile -t files < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
+            # Agent skills include executable source and upstream prose, not vault text.
+            mapfile -t files < <(git diff --name-only "$BASE_SHA" "$HEAD_SHA" -- . ':(exclude).agents/skills/**')
             if [[ "${#files[@]}" -eq 0 ]]; then
               echo "No files changed; skipping plain-text character check."
               exit 0
