@@ -1,6 +1,6 @@
 ---
 type: dashboard-review
-updated: 2026-12-07
+updated: 2026-12-13
 tags: [job-search/dashboard]
 ---
 # Weekly Review
@@ -9,7 +9,7 @@ The Sunday maintenance run keeps this page short and current. Work through the u
 
 ## Follow-Ups
 
-- Three opportunity decisions were due on 2026-11-30 and remain unchecked. See the latest Job Hunter matches below.
+- Five opportunity reviews are due on 2026-12-14. See the latest Job Hunter matches below.
 - [ ] Decide whether to keep [[Opportunities/2026-11-27 Fueled - Full Stack Web Engineer|Fueled]] on the watchlist. The contractor pool requires applicants to be based in Latin America.
 - [ ] Decide whether to pursue [[Opportunities/2026-11-27 Awesome Motive - AI Engineer|Awesome Motive]] after checking location eligibility, employment terms, and available production AI evidence.
 
@@ -60,5 +60,5 @@ The Sunday maintenance run keeps this page short and current. Work through the u
 
 ## Last Maintenance Run
 
-- **Date:** 2026-12-06
-- **Summary:** Three 30 November opportunity decisions are overdue. No open applications awaiting responses, named contact follow-ups, upcoming interviews or payment follow-ups are recorded.
+- **Date:** 2026-12-13
+- **Summary:** Five opportunity reviews are due on 14 December. No open applications awaiting responses, named contact follow-ups, upcoming interviews, or payment follow-ups are recorded.
