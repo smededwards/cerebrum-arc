@@ -20,6 +20,7 @@ I record the review in a dated file. I leave unknown information blank and recor
 
 ## Recent Weekly Reviews
 
+- [13 December 2026](./2026-12-13-weekly-review.md)
 - [6 December 2026](./2026-12-06-weekly-review.md)
 - [29 November 2026](./2026-11-29-weekly-review.md)
 

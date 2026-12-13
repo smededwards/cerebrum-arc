@@ -33,7 +33,7 @@ The Sunday maintenance run keeps this page short and current. Work through the u
 
 ## Stale Notes To Review
 
-- Most current roles have no recorded closing date. The latest company-watchlist refresh was verified on 2026-12-07.
+- Most current roles have no recorded closing date. I rechecked the available external sources on 2026-12-13. Inspired Thinking Group, Awesome Motive, and Marzipan remain unverified since 2026-12-07 because their source pages were inaccessible or unreadable during the refresh.
 - [[Opportunities/2026-11-27 Vatu - Senior PHP Engineer|Vatu]] is closed and unsuccessful. Its archive move needs the eight evidence links updated together.
 
 ## Latest Job Hunter Matches
