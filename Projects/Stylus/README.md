@@ -2,7 +2,7 @@
 type: project
 status: active
 priority: medium
-next_action: null
+next_action: I will compare all 14 poem records with the Poem Text Inventory.
 due_date: null
 review_date: null
 ---
@@ -28,3 +28,7 @@ I keep the corresponding [Stylus folder](https://drive.google.com/drive/folders/
 - Next Action:
 - Due Date:
 - Useful Notes And Links:
+
+## Dashboard
+
+I use the [[Dashboard|Stylus Dashboard]] to work through open decisions in Absent Light.

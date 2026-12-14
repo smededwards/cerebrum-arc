@@ -48,6 +48,27 @@ def is_template_placeholder(target: str) -> bool:
     )
 
 
+def is_declared_submodule_target(path: Path) -> bool:
+    """Accept links into submodules whose contents are not checked out in CI."""
+    gitmodules = ROOT / ".gitmodules"
+    if not gitmodules.exists():
+        return False
+
+    try:
+        relative = path.relative_to(ROOT)
+    except ValueError:
+        return False
+
+    for line in gitmodules.read_text().splitlines():
+        match = re.match(r"\s*path\s*=\s*(.*?)\s*$", line)
+        if not match:
+            continue
+        submodule = Path(match.group(1))
+        if relative == submodule or submodule in relative.parents:
+            return True
+    return False
+
+
 def check_file(path: Path) -> list[str]:
     errors = []
     in_fence = False
@@ -62,7 +83,10 @@ def check_file(path: Path) -> list[str]:
             target = match.group(1).strip().rstrip("\\")
             if is_template_placeholder(target):
                 continue
-            if not any(candidate.exists() for candidate in candidates(path, target)):
+            targets = candidates(path, target)
+            if not any(candidate.exists() for candidate in targets) and not any(
+                is_declared_submodule_target(candidate) for candidate in targets
+            ):
                 errors.append(f"{path.relative_to(ROOT)}:{line_number}: broken Obsidian link: {target}")
 
         for match in MARKDOWN_LINK.finditer(line):
@@ -72,8 +96,10 @@ def check_file(path: Path) -> list[str]:
             if not target or re.match(r"^(?:https?|mailto|ftp):", target):
                 continue
             target = target.split("#", 1)[0]
-            if target and not (path.parent / target).exists():
-                errors.append(f"{path.relative_to(ROOT)}:{line_number}: broken Markdown link: {target}")
+            if target:
+                destination = path.parent / target
+                if not destination.exists() and not is_declared_submodule_target(destination):
+                    errors.append(f"{path.relative_to(ROOT)}:{line_number}: broken Markdown link: {target}")
     return errors
 
 

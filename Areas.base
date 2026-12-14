@@ -2,32 +2,38 @@ filters:
   and:
     - file.ext == "md"
     - file.name == "README"
-    - file.inFolder("Areas")
+    - note.type == "area"
+formulas:
+  dashboard_link: 'file.asLink(file.folder + "/Dashboard")'
 properties:
   file.name:
     displayName: Area
+  formula.dashboard_link:
+    displayName: Dashboard
   note.status:
     displayName: Status
-  note.standard:
-    displayName: Standard To Maintain
-  note.current_concern:
-    displayName: Current Concern
   note.next_action:
     displayName: Next Action
-  note.due:
+  note.due_date:
     displayName: Due Date
-  note.review:
+  note.review_date:
     displayName: Review Date
 views:
   - type: table
     name: Area Register
     order:
       - file.name
-      - status
-      - standard
-      - current_concern
-      - next_action
-      - due
-      - review
+      - formula.dashboard_link
+      - note.status
+      - note.next_action
+      - note.due_date
+      - note.review_date
   - type: cards
     name: Area Cards
+    order:
+      - file.name
+      - formula.dashboard_link
+      - note.status
+      - note.next_action
+      - note.due_date
+      - note.review_date

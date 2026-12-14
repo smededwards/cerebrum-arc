@@ -2,7 +2,7 @@
 type: project
 status: active
 priority: medium
-next_action: null
+next_action: I will gather my current court and contact-centre records in Apollo, then separate dated actions from background information.
 due_date: null
 review_date: null
 ---
@@ -21,10 +21,6 @@ Apollo is the Greek god associated with light, music, poetry, prophecy, and heal
 
 I keep the corresponding [Apollo folder](https://drive.google.com/drive/folders/1w9mxNksz_gZtrs0z8nytCad25h_BBf6w) in Google Drive.
 
-## How I Expand This Project
+## Next Action
 
-- Desired Outcome:
-- Current Status:
-- Next Action:
-- Due Date:
-- Useful Notes And Links:
+I gather my current court and contact-centre records in Apollo, then separate dated actions from background information.

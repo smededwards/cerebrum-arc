@@ -28,7 +28,7 @@ due_date: null
 review_date: null
 ```
 
-An active project needs a `next_action` and a `due_date` before it can be fully represented in an attention lane. I use `null` during backfill when I have not decided the value yet; Minerva reports that record in `Needs Metadata` rather than guessing.
+An active project needs a `next_action` and a `due_date` before it can be fully represented in an attention lane. I use `null` while backfilling when I have not decided a value. [[../Reviews/Needs Metadata.base|Needs Metadata]] shows the incomplete record so I can resolve it without guessing.
 
 I use `review_date` when I pause a project and want it to return to attention.
 
@@ -37,10 +37,12 @@ I use `review_date` when I pause a project and want it to return to attention.
 Each area may also declare:
 
 ```yaml
+next_action: null
+due_date: null
 review_date: null
 ```
 
-An active area needs a `review_date` so I know when to review its standard, current concern, and next action. I use `null` during backfill when I have not set the review rhythm yet; Minerva reports that record in `Needs Metadata`.
+An active area needs a `review_date` so I know when to review its standard, current concern, and next action. I use `next_action` and `due_date` when a specific task or time-sensitive commitment needs to appear in my life to-do list. These fields remain optional for areas without a current task.
 
 ## Dates
 

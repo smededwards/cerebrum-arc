@@ -2,6 +2,8 @@
 type: area
 status: active
 priority: medium
+next_action: I will set the medication task and review cadence in my Health And Habit Tracker.
+due_date: null
 review_date: null
 ---
 
@@ -42,3 +44,7 @@ I keep the corresponding [Perseus folder](https://drive.google.com/drive/folders
 - I review current health information and medication details when they change.
 - I use authorised Google Tasks data to compare recorded check-offs with my habit tracker when I explicitly request that analysis.
 - I add immediate tasks to the appropriate task queue when I identify something that needs attention.
+
+## Next Action
+
+I set the medication task and review cadence in my [Health And Habit Tracker](health-and-habit-tracker.md).

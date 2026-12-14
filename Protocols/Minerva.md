@@ -50,21 +50,25 @@ I do not force an area to have a finish date. I use its current concern and next
 
 ## Attention States
 
-### Now
+### Due Soon
 
-I place an item here when I need to act on it during the current week or when delaying it would create a problem.
+I see a project or area here when its due date is overdue or falls within the next seven days.
 
-### Next
+### Next Action
 
-I place an item here when it is active and should be considered after the current priorities.
-
-### Waiting
-
-I place an item here when I have taken my next action and I am waiting for another person, system, date, or decision.
+I see an active record here when it has a next action and is not already due within the next seven days.
 
 ### Paused / Review
 
-I place an item here when I have deliberately stopped work. I give it a Review Date so that it returns to my attention for a decision.
+I see a paused record here when its review date is due.
+
+### Waiting
+
+I do not have an explicit waiting field in the current schema, so the Dashboard does not infer this state from note text. I will add a structured waiting field if I need a reliable waiting lane.
+
+### Needs Metadata
+
+I review missing required fields in [[../Reviews/Needs Metadata.base|Needs Metadata]]. I keep this system-maintenance view separate from the daily life To-Do cards.
 
 ## Weekly Use
 
@@ -85,15 +89,7 @@ When an active record lacks the metadata needed for its type, I place it in `Nee
 
 ## Dashboard Structure
 
-I use the Dashboard as the visible attention view. I organise it into:
-
-- Now
-- Due Soon
-- Waiting
-- Paused / Review
-- Active Projects And Areas
-
-The Dashboard links to the canonical project or area record. It does not become a second copy of the record.
+I use the Dashboard for calendar commitments, Google Tasks and the Life To-Dos table and cards. The cards currently group items into Due Soon, Paused / Review and Next Action. Each card links to the canonical project or area record and its dashboard. The separate Needs Metadata base holds system-maintenance work.
 
 ## Maintenance Rule
 

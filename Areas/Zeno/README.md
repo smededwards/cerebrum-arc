@@ -2,6 +2,8 @@
 type: area
 status: active
 priority: medium
+next_action: I will choose one subject to start with and set a small practice goal.
+due_date: null
 review_date: null
 ---
 
@@ -39,4 +41,4 @@ I am defining the shape of Zeno and will add subject-specific structure as real 
 
 ## Next Action
 
-I will capture what I want to learn in each subject and identify the next practical action.
+I will choose one subject to start with and set a small practice goal.
