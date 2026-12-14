@@ -1,7 +1,5 @@
 # Assured Shorthold Tenancy Agreement
 
-
-
 For letting a dwelling on an Assured Shorthold Tenancy
 under Part 1 of the Housing Act 1988 as amended by the Housing Act 1996.
 
@@ -55,7 +53,6 @@ Current
 
 Contact Address:
 
-
 Tenant (1) address: 15, Fell Street, L, Liverpool, L7 2QB
 Tenant (2) address:
 
@@ -108,7 +105,6 @@ Tenant.
 
 The Relevant Person is:
 
-
 Contact Address:
 
 Contact Telephone Number:
@@ -143,7 +139,6 @@ The "Landlord's Agent" shall mean such agents as the Landlord may from time to t
 
 1.3 The Landlord lets and the Tenant takes the Property for the Term at the Rent payable upon the
 terms and conditions of this agreement.
-
 
 1.4 This agreement is intended to create an assured shorthold tenancy as defined in Part 1 of the
 Housing Act 1988 (including any subsequent amendments). These tenancies do not guarantee the
@@ -195,7 +190,6 @@ without enquiry.
 which may lead to a claim for possession by the Landlord (these are the conditions listed in clause 3
 below), acceptance of the money will not create a new agreement and the Landlord will still, within the
 restrictions of the law, be able to pursue the claim for possession.
-
 
 #### 1.7.8 Rent Increase
 
@@ -256,7 +250,6 @@ The DPS. The terms and conditions and alternative dispute resolution rules gover
 the Deposit, including the repayment process, are provided and can also be found at
 <www.depositprotection.com>.
 
-
 1.8.7 In the event that the total amount lawfully due at the end of the tenancy exceeds the amount of the
 Deposit, the Tenant shall reimburse the Landlord the further amount, within 14 days of the request being
 made.
@@ -316,7 +309,6 @@ Property during the Term or the last known address of the Tenant at any time or
 the Property during the Term or the last known address of the Tenant at any time or
 
 2.3.1.4 personally served on the Tenant or any person making up the Tenant.
-
 
 2.3.2 Any notice given by the Tenant or any other document to be served on the Landlord shall be
 deemed to have been served on the Landlord if it is:
@@ -379,7 +371,6 @@ the Landlord can appropriately notify the insurance company.
 3.1 Without limiting the other rights and remedies of the Landlord, the Landlord may seek to terminate
 the tenancy lawfully by obtaining a court order if:
 
-
 3.1.1 the Rent or any part of it is in arrears, whether formally demanded or not, or
 
 3.1.2 the Tenant is in breach of any of the obligations under this agreement, or
@@ -433,7 +424,6 @@ damages to the Landlord for that breach, subject to any statutory limitations.
 clean and tidy and in good and tenantable condition and decorative order, (reasonable wear and tear,
 items which the Landlord is responsible to maintain, and damage for which the Landlord has agreed to
 insure, excepted).
-
 
 4.2.2 Not permit any waste, injury or damage to the Property, the Landlord's or superior landlord's
 fixtures, fittings and appliances, nor make any alteration or addition to the Property or the style or colour
@@ -491,7 +481,6 @@ last two weeks of the tenancy.
 
 4.3.5 Not remove any of the Landlord's or superior landlord's possessions from the Property or store
 them in any cellar or outside the main dwelling.
-
 
 4.3.6 Not exhibit any promotional poster or notice so as to be visible from outside the Property.
 
@@ -554,7 +543,6 @@ condensation and prevent mildew growth and to protect it from freezing weather. 
 responsible for using a suitable cleaning product to regularly clean off and kill any mould spores or
 mildew which may appear in the property to prevent their spread. The Tenant agrees to pay attention in
 
-
 particular, but not exclusively, to the insides of cupboards and behind furniture and to ensure any
 problem is kept under control. Where there is excessive growth, this should be reported immediately to
 the Landlord.
@@ -609,7 +597,6 @@ radiators, doors or door and window furniture.
 with the door open. Such use can cause damage to surrounding cupboards and the oven itself. The
 Landlord reserves the right to repair, at the Tenant's expense, any doors, units, drawer fronts or the oven
 itself where the finish has been damaged.
-
 
 4.3.33 Toasters and kettles must not be used directly underneath kitchen wall units. Such use can cause
 damage to surrounding cupboards. The Landlord reserves the right to repair, at the Tenant's expense,
@@ -667,7 +654,6 @@ taking or possession of controlled drugs is considered to be illegal for the pur
 Matrimonial Causes Act 1973 or the Family Law Act 1996 and supply particulars of such proceedings to
 the Landlord on demand.
 
-
 4.4.7 Have the use of all appliances provided in the Property, as listed in the inventory save those which
 are noted as not working. However, should any items require repair, or be beyond repair, the Landlord
 does not undertake to pay for any costs of repair or to replace the appliance, except those which the
@@ -718,7 +704,6 @@ Landlord or superior landlord has agreed to insure excepted).
 
 4.6.2 Return all keys, access devices, remote controls and parking permits to the Property on the last
 day of possession (or sooner by mutual arrangement).
-
 
 4.6.3 Return all the linen and blankets, bedding, carpets and curtains which have been soiled during the
 tenancy in the same condition as at the start of the tenancy (reasonable use thereof nevertheless
@@ -776,7 +761,6 @@ tenancy and another has to be scheduled.
 
 5.8 The Landlord agrees to fulfil the repairing obligations contained within Section 11(1) of the Landlord
 and Tenant Act 1985. These are quoted below;
-
 
       (a)  to keep in repair the structure and exterior of the dwelling-house (including drains, gutters
 
@@ -845,7 +829,6 @@ parties forming the Tenant in this tenancy agreement, subject to the rules of th
 
 ## 7 Housing Benefit
 
-
 7.1 The Tenant agrees that the appropriate authority may discuss with the Landlord and the Landlord's
 Agent the details of any housing benefit, council tax or universal credit claims made at any time in
 relation to the renting of the Property.
@@ -898,7 +881,6 @@ Statutory Instrument 2007 No. 797 Regulation 2(1)(g)(vii)(bb), the Tenant confir
 provided for the Tenancy Deposit Protection prescribed information is accurate to the best of his
 knowledge and belief.
 
-
 Tenant 1
 
 Signature of Tenant 1:
@@ -923,7 +905,6 @@ Address of Witness: ------------------------------------------------------------
 
 Occupation of Witness: ------------------------------------------------------------------------------------
 
-
 Version 2019.1
 
 ## Appendix A
@@ -931,6 +912,7 @@ Version 2019.1
 ### Tenancy Deposit
 
 ### Tenant Fee Guide
+
 (For all Tenancy agreements commencing after June 1st 2019)
 
 Holding Deposit* - Maximum of 1 weeks rent (per tenancy)
@@ -956,7 +938,6 @@ Lost Keys or other Security Devices
 Tenants are  liable for the actual cost of replacing  any lost key(s) or other security device(s). If the loss
 results in locks needing to be changed, the actual costs of a locksmith, new lock and replacement keys for
 the tenant, landlord & any other persons requiring keys will be charged to the tenant.
-
 
 Variation of Contract (At Tenant's Request)
 
@@ -1018,7 +999,6 @@ Tenant full name: Mr Michael Christopher Edwards
 
 Date:
 
-
 PLEASE BE ADVISED ALL PROPERTIES ARE LET AS SEEN
 
 Northwood  reserve  the  right  to  add  to,  alter,  or  amend  any  of  the  above  charges  without  prior
@@ -1026,7 +1006,6 @@ notification. An up to date list of fees and charges are available on request, p
 lettings consultant regarding this.
 
 All prices correct as of 28 March 2025
-
 
 ## Appendix B
 
@@ -1082,7 +1061,6 @@ Signature of Tenant 2:
 Tenant full name: Mr Michael Christopher Edwards
 
 Date:
-
 
 Property address:
 50 Birchfield Road, Edge Hill, Liverpool, L7 9LY
