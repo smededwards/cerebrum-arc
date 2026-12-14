@@ -1,6 +1,6 @@
 ---
 type: dashboard-review
-updated: 2026-12-13
+updated: 2026-12-14
 tags: [job-search/dashboard]
 ---
 # Weekly Review
@@ -33,11 +33,12 @@ The Sunday maintenance run keeps this page short and current. Work through the u
 
 ## Stale Notes To Review
 
-- Most current roles have no recorded closing date. I rechecked the available external sources on 2026-12-13. Inspired Thinking Group, Awesome Motive, and Marzipan remain unverified since 2026-12-07 because their source pages were inaccessible or unreadable during the refresh.
+- Most current roles have no recorded closing date. I rechecked the available external sources on 2026-12-13. Marzipan is readable again and shows a live application form. Inspired Thinking Group and Awesome Motive still need direct confirmation.
 - [[Opportunities/2026-11-27 Vatu - Senior PHP Engineer|Vatu]] is closed and unsuccessful. Its archive move needs the eight evidence links updated together.
 
 ## Latest Job Hunter Matches
 
+- [ ] [[Opportunities/2026-12-14 Amplifirm - WordPress Developer|Amplifirm]] - check day rate, workload, start and contract terms. Review on 15 December.
 - [ ] [[Opportunities/2026-12-07 Itineris - Senior WordPress Developer|Itineris]] - check pay, London visit frequency and Roots stack evidence before the 31 December deadline.
 - [ ] [[Opportunities/2026-12-07 ByteHire - Mid-Senior PHP Software Engineer|ByteHire]] - check production event sourcing and BDD evidence, then confirm duration and payment terms.
 - [ ] [[Opportunities/2026-11-30 Inspired Thinking Group - Lead Frontend Developer (3-6 month Contract)|Inspired Thinking Group]] - review UK remote terms, rate, IR35 and formal line-management evidence.

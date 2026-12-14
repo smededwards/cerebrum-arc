@@ -1,6 +1,6 @@
 ---
 type: dashboard-income
-updated: 2026-12-13
+updated: 2026-12-14
 tags: [job-search/dashboard, job-search/income]
 ---
 # Income Pipeline
@@ -9,6 +9,7 @@ Potential work is not received income. Keep these states distinct.
 
 ## Potential Opportunities
 
+- [[Opportunities/2026-12-14 Amplifirm - WordPress Developer|Amplifirm]] - remote WordPress builds and migrations with UK-hours overlap. Contract and freelance options are advertised. Rate, workload, IR35 and payment terms are unknown.
 - [[Opportunities/2026-12-07 Itineris - Senior WordPress Developer|Itineris]] - full-time UK remote, occasional paid London travel, salary amount unknown. Closes 31 December 2026.
 - [[Opportunities/2026-12-07 ByteHire - Mid-Senior PHP Software Engineer|ByteHire]] - UK-remote contract at £350/day, advertised outside IR35. Duration and payment terms need confirmation.
 - [[Opportunities/2026-11-30 Inspired Thinking Group - Lead Frontend Developer (3-6 month Contract)|Inspired Thinking Group]] - 3-6 month contract with rate, IR35, location and payment terms to verify.
