@@ -15,11 +15,11 @@ payment_basis: contractor fees; amount unknown
 contract_duration: contractor pool; duration unknown
 ir35_status: not applicable unless UK engagement changes
 date_discovered: 2026-11-27
-last_verified: 2026-12-13
+last_verified: 2026-12-14
 closing_date: unknown
 priority: medium
 created: 2026-11-27
-updated: 2026-12-13
+updated: 2026-12-14
 tags: [job-search/opportunity, full-stack, wordpress, php, react, remote]
 ---
 

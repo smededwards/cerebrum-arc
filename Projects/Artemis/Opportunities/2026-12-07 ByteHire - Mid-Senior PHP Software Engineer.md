@@ -21,7 +21,7 @@ start_date: "unknown"
 closing_date: "unknown"
 recruiter_or_contact: "ByteHire"
 date_discovered: "2026-12-07"
-last_verified: "2026-12-13"
+last_verified: "2026-12-14"
 last_interaction: ""
 follow_up_date: "2026-12-14"
 quoted_value: ""
@@ -33,7 +33,7 @@ outstanding_balance: ""
 outcome: ""
 priority: "medium"
 created: "2026-12-07"
-updated: "2026-12-13"
+updated: "2026-12-14"
 tags: [job-search/opportunity]
 ---
 

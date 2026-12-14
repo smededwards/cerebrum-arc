@@ -2,8 +2,8 @@
 type: project
 status: active
 priority: medium
-next_action: Review the open opportunities.
-due_date: null
+next_action: I will review the five opportunity follow-ups due today and record whether I will pursue, watch, or close each one.
+due_date: 2026-12-14
 review_date: null
 ---
 
@@ -21,11 +21,11 @@ I keep the corresponding [Artemis folder](https://drive.google.com/drive/folders
 
 ## Current Status
 
-I have a working structure and fifteen open opportunities awaiting decisions, alongside one closed opportunity. I have no submitted applications, outstanding responses, named contact follow-ups, or upcoming interviews recorded.
+I have a working structure and sixteen opportunities awaiting decisions, alongside one closed opportunity. I have no submitted applications, outstanding responses, named contact follow-ups, or upcoming interviews recorded.
 
 ## Next Action
 
-I will review the open opportunities in [[Dashboard/Weekly Review]], starting with location eligibility and working arrangements.
+I will review the five opportunity follow-ups due on 2026-12-14 in [[Dashboard/Weekly Review]] and record whether I will pursue, watch, or close each one.
 
 ## Start Here
 
