@@ -20,11 +20,11 @@ I keep the corresponding [Corvus folder](https://drive.google.com/drive/folders/
 
 ## Current Status
 
-I have built the first read-only review foundation: a follow-up schema, a review queue, and a reusable Corvus skill. I have not connected live call, message, calendar, or task sources yet.
+I can read the Perseus Communications Log in Google Drive, my Gmail inbox, selected Google Calendars, and my Personal Google Tasks list. The [Corvus Review Queue](../../Docs/corvus-review-queue.md) is my communication inbox, and the Dashboard links to it. The Dashboard also shows a dated calendar and task snapshot. I review proposals before Corvus creates a task or calendar event, and it never sends messages or makes calls.
 
 ## Next Action
 
-I will connect approved sources and test whether Corvus can identify useful follow-up candidates without treating every missed contact as an obligation.
+I review the daily queue, check the Dashboard source statuses, and decide which candidates need action. I check sync freshness because Android may defer Lucian's 6:00am target sync, and I do not treat a missing or stale log as evidence that no contact occurred.
 
 ## How I Expand This Project
 
