@@ -30,7 +30,7 @@ Use it when a job-advert URL is provided. It reads the advert, extracts the role
 
 ### Humanizer
 
-Path: `Skills/humanizer/SKILL.md`
+Path: `.agents/skills/humanizer/SKILL.md`
 
 Use it when job-search prose sounds generic, inflated, repetitive, or AI-written. It covers CVs, cover letters, application answers, recruiter messages, interview preparation, and portfolio copy.
 

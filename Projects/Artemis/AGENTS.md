@@ -20,7 +20,7 @@ Artemis is an Obsidian vault for a focused job search. Keep the vault useful at 
 
 ## Humanizer Workflow
 
-Use `Skills/humanizer/SKILL.md` for prose that will be sent or reused, including:
+Use `.agents/skills/humanizer/SKILL.md` for prose that will be sent or reused, including:
 
 - CV summaries and achievement bullets
 - Cover letters and application answers
