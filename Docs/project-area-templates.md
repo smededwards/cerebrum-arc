@@ -42,6 +42,8 @@ I use Due Date when the project has a meaningful deadline. I use Review Date whe
 type: area
 status: active
 priority: medium
+next_action: null
+due_date: null
 review_date: null
 ---
 
@@ -64,4 +66,4 @@ I use this area to maintain:
 ## Useful Notes And Links
 ```
 
-I use Due Date for a time-sensitive concern or commitment. I use Review Date when I pause an area or need to reconsider how I maintain it.
+I use Next Action when I have a specific task to surface in my life to-do list. I use Due Date for a time-sensitive concern or commitment, and Review Date to remind me to review how I maintain the area.

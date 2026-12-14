@@ -2,29 +2,38 @@ filters:
   and:
     - file.ext == "md"
     - file.name == "README"
-    - file.inFolder("Projects")
+    - note.type == "project"
+formulas:
+  dashboard_link: 'file.asLink(file.folder + "/Dashboard")'
 properties:
   file.name:
     displayName: Project
+  formula.dashboard_link:
+    displayName: Dashboard
   note.status:
     displayName: Status
   note.next_action:
     displayName: Next Action
-  note.due:
+  note.due_date:
     displayName: Due Date
-  note.review:
+  note.review_date:
     displayName: Review Date
-  note.parent:
-    displayName: Parent
 views:
   - type: table
     name: Project Register
     order:
       - file.name
+      - formula.dashboard_link
       - note.status
       - note.next_action
-      - note.due
-      - note.review
-      - note.parent
+      - note.due_date
+      - note.review_date
   - type: cards
     name: Project Cards
+    order:
+      - file.name
+      - formula.dashboard_link
+      - note.status
+      - note.next_action
+      - note.due_date
+      - note.review_date

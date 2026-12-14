@@ -21,10 +21,10 @@ views:
     name: Unprocessed Capture
     order:
       - file.name
-      - note.captured
-      - note.type
-      - note.next_action
-      - note.due
-      - note.review
+      - captured
+      - type
+      - next_action
+      - due
+      - review
   - type: list
     name: Capture List

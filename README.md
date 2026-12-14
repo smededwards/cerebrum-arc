@@ -1,11 +1,11 @@
 # Cerebrum
 
-I use Cerebrum as my personal Second Brain and Bullet Journal system, with Obsidian, Notion, Codex, and related tools.
+I use Cerebrum as my personal Second Brain and Bullet Journal system with Obsidian and Codex. I will consider Notion once my Obsidian setup is working properly.
 
 ## Structure
 
 - `Inbox/Daily Capture/` - where I place temporary capture awaiting processing.
-- `Dashboard.md` - where I start when I need to navigate the system or check its operating rules.
+- `Dashboard.md` - where I start to see what needs attention in my life.
 - `Projects/` - where I keep finite projects and their working notes.
 - `Areas/` - where I keep ongoing responsibilities.
 - `Reviews/` - where I keep weekly, 15 day, and 90 day review guidance.

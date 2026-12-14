@@ -24,10 +24,14 @@ I keep the corresponding [Minerva folder](https://drive.google.com/drive/folders
 ## Related Projects
 
 - [[Projects/Vedas/README|Vedas]] - my shared AI skills repository.
+- [[Areas/Minerva/Aeon/README|Aeon]] - my portfolio functionality and plugin customisations.
 - [[Areas/Minerva/Effemeral/README|Effemeral]] - my Spotify and Last.fm music organiser.
 - [[Areas/Minerva/Mantarray/README|Mantarray]] - my freelance web development.
+- [[Areas/Minerva/Obel/README|Obel]] - my portfolio theme.
 - [[Areas/Minerva/Portfolio/README|Portfolio]] - my overall portfolio work.
 - [[Areas/Minerva/Oishin/README|Oishin]] - my phone and watch hourly notification app.
+- [[Areas/Minerva/Rune/README|Rune]] - my portfolio block-editor customisations.
+- [[Areas/Minerva/Sinora/README|Sinora]] - my RSS reader application.
 
 ## How I Maintain This Area
 

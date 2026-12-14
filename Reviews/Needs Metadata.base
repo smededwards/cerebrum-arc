@@ -1,0 +1,52 @@
+formulas:
+  needs_metadata: 'if(note.type == "project" && (note.next_action == null || note.next_action == "" || note.due_date == null || note.due_date == ""), true, if(note.type == "area" && (note.review_date == null || note.review_date == ""), true, false))'
+filters:
+  and:
+    - file.ext == "md"
+    - file.name == "README"
+    - note.status == "active"
+    - or:
+        - note.type == "project"
+        - note.type == "area"
+    - formula.needs_metadata == true
+properties:
+  file.name:
+    displayName: Record
+  note.type:
+    displayName: Type
+  note.status:
+    displayName: Status
+  note.priority:
+    displayName: Priority
+  note.next_action:
+    displayName: Next Action
+  note.due_date:
+    displayName: Due Date
+  note.review_date:
+    displayName: Review Date
+  formula.needs_metadata:
+    displayName: Needs Metadata
+views:
+  - type: table
+    name: Missing Required Metadata
+    order:
+      - file.name
+      - note.type
+      - note.priority
+      - note.next_action
+      - note.due_date
+      - note.review_date
+  - type: cards
+    name: Metadata Review Cards
+    groupBy:
+      property: note.type
+      direction: ASC
+    groupOrder:
+      - project
+      - area
+    order:
+      - file.name
+      - note.priority
+      - note.next_action
+      - note.due_date
+      - note.review_date

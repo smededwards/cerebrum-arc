@@ -26,7 +26,7 @@ I keep the corresponding [Portfolio folder](https://drive.google.com/drive/folde
 - [[Areas/Minerva/Aeon/README|Aeon]] / [[Areas/Minerva/Aeon/Flux/README|Flux]] - my portfolio functionality and plugin customisations.
 - [[Areas/Minerva/Rune/README|Rune]] / [[Areas/Minerva/Rune/Auger/README|Auger]] - my portfolio block editor customisations.
 - [[Areas/Minerva/Obel/README|Obel]] - my portfolio theme.
-- [[Projects/Perseus/Libra/README|Libra]] - my RSS and XML reader work, currently awaiting final classification.
+- [[Projects/Perseus/Libra/README|Libra]] - my reading and book-collection work. Its canonical location and classification remain open.
 
 ## How I Expand This Project
 
